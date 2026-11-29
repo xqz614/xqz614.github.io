@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-11-28 01:46",
+  "last_updated": "2026-11-29 00:15",
   "papers": [
+    {
+      "title": "Overlooked and underutilized: prototypes are the missing piece in tabular XAI",
+      "authors": "Jacek Karolczak, Jerzy Stefanowski",
+      "abstract": "Explainable AI (XAI) is frequently applied to high-stakes tabular data, yet the field relies heavily on feature attribution methods. While these approaches offer technical transparency, evaluating dozens of isolated features demands excessive cognitive effort from non-expert users. In this paper, we argue that prototypes remain overlooked and underutilized, and should be integrated as a complementary, intuitive gateway to auditing complex machine learning models. While prototypes in the form of entire exemplars function as an intuitive baseline, we highlight prototypical parts as particularly valuable for tabular data. By grouping related features into bounded subspaces, prototypical parts can correspond to human-understandable concepts. We support this integration through two primary lenses. Cognitively, these parts align with Rosch’s categorization theory and Kahneman’s System 1 thinking to naturally reduce cognitive load for humans. Then, we introduce a Geometric Validity Triad to conceptualize why prototypes validate the data manifold—a critical dimension often neglected by many existing methods. We contend that making tabular XAI genuinely comprehensible requires shifting toward composite explanation pipelines that pair intuitive similarity-based reasoning with rigorous feature-level auditing. Finally, the paper outlines open challenges and directions to guide future research.",
+      "date": "2026-11-27",
+      "url": "https://doi.org/10.1007/s10844-026-01098-9",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Journal of Intelligent Information Systems",
+      "direction": "medical",
+      "id": "28c7777de0e2"
+    },
     {
       "title": "Dual-Model Collaboration with Consistency Calibration for Intelligent Acupuncture Prescription Recommendation",
       "authors": "Yichu Xu, Xiaoqian Peng, Jing Wen, Xinyu Wang, Youbing Xia, ...",
@@ -168,6 +180,18 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "e3fc18c18604"
+    },
+    {
+      "title": "ARS-VLM: Visually Aligned Augmented Random Search for Vision-Language Models",
+      "authors": "Xiangwei Wang, Jianyuan Lin, Peng Wang, Saman Halgamuge",
+      "abstract": "First-order reinforcement learning, such as Group Relative Policy Optimization (GRPO), is widely used to post-train Vision-Language Models (VLMs) for multimodal reasoning. However, it incurs heavy memory and system overhead from backpropagation, optimizer states, and a reference model. Forward-only zeroth-order (ZO) methods, such as Evolution Strategies (ES) and its top-k variant Augmented Random Search (ARS), avoid these overheads via reward-guided weight perturbations, yet remain unexplored for VLM reasoning. We find that directly applying standard ES or vanilla ARS to VLMs suffers from two fundamental failure modes: (i) patch-grid overfitting, fitting fragile grid-specific visual token artifacts while ignoring spatial invariants, and (ii) catastrophic forgetting, degrading general perception and out-of-distribution (OOD) tasks due to unbounded high-rank parameter and policy drift. We propose ARS-VLM, a visually aligned Augmented Random Search framework for forward-only VLM post-training. First, ARS-VLM extracts a contrastive visual basis from bilinearly paired cross-grid views, concentrating perturbations on shared visual signals while suppressing patch-shift artifacts. Second, ARS-VLM anchors shallow visual-fusion layers with a soft subspace prior while freeing deep reasoning layers, restraining policy drift without a reference model. Third, ARS-VLM scores perturbations on paired views to discard view-fragile directions during top-k selection. We evaluate ARS-VLM on Qwen3-VL-4B and Qwen3-VL-8B on multimodal reasoning tasks. On 8B, ARS-VLM reaches 61.0% validation accuracy in 20 steps versus 150 for GRPO (7.5x fewer optimization steps) and avoids the late OOD collapse of vanilla ARS and ES. Moreover, ARS-VLM achieves 75.41% single-view micro accuracy across seven OOD vision reasoning benchmarks, compared with 75.31% for full-parameter GRPO, using forward-only post-training.",
+      "date": "2026-11-24",
+      "url": "https://arxiv.org/abs/2611.32147v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.32147v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "682c8c6df702"
     },
     {
       "title": "Avalon-M1: Reinforcement Learning from Collective Rewards",
@@ -11976,30 +12000,6 @@
       "venue": "npj Urban Sustainability",
       "direction": "llm",
       "id": "a2ef55ccfb17"
-    },
-    {
-      "title": "Precision Brain Tumour Diagnosis with Convolutional Recurrent Attention Networks",
-      "authors": "S.L.Jany Shabu, L. Lakshmanan, J. Refonaa, S.Dhamodaran, Aimin Li, ...",
-      "abstract": "Histological heterogeneity and complex imaging patterns make brain tumour diagnosis difficult. In order to make timely clinical decisions and plan personalised treatment, MRI multi-class brain tumour classification must be accurate. Expert evaluation in conventional image interpretation increases diagnostic burden and inter-observer variability. While current AI-based tumour classification methods have improved, learning discriminative spatial-contextual representations and giving clinically relevant model interpretability remain challenges. This article offers Convolutional Recurrent Attention Network (CRANet) for multi-class brain tumour classification using T1-weighted MRI data to overcome these issues. Convolutional Neural Networks (CNNs) extract hierarchical spatial features, Recurrent Neural Networks (RNNs) model contextual dependencies among deep feature representations, and a Channel-Spatial Attention Module emphasises diagnostically informative features during classification in the proposed architecture. Cross-validation evaluates generalisation performance, whereas noise reduction, intensity normalisation, and data augmentation improve data quality and model resilience. Experiments show that CRANet outperforms state-of-the-art deep learning methods in conventional diagnostic measures. Attention activation maps improve model transparency and clinician interpretation by visualising picture areas contributing to classification decisions, without localising tumours.",
-      "date": "2026-08-28",
-      "url": "https://doi.org/10.21926/obm.neurobiol.2603351",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "OBM Neurobiology",
-      "direction": "llm",
-      "id": "1c00e0542924"
-    },
-    {
-      "title": "Study of deep learning cues for cross linguistic part of speech tagging in English– Malayalam code-mixed data",
-      "authors": "Parvathy Padmakumar, Shreya S. Nair, A. K. Prajisha, S Thara",
-      "abstract": "Introduction Part Of Speech (POS) tagging is a fundamental task in Natural Language Processing (NLP) that assigns grammatical labels to words in a sentence. Code mixed text, which entails switching between two or more languages within a single conversation or a sentence, presents challenges for POS tagging. This investigation entailed a comprehensive study of deep learning approaches for cross linguistic POS tagging, focused on English Malayalam code mixed data prevalent on social media platforms. The study was carried out on linguistically complex and varied English Malayalam code mixed text from social media platforms with informal spellings, language switching, transliteration, slang, and unclear grammatical boundaries, reflecting the characteristics of informal online communication. We provide the first structured analysis of micro macro divergence and rare class behavior in English Malayalam code mixed POS tagging. Methods We evaluated 14 state of the art model configurations that span traditional sequence labeling approaches and multilingual transformer architectures. Models were compared using standard performance metrics prevalent in the domain of data science, supplemented by normalized confusion matrices, error prone tag identification and micro-macro F1 gap analysis. Results Our results showed that CRF (No Lang) emerged as the most balanced model overall on macro F1 (all classes) of 0.8170, while (BiLSTM + CRF) achieved the highest macro F1 (seen classes) of 0.8831, precision of 0.9167, and recall of 0.875, though this reflects strong performance concentrated on frequent tag classes rather than balanced coverage across the full tag set. Notably, the pretrained multilingual transformers (mBERT, MuRIL), despite prior exposure to Malayalam during pretraining, were outperformed on several key metrics by CRF and BiLSTM models trained directly on the code mixed dataset. Discussion This finding was contrary to our expectation that existing multilingual knowledge would translate into a clear advantage on this task and merits further investigation.",
-      "date": "2026-08-28",
-      "url": "https://doi.org/10.3389/fdata.2026.1888885",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Big Data",
-      "direction": "llm",
-      "id": "e150fedf5bc8"
     }
   ]
 }
