@@ -1,6 +1,78 @@
 {
-  "last_updated": "2026-11-29 00:15",
+  "last_updated": "2026-11-30 01:11",
   "papers": [
+    {
+      "title": "TDD-Net: A Metadata-augmented Transformer Framework for Depression Detection from Primary Social Media Data",
+      "authors": "V. Lavanya, Ashok Kumar T. A.",
+      "abstract": "Mental illnesses are on the rise all over the world and there is a need to detect depression through digital footprints in an automated and early manner. The traditional Artificial Intelligence (AI) paradigms do not usually have context-based and user behavioral information. To overcome these shortcomings, this research paper suggested the Transformer-Based Depression Detection Network (TDD-Net) that combined textual information with user-centric behavioral metadata built on a fully primary and consented social media dataset. The data included self-written posts, captions, comments, patterns of interactions and anonymized profile data. Text cleaning, sentiment normalization and tokenization were done by using a systematic preprocessing pipeline.A RoBERTa encoder was used to learn the semantic representation of text, and a metadata embedding network was used to learn longitudinal behavioral signals, including posting frequency, intensity of engagement, and diurnal activity patterns. The linguistic and metadata vectors were fused with a fusion layer and a multi-head attention classification head was applied to predict the risk of depression. This transformer fusion, which is metadata-enhanced, boosted personalization in depression detection. An experimental assessment revealed an accuracy of 97.18, and better precision, recall, and F1-scores. These findings show that the model has high predictive accuracy, and it is used in practice in mental health monitoring.TDD-Net is a big improvement over the conventional text-only approach by making good use of extensive behavioral cues.",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.22266/ijies2026.1130.22",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "International journal of intelligent engineering and systems",
+      "direction": "medical",
+      "id": "542706794e6b"
+    },
+    {
+      "title": "A Survey on Foundation Models for Personalized Federated Intelligence",
+      "authors": "Yu Qiao, Huy Q. Le, Avi Deb Raha, Phuong-Nam Tran, Apurba Adhikary, ...",
+      "abstract": "The rise of large language models (LLMs), such as ChatGPT, Gemini, and Grok, has reshaped the AI landscape. As prominent instances of foundational models (FMs), they exhibit remarkable capabilities in generating human-like content, pushing the boundaries towards artificial general intelligence (AGI). However, their large-scale nature, privacy sensitivity, and substantial computational demands pose significant challenges for personalized customization for end users. To bridge this gap, we present the vision of artificial personalized intelligence (API), which focuses on adapting FMs to individual users while ensuring privacy. As a central enabler of API, we propose personalized federated intelligence (PFI), a new paradigm that not only integrates the privacy benefits of federated learning (FL) with the generalization capabilities of FMs but also places personalization at its core. To this end, we first survey recent advances in FL and FMs that lay the foundation for PFI. We then explore core stages of the PFI pipeline: efficient personalization at the edge, trustworthy adaptation, and adaptive refinement via retrieval-augmented generation. Finally, we highlight future directions for enabling PFI. Overall, this survey aims to lay a foundation for the development of API as a complementary direction to AGI, with PFI as a key enabling paradigm.",
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.1145/3844947",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "ACM Computing Surveys",
+      "direction": "medical",
+      "id": "e7d167387818"
+    },
+    {
+      "title": "LLMCFG-TGen: Using LLM-Generated Control Flow Graphs to Automatically Create Test Cases from Use Cases",
+      "authors": "Zhenzhen Yang, Chenhui Cui, Tao Li, Rubing Huang, Nan Niu, ...",
+      "abstract": "Appropriate test-case generation is critical in software testing and significantly impacts testing quality. Requirements-Based Test Generation (RBTG) derives test cases from software requirements to verify whether or not the system's behavior aligns with user needs and expectations. Requirements are often documented in Natural Language (NL), with use-case descriptions being a popular method for capturing functional behaviors and interaction flows in a structured, readable form. Recently, Large Language Models (LLMs) have shown strong potential for automating test generation directly from NL requirements (including use-case descriptions). However, current LLM-based approaches may not provide comprehensive, non-redundant coverage. They may also fail to capture complex conditional logic in requirements, resulting in incomplete test cases. To address these limitations, we propose a new end-to-end approach that automatically generates test cases from NL use-case descriptions, called Test Generation based on LLM-generated Control Flow Graphs (LLMCFG-TGen). LLMCFG-TGen comprises the following three main steps: (1) CFG Generation: An LLM transforms a use case into a structured, JSON-based Control Flow Graph (CFG) that encapsulates all potential branches; (2) Test-Path Extraction: The generated CFG is traversed to extract a finite set of execution paths; and (3) Test-Case Creation: Finally, the execution paths are used to generate the test cases. To evaluate the proposed approach, we conducted experiments on six use-case datasets covering diverse application domains. The results show that LLMs can effectively construct well-structured CFGs from NL use cases. Compared with two baseline approaches, LLMCFG-TGen generates more complete and structurally consistent test cases by more effectively capturing requirement behaviors and execution flows. Both LLM-based and practitioner-based evaluations further confirm that LLMCFG-TGen produces more comprehensive and logically coherent test cases while reducing manual effort. The findings suggest that combining LLM-based semantic reasoning with structured modeling effectively bridges the gap between NL requirements and systematic test generation.",
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.1145/3872275",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "direction": "medical",
+      "id": "4b7d50be80b2"
+    },
+    {
+      "title": "Patient-Derived Advanced Tumor Models for Functional Drug Screening: From Construction to Precision Oncology",
+      "authors": "Chao Jiang, Zhouting Tuo, Junjiang Ye, Zhaojie Lyu, Ruicheng Wu, ...",
+      "abstract": "Precision oncology has been largely driven by genomic profiling; however, its clinical utility remains limited by the difficulty of reliably translating molecular alterations into therapeutic responses. This gap reflects the dynamic complexity of tumor biology, including intratumoral heterogeneity, microenvironmental interactions, and adaptive resistance. Functional precision oncology (FPO) has therefore emerged as a complementary paradigm that directly measures drug response using patient-specific tumor models. Patient-derived tumor models, particularly patient-derived organoids (PDOs) and patient-derived xenografts (PDXs), provide biologically relevant platforms that preserve key histopathological, genomic, and functional features of the original tumors. These models enable empirical evaluation of therapeutic efficacy and facilitate biomarker discovery and resistance analysis. In this review, we summarize the construction strategies, biological characteristics, and recent technological advances of patient-derived tumor models, with a focus on PDOs and PDXs. We further discuss next-generation systems, including immune- and stroma-inclusive co-cultures, humanized xenografts, and microfluidic tumor-on-a-chip platforms, and examine their integration into medium- and high-throughput drug screening pipelines. We also critically evaluate current limitations, including lack of standardization, time and cost constraints, and insufficient clinical validation. Finally, we highlight future directions involving multi-omics and artificial intelligence, including virtual organoid and digital twin frameworks. Overall, patient-derived tumor models bridge molecular profiling and therapeutic response, advancing phenotype-validated precision oncology.",
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.7150/ijbs.139213",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "International Journal of Biological Sciences",
+      "direction": "cell",
+      "id": "00fa61258bf1"
+    },
+    {
+      "title": "Single‐cell drug screening for new generation of clinical precision medicine",
+      "authors": "Yang‐Qi Liu, Heng Wee Tan, Dandan Wu, Xiao-Yun Zhao, Weizhe Huang, ...",
+      "abstract": "Background Drug screening is a critical step in drug discovery and development, enabling the identification of candidate compounds, therapeutic vulnerabilities, drug‐response patterns, and effective treatment strategies. However, conventional screening models often rely on population‐averaged measurements, which can obscure intercellular heterogeneity, rare drug‐resistant subpopulations or functional substates, and each cell responses to dynamic treatment. Review findings These limitations can be overcome by single‐cell technologies as a powerful approach to resolve molecular, phenotypic, and functional variations at the level of individual cells. Recent advances in single‐cell sequencing, imaging, multi‐omics, microfluidics, and computational analysis have expanded the application of single‐cell approaches in drug‐response profiling, mechanism‐of‐action studies, combination therapy prediction, and precision medicine. This review summarises current progress in single‐cell drug screening, with emphasis on single‐cell detection technologies, cell‐based screening platforms, major disease‐related applications, and translational challenges. Conclusion Finally, we discuss future applications of single‐cell drug screening for clinical precision medicine, including responses to multimodal integration, automation, artificial intelligence‐assisted analysis, and clinically scalable single‐cell screening systems for drug candidates.",
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.1002/ctd2.70225",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Clinical and Translational Discovery",
+      "direction": "cell",
+      "id": "78fdb1cc29e5"
+    },
+    {
+      "title": "AI virtual cells: From static ecosystems to intelligent agents in precision oncology",
+      "authors": "Li Shen, Shiyu Du, Jian He",
+      "abstract": "The tumor microenvironment (TME) is a demanding setting for precision oncology because cellular heterogeneity, spatial organization, treatment-induced transitions, and patient-level uncertainty must be considered together. Artificial-intelligence virtual cells (AIVCs) are emerging as a computational framework for representing context-dependent cellular states and predicting how these states change under genetic, pharmacological, environmental, or temporal perturbations. In this review, we use AIVC as a practical term for a cell-resolved, context-aware digital state that supports a defined, testable transition, and is evaluated using validation matched to that transition. We distinguish complete AIVC implementations from enabling components, including foundation models, spatial-omics models, optimal-transport methods, molecular sensing platforms, agent-based simulators, and patient-level digital twins. The technical workflow is then organized into data acquisition and quality control, representation and multimodal integration, biological and mechanistic priors, perturbation and dynamic prediction, spatial and multicellular modeling, agents and updating, and validation, calibration, and feedback. Representative studies have demonstrated progress in cellular representation, perturbation prediction, spatial-context modeling, preclinical drug prioritization, and selected experimental validation; however, prospective closed-loop and clinical-impact evidence remains limited. Therefore, AIVCs should be viewed as complementary tools for hypothesis generation, experimental prioritization, and uncertainty-aware preclinical support rather than replacements for the experiments and clinical studies required to establish causality, safety, or patient benefit.",
+      "date": "2026-11-28",
+      "url": "https://doi.org/10.1016/j.engmed.2026.100183",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "EngMedicine",
+      "direction": "cell",
+      "id": "b21e24e5225d"
+    },
     {
       "title": "Overlooked and underutilized: prototypes are the missing piece in tabular XAI",
       "authors": "Jacek Karolczak, Jerzy Stefanowski",
@@ -11928,78 +12000,6 @@
       "venue": "Frontiers in Digital Health",
       "direction": "medical",
       "id": "9e74be3cba65"
-    },
-    {
-      "title": "Managing vulnerability: cross-sector reflections on the ethics and equity implications of AI use among young adults with chronic conditions",
-      "authors": "MacKenzie Isaac, Sneha Dave, Terry Adirim",
-      "abstract": "Generation Patient, a global advocacy organization led by young adults with chronic and rare medical conditions, convened a Roundtable in December 2025 to explore the potential and realized impacts of increased AI use in patient care. Across two hours, fifteen participants with a blend of lived, scholarly, and professional expertise engaged in a semi-structured focus group on the benefits and drawbacks of using AI to meet their healthcare needs within and beyond the clinic. Reflexive thematic analysis of the Roundtable transcript shed light on AI's promise to ease the administrative and emotional burden for young adults with complex conditions transitioning into adult care. However, increased use of AI for clinical administrative support raises concerns about patient data protection, stewardship, and equity. The Roundtable also extensively discussed the “double edged sword” of generative and conversational AI's tendency to affirm users' inputs, particularly in the case of mental health companion chatbots. Committed to translating these insights into actionable steps, participants recommended that AI developers and distributors adopt a DesignJustice approach—modeled by the Roundtable itself—to collaboratively build AI tools with end users and health equity experts who can support the creation of ethical standards, marketing strategies, and impact evaluations that focus on reducing harm and maximizing social good. At a policy level, broadening definitions of what constitutes a “medical device” to any AI tool with the capability of processing health-related data will increase the scope of the federal government's obligation and ability to protect patients.",
-      "date": "2026-08-28",
-      "url": "https://doi.org/10.3389/fdgth.2026.1891178",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Digital Health",
-      "direction": "medical",
-      "id": "c92bbb4a9dee"
-    },
-    {
-      "title": "DFGLM-TCM: an integrated knowledge-and experience-driven large language model system for Traditional Chinese Medicine practice",
-      "authors": "Ruikang Zhong, Dianna Liu, Yuewen Dai, Zexing Li, Zilin Song, ...",
-      "abstract": "Abstract Traditional Chinese Medicine (TCM) clinical practice depends on both codified theoretical knowledge and practitioner-specific experience, which differ in their data sources, reasoning patterns, and scope of generalization. We developed DFGLM-TCM, a modular large language model-based service system that separately models these two knowledge types through task-oriented components and coordinates them within a unified multi-task architecture. The knowledge-oriented component integrated a curated 22-GB TCM corpus containing approximately 3 million structured entries, a manually validated knowledge graph with more than 200,000 entities, and retrieval-augmented generation for literature retrieval and general TCM question answering. The experience-oriented component was trained using approximately 5000 authentic outpatient records from a senior TCM practitioner and 2000 expert-reviewed augmented cases to provide practitioner-specific diagnostic and prescription references. Through standardized interfaces and role-based access, the system supports knowledge retrieval, question answering, structured consultation, and prescription reference for clinicians, patients, and students. In an expert-rated evaluation of 100 TCM knowledge questions, DFGLM-TCM achieved the highest descriptive mean score among the evaluated models (4.48 ± 0.76). In 454 independent pulmonary-nodule cases, the experience-oriented component achieved a prescription-consistency score of 8.95 ± 0.63, exceeding that of the model additionally trained with general TCM knowledge (7.52 ± 0.44). A one-month assessment involving 35 physicians at three primary-care institutions suggested favorable short-term usability and acceptance. These findings highlight the value of separating general TCM knowledge from practitioner-specific experience while coordinating task-oriented training and multi-task services within a unified system, and support further evaluation of DFGLM-TCM as an auxiliary reference tool in broader clinical settings.",
-      "date": "2026-08-28",
-      "url": "https://doi.org/10.1186/s13020-026-01512-y",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Chinese Medicine",
-      "direction": "medical",
-      "id": "c1827ce193f2"
-    },
-    {
-      "title": "Inferential planning in the frontal cortex",
-      "authors": "Francesco Donnarumma, Thomas Parr, Karl Friston, James C. R. Whittington, Giovanni Pezzulo",
-      "abstract": "Abstract How the brain plans and maintains sequences of future actions remains a central question in systems neuroscience. Recent studies in the frontal cortex have revealed that multiple elements of a sequence are represented simultaneously in separable neural subspaces, challenging classical serial models of sequential planning. Here, we show that these representations emerge naturally under inferential planning in which sequential actions are inferred from sensory evidence and goals. Using a hierarchical generative model, we reproduce key neural phenomena observed in primate frontal cortex, including the simultaneous activation of multiple plan elements, the emergence of (almost) orthogonal ‘memory’ subspaces, and their reuse across forward and backward sequence tasks. Our approach provides a mechanistic account of how probabilistic inference over control states gives rise to distributed and dynamic neural representations of plans. This framework not only unifies previously disparate findings on planning, working memory, and motor preparation, but also generates novel, testable predictions about the dynamics of active inference, the role of sensory subspaces, and the impact of uncertainty on sequence processing.",
-      "date": "2026-08-28",
-      "url": "https://doi.org/10.1016/j.celrep.2026.117905",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Cell Reports",
-      "direction": "cell",
-      "id": "b857c5eec006"
-    },
-    {
-      "title": "LLM-Driven Cost-Effective Requirements Change Impact Analysis",
-      "authors": "Romina Etezadi, Sallam Abualhaija, Chetan Arora, Lionel Briand",
-      "abstract": "Requirements are inherently subject to change throughout the software development lifecycle. Within the limited budget available to requirements engineers, manually identifying the impact of such changes on other requirements is error-prone and effort-intensive, especially in regulated domains. This can lead to overlooked impacted requirements, which, if not properly managed, can cause serious issues in downstream tasks. Inspired by the growing potential of large language models (LLMs) across diverse domains, we propose ProReFiCIA , an LLM-driven approach to automatically identify impacted requirements when changes occur. We conduct an extensive evaluation of ProReFiCIA using several LLMs and prompt variants tailored to this task. Using the best LLM-prompt combination, ProReFiCIA achieves 85.7% recall on an unseen industrial dataset, demonstrating its effectiveness in identifying impacted requirements. Further, the cost of applying ProReFiCIA remains small, as the engineer only needs to review the predicted impacted requirements, which represent 3.0% of the entire set of requirements. Lastly, incorporating domain knowledge via RAG increases recall to 95.8% while slightly raising the cost to 3.4%.",
-      "date": "2026-08-28",
-      "url": "https://doi.org/10.1145/3844507",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "ACM Transactions on Software Engineering and Methodology",
-      "direction": "llm",
-      "id": "061b2f40d958"
-    },
-    {
-      "title": "Let’s read the log: root cause analysis of railway test execution logs with large language models",
-      "authors": "Rahmanu Hermawan, Alessio Bucaioni, Eduard Enoiu, Wasif Afzal, Mehrdad Saadatmand, ...",
-      "abstract": "Abstract Software quality assurance is pivotal in safety-critical domains such as railway systems, where failures could have catastrophic consequences. In this context, the train control and management system, which enables communication and control across multiple subsystems (such as doors and information panels) within a modern train, and its software must undergo rigorous validation. Alstom Rail Sweden AB employs a digital twin infrastructure to simulate and validate train control and management system software. While this setup improves system-level testing, root-cause analysis of test failures remains a manual, time-consuming bottleneck.In this study, we explore the potential of large language models to automate root cause analysis by interpreting test execution logs generated during digital twin-based testing. We benchmark nine state-of-the-art large language models: Aion-1.0, DeepSeek R1, DeepSeek V3 0324, Mistral Small 3.1 24B, GPT o3-mini, Gemini 2.5 Pro Experimental, QwB 32B, Gemini 2.0 Flash Experimental, and Amazon Nova 2 Lite using zero-shot chain-of-thought prompting to assess their ability to reason about fault patterns in real-world industrial test execution logs. The logs were sourced from Alstom’s digital twin-based testing environment and captured complex operational behaviour typical of embedded, safety-critical systems.Our results show that long-context large language models tended to achieve higher accuracy than smaller models. We also found that when a log exceeded an LLM’s context window, the model failed to reliably predict the root cause. Gemini 2.5 Pro Experimental achieved the best performance with 66.7\\% accuracy and produced strong reasoning in this domain, motivating further research on improving prediction accuracy for log-based root cause analysis.",
-      "date": "2026-08-28",
-      "url": "https://doi.org/10.1007/s11334-026-00657-1",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Innovations in Systems and Software Engineering",
-      "direction": "llm",
-      "id": "cdc7f54592d4"
-    },
-    {
-      "title": "Geographic and perceptual bias in multimodal LLMs: evidence from a global dataset spanning more than 200 cities",
-      "authors": "Hyebin Kim, X W Li, Matías Quintana, Filip Biljecki, Sugie Lee",
-      "abstract": "Multimodal large language models (MLLMs) are increasingly deployed for urban informatics applications, from objective built environment attribute extraction to subjective assessments. However, do MLLMs apply the same standards across regions while executing these urban-related tasks? Are MLLMs reliable and neutral judges? Do they adapt without criticizing, raising concerns about equitable deployment and further hidden bias? Here, we present a geographic red-teaming framework for diagnosing geographic biases in MLLMs applied to image object detection and urban visual perception. Using annotated imagery from more than 200 cities as a standardized benchmark, we demonstrate that MLLMs exhibit significant geographic disparities in both object detection accuracy and perceptual assessments across different regions. Quantitatively, perceptual scores for attributes such as Wealthy and Beautiful dropped by an average of 80% for African cities after geo-referencing, whereas regions such as Asia and North America showed score increases of 26%. A spatial-scale sensitivity test further showed that coordinates, city, country, and continent information produced broadly similar directional shifts, while combined geographic cues generated the strongest perceptual changes. Among the multiple state-of-the-art models, GPT-4o showed the lowest perceptual bias. Our geographic red-teaming stress-tests MLLM performance across underrepresented urban environments, revealing consistent patterns of bias that mirror training-data imbalances. We also provide quantitative metrics for measuring geographic equity in model outputs and establish recommendations for responsible MLLM deployment in urban research. These findings highlight critical limitations in current multimodal AI systems and demonstrate the urgent need for geographically inclusive model development to prevent the perpetuation of urban inequalities through automated analysis systems.",
-      "date": "2026-08-28",
-      "url": "https://doi.org/10.1038/s42949-026-00466-2",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "npj Urban Sustainability",
-      "direction": "llm",
-      "id": "a2ef55ccfb17"
     }
   ]
 }
