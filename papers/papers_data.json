@@ -1,6 +1,54 @@
 {
-  "last_updated": "2026-12-01 08:51",
+  "last_updated": "2026-12-02 15:28",
   "papers": [
+    {
+      "title": "Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models",
+      "authors": "Zhimin Lin, Morunliu Yang, Chen Zhong, Juntao Li, Min Zhang",
+      "abstract": "Process reward models (PRMs) provide fine-grained supervision for multi-step reasoning, but most existing approaches collapse different sources of reasoning failure into a single step-level reward. We identify this issue as plan-step conflation: an incorrect trajectory may arise either from an unreliable plan or from incorrect execution of an otherwise reasonable plan. To address this, we propose Duet-PRM, a generative PRM that separately predicts plan-level reliability and step-level correctness. We construct the required factorized supervision through a fully automated pipeline based on multiple independent executions, without human annotation or auxiliary LLMs. Across four mathematical reasoning benchmarks, the two reward signals provide complementary information, and their combination consistently improves chain discrimination and Best-of-N selection over either component alone. Duet-PRM achieves the highest average Best-of-8 accuracy of 63.4% among the evaluated PRMs, closing 14.0% of the remaining gap between majority voting and oracle accuracy, nearly twice the 7.4% achieved by the strongest competing PRM. Further analysis links higher predicted plan scores to higher reasoning success rates and shows that plan-level evidence can correct selection errors. Beyond post-hoc selection, we further use the two scores to guide replanning and local step repair during generation, improving final-answer accuracy on trajectories with accepted interventions.",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02167v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02167v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "7a83726ee0e7"
+    },
+    {
+      "title": "Looking Back to Forget: Self-Anchored Unlearning Along the Generation Trajectory of Diffusion Language Models",
+      "authors": "Ruihao Pan, Suhang Wang",
+      "abstract": "Masked diffusion large language models (dLLMs) have advanced rapidly and now perform competitively with autoregressive (AR) models. However, machine unlearning for dLLMs remains underexplored. Most existing unlearning methods are designed for AR models and may not transfer directly. We show that naively adapting gradient ascent (GA) and negative preference optimization (NPO) by replacing the intractable likelihood with its evidence lower bound (ELBO) fails to achieve selective forgetting. The model often collapses into empty outputs and then relearns the forget set together with the retain set. For NPO, this substitution also biases the likelihood ratio by the difference between the Jensen gaps of the model being unlearned and its reference. We remove this bias with Ordered NPO (NPO-Ord), which computes the ratio along a single order that mimics the generation trajectory, and find that it forgets more selectively. Building on these findings, we propose SATU (Self-Anchored Generation-Trajectory Unlearning), which aligns unlearning updates with the model's generation trajectory and uses the predictions of a frozen copy of the model on earlier, more heavily masked states as self-anchored target distributions. These distributions provide plausible alternative predictions that suppress the forgotten answers without requiring any external model. Experiments on TOFU and MUSE News with LLaDA and Dream show that the models unlearned by SATU perform close to models retrained without the forget set on both the forget and retain data.",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02055v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02055v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "97ff854b27c8"
+    },
+    {
+      "title": "Closing the Stage Boundary: Inter-Stage Handoff Repair Reduces Over-Refusal in LLM Intention Analysis",
+      "authors": "Xiaodong Li, Mingyuan Ma, Zheyu Zhang",
+      "abstract": "Collaborative large language model (LLM) workflows use two-stage Intention Analysis (IA) defenses--screening safety intent under a non-answering rule before responding--yet exaggerated refusals stall legitimate tasks. Existing remedies target intent extraction or model alignment, overlooking an inter-stage handoff flaw: leaving the first-turn non-answering boundary unclosed while referencing the task indirectly induces over-refusal under fixed intentions. We propose a training-free inter-stage handoff repair pairing an explicit stage-transition declaration with verbatim query re-presentation under fixed intentions and safety restrictions. Across Qwen2.5-7B, Llama-3.1-8B, and Q8_0 Gemma-3-12B on FalseReject-Test, OR-Bench-Hard, and safe XSTest (2,756 prompts per model), our interface cuts paired over-refusal relative to original IA by 3.60-37.83 percentage points across all nine settings while adding zero A-to-D harmful assistance across decidable unsafe XSTest pairs (0/200 on Qwen and Gemma; 1/200 unchanged on Llama). Qwen ablations resolve 276 net refusals by adding stage transition to re-presented queries and 62 by adding query re-presentation after stage transition, confirming that handoff structure--not intent wording alone--governs IA over-refusal. Establishing stage-boundary closure as a key lever for safety-utility calibration, this plug-and-play repair upgrades API and quantized assistants without retraining or internal access.",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01915v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01915v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "e1c1ec212c07"
+    },
+    {
+      "title": "Time-Reversal On-Policy Distillation for Video LLMs",
+      "authors": "Samyak Jha, Harshvardhan Saini, Junho Kim, James M. Rehg",
+      "abstract": "Video language models (Video-LLMs) are becoming increasingly important for understanding and reasoning about visual information, supporting applications such as video question answering, video captioning, and event recognition. While they have become increasingly capable of recognizing objects, scenes, and individual actions in videos, understanding how these events unfold over time remains challenging. In particular, they often struggle to distinguish a video from the same video played backwards, revealing a weakness in their ability to capture temporal directionality. We observe that Video-LLMs encode temporal direction information in their intermediate hidden representations, yet fail to reliably express it in their predictions. To address this, we employ temporal reversal as a source of counterfactual supervision: by considering a video alongside its exact reversal, we encourage the model to distinguish predictions associated with the correct temporal ordering from those associated with the opposite ordering. We propose time-reversal on-policy distillation (TRoD), which trains a student to selectively amplify the direction-sensitive component of a frozen teacher's predictions while retaining their shared, direction-invariant information, without requiring directional labels, external rewards, or architectural changes. We provide theoretical analysis to explain how TRoD improves temporal directionality and demonstrate its effectiveness across multiple Video-LLMs, improving the average score across eight temporal benchmark measures.",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.01875v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01875v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "218c9b7e52c8"
+    },
     {
       "title": "ARTIFICIAL INTELLIGENCE A REVOLUTIONARY HEALTHCARE TECHNOLOGY IN PHARMACEUTICAL SCIENCES",
       "authors": "",
@@ -12,6 +60,30 @@
       "venue": "International Journal of Biology Pharmacy and Allied Sciences",
       "direction": "cell",
       "id": "e3225e39d5a2"
+    },
+    {
+      "title": "Agentic artificial intelligence in drug therapy: Autonomous systems for precision prescribing and clinical decision-making",
+      "authors": "Shoheb Shakil Shaikh, Kedar Mathpati, Vishal Vijay Pande, Vaibhav Sudhakar Wagh",
+      "abstract": "Agentic artificial intelligence (Agentic AI) represents a transformative paradigm in healthcare by enabling autonomous, goal-oriented systems capable of perceiving clinical environments, reasoning over multimodal data, making evidence-based decisions, and continuously learning from outcomes. Unlike conventional artificial intelligence models that primarily perform predictive or analytical tasks, Agentic AI integrates large language models, machine learning, reinforcement learning, knowledge graphs, and autonomous software agents to support dynamic clinical decision-making with minimal human intervention. Agentic AI can further enhance medication management by automating clinical workflows, improving adherence monitoring through digital therapeutics and wearable devices, and facilitating personalized treatment recommendations based on patient-specific biological, clinical, and behavioral data. Recent advances in multimodal foundation models, digital twins, electronic health records, and federated learning have accelerated the development of autonomous clinical systems capable of supporting clinicians across diverse therapeutic domains, including oncology, cardiology, infectious diseases, and metabolic disorders. Despite these promising developments, significant challenges remain regarding explainability, algorithmic bias, cybersecurity, data privacy, ethical governance, regulatory approval, medico-legal accountability, and interoperability within healthcare ecosystems. Addressing these issues is essential for the safe and responsible implementation of Agentic AI in routine clinical practice. This review comprehensively examines the technological foundations, current applications, clinical evidence, implementation challenges, regulatory considerations, and future perspectives of Agentic AI in precision drug therapy. It highlights how autonomous intelligent systems are reshaping modern pharmacotherapy and provides strategic insights into their integration within next-generation precision medicine, ultimately supporting safer, more effective, and patient-centered therapeutic decision-making.",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.18231/j.ijrimcr.49742.1796014663",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "International Journal of Recent Innovations in Medicine and Clinical Research",
+      "direction": "medical",
+      "id": "f70ad4f1c392"
+    },
+    {
+      "title": "Monoamine oxidase inhibitors in central nervous system disorders: therapeutic applications, drug discovery strategies, and translational challenges",
+      "authors": "Jianyu Dang, Guanglin Liu, Xiao Li, Yan Xiaohui, Yunu Ma, ...",
+      "abstract": "Central nervous system (CNS) disorders are characterized by complex etiologies and pronounced clinical heterogeneity. The existing treatment is mainly based on symptom control, anAd the drug targets that can take into account the clarity of mechanism and the potential of cross-disease application are still relatively limited. Monoamine oxidase (MAO), localized to the outer mitochondrial membrane, catalyzes the metabolism of monoamine neurotransmitters, including serotonin, norepinephrine, and dopamine. Beyond its role in neurotransmitter turnover, MAO is implicated in oxidative stress, mitochondrial dysfunction, and neuronal injury, and has therefore remained a major focus of research in Alzheimer’s disease (AD), Parkinson’s disease (PD), and depression. This review summarizes the biological basis of MAO, the classification of MAO inhibitors, and strategies for their discovery and screening. It traces the evolution of related approaches from crude enzyme preparations and recombinant enzyme systems to structural biology, computer-aided drug design, and artificial intelligence-assisted screening, and highlights recent progress in representative monoamine oxidase inhibitors (MAOIs) for cognitive impairment, movement disorders, and treatment-resistant depression. Overall, classical irreversible MAOIs continue to retain clinical value, and MAO-B inhibitors have shown well-defined symptomatic benefits in Parkinson’s disease. In addition, dual-target acetylcholinesterase/monoamine oxidase B (AChE/MAO-B) inhibitors and other multitarget strategies represent promising avenues for therapeutic development in Alzheimer’s disease. Looking ahead, the integration of structural biology, computer-aided virtual screening, and biomarker-based patient stratification may accelerate the transition of MAO-targeted therapy from empirical treatment toward precision intervention.",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.3389/fphar.2026.1985344",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Frontiers in Pharmacology",
+      "direction": "cell",
+      "id": "825f07a3302c"
     },
     {
       "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
@@ -11928,78 +12000,6 @@
       "venue": "International journal of intelligent engineering and systems",
       "direction": "medical",
       "id": "46bc7c1ab063"
-    },
-    {
-      "title": "How Close to the Frontier? Measuring the Fidelity of Deployable Open-weights LLMs to a Frontier Reference for Clinical Phenotype Extraction",
-      "authors": "Tomi Thomo, Alex Thomo",
-      "abstract": "Frontier large language models read clinical narratives at near expert level, but hospitals often cannot deploy them: privacy regulation, data-residency rules, and on-premises requirements forbid sending patient text to a cloud service.The deployable alternative is a small open-weights model run locally.We ask a scoped fidelity question: how closely do such models reproduce a frontier reference for clinical phenotype extraction (cohort identification from records, not bedside diagnosis)?On a 500-case subset of PMC-Patients and six guideline-defined cardiometabolic conditions, we place seven self-hostable open-weights models between a keyword floor and a frontier ceiling, the consensus of two frontier models.The strongest reach macro-F1 of about 0.95 against the ceiling; under a realistic deployment prompt, a 14B model matches a 70B (no significant difference), and a three-small-model ensemble significantly outscores the standalone 70B, at far lower hardware cost.Once self-hosted, a case carries no per-call cost, so deployment becomes a hardware decision.We release the benchmark, reference, and code.",
-      "date": "2026-08-29",
-      "url": "https://doi.org/10.22266/ijies2026.0930.14",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "International journal of intelligent engineering and systems",
-      "direction": "medical",
-      "id": "f20134b25539"
-    },
-    {
-      "title": "MRIo3DS-Net: a mutually reinforcing images to 3D surface RNN-like framework for model-adaptation indoor 3D reconstruction",
-      "authors": "Chang Li, Jiao Guo, Yufei Zhao, Yongjun Zhang, Gang Xiong",
-      "abstract": "Currently, deep neural networks (DNNs) have made some progresses in local region feature extraction, image matching under difficult conditions and point cloud surface optimization in photogrammetry and computer vision. However, there have been being no reports on an end-to-end high-accuracy 3D reconstruction network that integrated point cloud generation (i.e., dense image matching) and 3D surface optimization. Moreover, deep-learning-based 3D reconstruction networks are often difficult to apply to new dataset tasks. Therefore, this paper is the first to propose an end-to-end framework of mutually reinforcing images to 3D surface recurrent neural network (RNN)-like (MRIo3DS-Net) for model-adaptation indoor 3D reconstruction, where multi-view dense matching and point cloud surface optimization are mutually reinforced by a RNN-like structure rather than being treated as a separate issue. The characteristics and advantages of this framework are as follows: (1) In the multi-view dense matching module (MVDMM), the model-adaptation strategy is used to fine-tune and optimize a Transformer-based multi-view dense matching DNN, so that it has the higher image feature for matching and detail expression capabilities; (2) In the point cloud surface optimization module (PCSOM), the 3D surface reconstruction network based on 3D implicit field is optimized by using model-adaptation strategy, which solves the problem of point cloud surface optimization without knowing normal vector of 3D surface. Especially, to improve and finely reconstruct 3D surfaces from point cloud, smooth loss function with an edge-preserving strategy is proposed and added to this module; (3) The proposed MRIo3DS-Net is a RNN-like framework, which utilizes the finely optimized 3D surface obtained by PCSOM to recursively reinforce the differentiable warping for optimizing MVDMM. This refinement leads to achieving better dense matching results, and better dense matching results leads to achieving better 3D surface results recursively and mutually. Hence, model-adaptation strategy can better collaborate the differences between the two network modules, so that they complement each other to achieve the better effect; (4) To accelerate the transfer learning and training convergence from source domain to target domain, a multi-task loss function based on Bayesian uncertainty is used to adaptively adjust the weights between the two networks loss functions of MVDMM and PCSOM; (5) In this multi-task cascade network framework, theoretically, the two aforementioned modules possess the inherent potential to be replaced by arbitrary corresponding state-of-the-art (SOTA) networks to achieve better 3D reconstruction results. We tested performance of MRIo3DS-Net in the DTU, Tanks and Temples datasets by comparison experiments and ablation experiments with SOTA networks. The results show that MRIo3DS-Net has achieved the best performance and can reconstruct various indoor scenes reliably, completely and accurately. MRIo3DS-Net can provide a new end-to-end framework for high-accuracy indoor 3D reconstruction and has certain potential for the new target domain task.",
-      "date": "2026-08-29",
-      "url": "https://doi.org/10.1016/j.isprsjprs.2026.08.035",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-      "direction": "cell",
-      "id": "e9a698d2bdc9"
-    },
-    {
-      "title": "Millimeter-wave directed energy-mediated neural cell injury: insights into protein degradation and cell injury mechanisms",
-      "authors": "Mojtaba Golpich, Hamad Yadikar, Talib Saafir, Sherifdeen Onigbinde, Joy Solomon, ...",
-      "abstract": "Background: Millimeter-wave directed energy (mmWave DE) is increasingly used in telecommunications and military applications, yet its biological effects on neuronal systems remain unclear. To characterize the spatially dependent cellular and molecular impacts of 34.14 GHz mmWave DE exposure on mouse neuroblastoma (N2A) cells as a model system. Methods: N2A cells were exposed to mmWave DE for 48 hours, generating three defined zones: Center (direct exposure), Penumbra (peripheral exposure), and Control. Morphological changes were evaluated by microscopy; viability and membrane integrity were assessed via MTT and LDH assays. Cytoskeletal protein degradation (αII-Spectrin, Vimentin) was measured by Western blot. Label-free LC-MS/MS proteomics, Gene Ontology (GO), Ingenuity Pathway Analysis (IPA), and Pathway Studio were used to define global molecular responses. Results: < 0.0001), and elevated LDH release, consistent with necrosis. Western blot revealed increased proteolysis of αII-Spectrin and Vimentin. Proteomic profiling identified >180 dysregulated proteins in the Center and 34 in the Penumbra, affecting cytoskeleton organization, mitochondrial function, and RNA processing. GO and IPA indicated activation of apoptosis, ER stress, and necrosis pathways, with inhibition of translation and cell movement. Pathway mapping linked DE-altered proteins to neurodegenerative and injury-relevant processes. Conclusion: mmWave DE exposure induces graded cellular injury, ranging from stress adaptation in peripheral regions to proteostasis collapse and structural failure in direct-hit zones. These findings support reconsideration of mmWave safety standards and highlight parallels with neurodegenerative mechanisms.",
-      "date": "2026-08-29",
-      "url": "https://doi.org/10.1186/s11658-026-01003-w",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Cellular & Molecular Biology Letters",
-      "direction": "cell",
-      "id": "595eb425d9a7"
-    },
-    {
-      "title": "Cognitive UAV-driven agro-surveillance framework for predicting crop stress–induced yield loss using spatio-temporal learning and adaptive irrigation control",
-      "authors": "S. Selvakumar, D. Venugopal",
-      "abstract": "Precision agriculture is becoming more and more of a challenge that requires the use of intelligent systems that are able to predict stress and prevent yield loss before it is too late. Traditional methods of agricultural surveillance are predominantly reactive with irrigation demands being based on thresholds or individual yield forecasts models that do not represent the intricate spatio-temporal interactions that exist between crop physiology, soil status, and environmental stresses. Besides, the majority of the current practices do not have an autonomous decision-making approach to preventive intervention which leads to inefficient use of water and slows down the response to stress. This paper suggests a cognitive UAV-assisted agro-surveillance system to predict yield vulnerability caused by crop stress and optimize adaptive irrigation with the help of spatio-temporal deep and reinforcement learning. The framework combines UAV-obtained RGB and multispectral and thermal imagery with measurements of soil sensors and meteorological data obtained with the Crop Health and Environmental Stress Dataset. A new GeoSpatio-TRiNet model is used to acquire long-range spatial relationship, time stress development, and diffusion of stresses across agricultural regions. The model predicts the vulnerability trajectories of the stress instead of the direct yield regression, and this allows early detection of yield risk. Such predictions serve to generate a cognitive environmental state of a Soft ActorCritic (SAC) reinforcement learning agent that autonomously computes zone-based irrigation behaviors to reduce the recurrence of stress at the minimum water usage cost. As shown by the results of the experiment, the proposed framework has a stress forecasting accuracy of 96.3% and performs much better than the traditional machine learning, CNN-based, and transformer-based baselines. The system also decreases the predicted yield vulnerability by 46.6 and enhances water-use efficiency by 41.1 as compared to irrigation strategies based on rules. The results confirm the usefulness of spatio-temporal intelligence with predictive control in terms of effectiveness, and the proposed framework is a scalable and sustainable solution to precision agriculture of the next generation.",
-      "date": "2026-08-29",
-      "url": "https://doi.org/10.1038/s41598-026-68174-6",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Scientific Reports",
-      "direction": "llm",
-      "id": "6609a3f242c2"
-    },
-    {
-      "title": "Does AI strengthen business leadership decision making: literature review",
-      "authors": "Alifah Widya Rachmawati, Syamsul Hadi, Eni Purnasari, Ong Lin Dar",
-      "abstract": "Purpose - Examining how the interaction between Artificial Intelligence (AI) capabilities and organizational leadership dynamics can strengthen business strategic decision-making processes. Design/methodology/approach – A Systematic Literature Review (SLR) methodology following the PRISMA protocol was employed. Data were screened from the Scopus database up to July 2026, resulting in a final cohort of 30 English-language scholarly journal articles for qualitative analysis. Originality - Introducing the concept of \"Algorithmic Bounded Rationality\" to explain AI limitations (such as data bias, contextual rigidity, and factual inaccuracies) and developing a \"Triple Helix\" model that emphasizes the importance of synergy between machine precision and human cognitive curation (human-in-the-loop governance). Findings and Discussion – The effectiveness of AI is not technologically deterministic; AI capabilities—ranging from predictive analytics to generative models—require organizational mediators such as ethical leadership, a digital mindset, and strategic ambidexterity. AI acts as a cognitive prosthesis that frees up a leader's capacity from routine operational tasks, yet it still requires the contextual intuition and ethical governance of human leaders. Most literature focuses on quantitative or conceptual approaches, while in-depth, case-study-based qualitative research remains very limited. Conclusion – AI does not replace the role of executive leaders; instead, it serves as a cognitive aid. Organizations that successfully integrate AI's computational precision with ethical and responsive human leadership achieve the greatest competitive advantage. Keywords – Artificial Intelligence, Leadership Decision Making, Dynamic Managerial Capabilities, Algorithmic Bounded Rationality, Human AI Complementarity",
-      "date": "2026-08-29",
-      "url": "https://doi.org/10.58765/ijemr.v4i2.452",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "INTERNATIONAL JOURNAL OF ECONOMICS AND MANAGEMENT REVIEW",
-      "direction": "llm",
-      "id": "5c02e47d8a7a"
-    },
-    {
-      "title": "Deep learning-based segmentation of the maxillary sinus on panoramic radiographs using MedSAM and DeepLabv3+",
-      "authors": "Yong Chan Park, Sang Jun Lee, Han-Gyeol Yeom, Wan Lee, Juha Park, ...",
-      "abstract": "Abstract Background Panoramic radiographs are used in dental practice because of low radiation dose, patient comfort, and rapid acquisition. However, segmentation of the maxillary sinus remains difficult because of superimposed anatomical structures. We evaluated the performances of MedSAM and DeepLabv3+, two advanced segmentation models, for delineating the maxillary sinus on panoramic radiographs. Methods A total of 1,046 panoramic radiographs were retrospectively collected from a dental hospital and a private clinic. Maxillary sinus boundaries were manually annotated by two oral and maxillofacial radiologists and one general dentist, using the VGG Image Annotator. The dataset was randomly divided into training, validation, and test sets in a 60:20:20 ratio. Binary masks were generated, and segmentation was performed using MedSAM and DeepLabv3 + in Python. DeepLabv3 + was trained from scratch, while MedSAM was fine-tuned from pretrained weights. Model performance was evaluated using Dice Similarity Coefficient (DSC), Intersection over Union (IoU), precision, recall, F1-score, Normalized Surface Distance (NSD), and 95th percentile Hausdorff Distance (HD95). Results Both MedSAM and DeepLabv3 + demonstrated high segmentation performance for maxillary sinus delineation on panoramic radiographs. MedSAM achieved significantly higher overall segmentation performance than DeepLabv3+, with superior DSC (0.9570 ± 0.0169 vs. 0.9534 ± 0.0101, p < 0.001), IoU (0.9183 ± 0.0299 vs. 0.9124 ± 0.0185, p < 0.001), recall ( p < 0.001), F1-score ( p < 0.001), and HD95 (0.0161 ± 0.0081 vs. 0.0199 ± 0.0053, p < 0.001). DeepLabv3 + demonstrated significantly higher precision ( p = 0.002). Although MedSAM provided superior segmentation accuracy, DeepLabv3 + required substantially fewer model parameters and floating-point operations, indicating greater computational efficiency. Conclusions Although MedSAM demonstrated superior segmentation performance, this advantage should be interpreted in light of its substantially higher computational cost. DeepLabv3 + achieved high segmentation performance with considerably greater computational efficiency, highlighting the importance of balancing segmentation accuracy and computational practicality when selecting models for clinical application. These findings demonstrate the technical feasibility of deep learning–based maxillary sinus segmentation on panoramic radiographs. Nevertheless, further validation using diverse institutions, imaging protocols, and pathological conditions is required before routine clinical implementation.",
-      "date": "2026-08-29",
-      "url": "https://doi.org/10.1186/s12903-026-09746-w",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "BMC Oral Health",
-      "direction": "llm",
-      "id": "1daa39364a3e"
     }
   ]
 }
