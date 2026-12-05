@@ -1,6 +1,78 @@
 {
-  "last_updated": "2026-12-03 20:04",
+  "last_updated": "2026-12-05 01:34",
   "papers": [
+    {
+      "title": "Recent Advances in Gene Editing Applied to Biotechnology",
+      "authors": "Israel Quiroga-Montes, José Aguilera, María Cristina Miranda-Vergara, José Luis Sánchez‐Salas, Alfredo C. Benítez-Rojas",
+      "abstract": "Gene editing, spearheaded by the CRISPR/Cas9 system, has revolutionized biotechnology by enabling precise modifications, with applications impacting agriculture, biomedicine, and industrial biotechnology. Our review traces the evolution from ZFN and TALENs to advanced base editors and prime editors, which increase precision without requiring double-strand breaks. In the agri-food sector, improvements in yield, nutritional quality, and climate resilience stand out, including the de novo domestication of wild species. The paper also explores its potential to optimize industrial bioprocesses and drug development within the global bioeconomy. However, commercial success depends on overcoming bottlenecks and harmonizing regulatory frameworks that vary across product- and process-based approaches. The convergence of gene editing and computational analysis (Artificial Intelligence) promises to usher in a new era of biotechnological innovation.",
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.3390/jgbg1030022",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Journal of Genome Biotechnology and Genetics",
+      "direction": "cell",
+      "id": "3a5f9a6ac5bf"
+    },
+    {
+      "title": "Advances in algorithm-driven tomographic volumetric (bio)printing toward an AI-led future",
+      "authors": "Dan Ye, Yunhai Lin, 呼新荣 Hu Xinrong, Jinpeng Chen, Liming Lian, ...",
+      "abstract": "Tomographic volumetric printing (TVP) is an emerging three-dimensional (3D) technique that enables rapid, layer-free fabrication of sophisticated structures via multi-angle light projection. While tomographic volumetric bioprinting (TVBP) extends to print with living cells, allowing for fast fabrication of cell-laden 3D constructs. Our continuous work and the rapid developments on TVP/TVBP (TV(B)P) encourage us to review the current challenges faced by TV(B)P and the recent trend in algorithm-based optimization vs artificial intelligence (AI)-based optimization. This review summarizes recent algorithmic advances in TV(B)P, with emphasis on algorithmic strategies for improving printing resolution and fidelity, including optimization of light refraction, scattering, and iterative reconstruction. We further explore the emergence of AI-based TV(B)P, enabling automatic parameter optimization, adaptive exposure control, accelerated slicing, and automated quality assessment. Furthermore, we compare the differences between algorithm-based and AI-based strategies, as well as the difference between AI-driven TV(B)P, by which the system is granted autonomous decision-making power at critical stages of manufacturing, and AI-assisted TV(B)P, by which efficiency, robustness, and interpretability are enhanced without replacing existing physical or algorithmic models. In summary, this review offers insights into the future directions of AI-based TV(B)P in materials science, biomedical engineering, and advanced manufacturing.",
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.1088/2631-7990/aec2b4",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "International Journal of Extreme Manufacturing",
+      "direction": "cell",
+      "id": "6ea76a23f8be"
+    },
+    {
+      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "authors": "Sara Rosenthal, Siva Sankalp Patel, Kshitij Fadnis, Sadhana Kumaravel, Danish Contractor",
+      "abstract": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We analyze 11 IF benchmarks to identify gaps in what they test and instantiate a shared suite of 78 constraint types from the instructions for comparison on a common scale. Reasoning directives and in-context examples are rare, while unsolvable instructions are nearly absent. To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable. A synthetic pipeline generates each instruction together with its verifiers and a hardening filter selects the final items. On the 1,300 items outside Unsolvable, the best frontier model scores .37 and the best local model scores .25 STRICT (items passing all verifiers), compared with .70-.95 on existing benchmarks, and models fail most on the gap splits. We release the benchmark and verifiers under the Apache 2.0 license at https://github.com/IBM/PLAIDEval.",
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06258v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06258v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "23a1b069cd29"
+    },
+    {
+      "title": "On the use and limitations of large language models in historical scholarship",
+      "authors": "Holle Meding, Aurel Daugs",
+      "abstract": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) through a case study of GDR memory discourse and advocate a critical, use-specific engagement with LLMs.",
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06215v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06215v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "ad9cf12ef549"
+    },
+    {
+      "title": "Emergent Symbols or Reasoning Shortcuts?",
+      "authors": "Xin Zhang, Victor S. Sheng",
+      "abstract": "Can large language models truly form symbolic representations on their own during reasoning? Recent research provides a positive answer on a simple task. A model continues \"cat dog cat sun moon\" with \"sun\" and \"cat dog dog sun moon\" with \"moon\". Internally, a variable recording whether each token is A or B in an ABA or ABB pattern is considered an emergent symbol. It is unclear whether the network reads the role from the pattern or from the token itself, the latter being a known reasoning shortcut in neuro-symbolic learning. We prove when the training data cannot distinguish between these two approaches, for example, when \"cat\" and \"sun\" always appear as A, and \"dog\" and \"moon\" always appear as B. Even the common test of swapping all token roles can be fooled by a false solution. Semantic loss, fixed symbolic programs, and training with swapped internal states cannot completely eliminate these solutions, but adding training prompts with various role swaps or using an architecture that only considers which tokens are equal can eliminate them. In experiments with fixed roles and a large vocabulary, a 6-layer transformer trained from scratch initially reads the pattern, then, while maintaining training accuracy, switches to remembering the role of each token. This demonstrates the known transience of in-context learning, while standard interventions on this variable remain successful. With the same training amount, 12-layer transformers mostly keep reading the pattern. Pre-trained Gemma 2 and Llama 3.1 still read the pattern after fine-tuning with fixed roles.",
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06114v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06114v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "2f2095a7131b"
+    },
+    {
+      "title": "Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs",
+      "authors": "Harel Mendelman, Shaked Brody, Roi Ronen, Tsachi Blau, Niv Nayman...",
+      "abstract": "Masked Diffusion LLMs can accelerate language generation through parallel decoding, but unmasking incompatible token combinations can degrade quality. Recent attention-based dependency-aware samplers construct a graph where the masked positions are nodes and the edges correspond to direct attention map weights. Though achieving impressive acceleration, these consider only direct or single-hop relations in the graph, disregarding multi-hop connectivity. We introduce GRID -- Graph Resistance Independent Decoding -- a training-free sampler that replaces the direct-edge coupling score with effective resistance, a parameter-free connectivity measure that aggregates both direct and indirect routes between masked positions. To analyze how samplers perform on complex multi-hop graph structures, we introduce Dep-Bench, a controlled benchmark with five datasets spanning four graph structures and known dependencies at varying depths. On Dep-Bench, GRID's advantage over direct-edge methods grows consistently with depth. On ParallelBench, a public benchmark focused on parallel decoding, GRID achieves up to 2x decoding-step speedup over the fastest competing sampler, for a given quality threshold of 95% of the category-level top-1 score. Finally, across 16 leading model and LLM reasoning benchmark combinations, GRID achieves 3-10x speedup over top-1 decoding and 7-11% improvement over the fastest competing sampler, at comparable accuracy. The combined results validate that multi-hop connectivity is a valuable and underutilized signal for dependency-aware parallel decoding.",
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06029v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06029v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "6e3daca68ecc"
+    },
     {
       "title": "Pretraining Finnish ModernBERTs",
       "authors": "Akseli Reunamo, Laura‐Maria Peltonen, Hans Moen, Sampo Pyysalo",
@@ -11928,78 +12000,6 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "8f53fe2e19a6"
-    },
-    {
-      "title": "Improving Information Extraction with Learned Queries",
-      "authors": "Omar Sharif, Soroush Vosoughi, Nikhil Singh",
-      "abstract": "When information extraction fails, a natural instinct is to improve the model doing it: for example, by scaling it up or refining its reasoning. In this paper, we show that another part of the pipeline matters at least as much: the queries used to elicit this information. Across four clinical benchmarks and five LLMs, improving the question design alone raises performance by 18.6 F1-score points, i.e. more than using larger extraction models. To make such question design learnable, we introduce List of Questions (LoQ), which generates document-specific question sets, and FeedQ, a feedback-driven optimization method that iteratively refines questions against extraction outcomes. The resulting optimized questions can be used to train lightweight generators: with fine-tuning, 4B-parameter models match or outperform expert-derived baselines and substantially exceed the performance of much larger untuned models. We release a dataset of 12,820 optimized questions to support a broader shift in information extraction research toward treating question design as a first-class problem.",
-      "date": "2026-08-31",
-      "url": "https://arxiv.org/abs/2608.31058v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.31058v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "8e18a8050de4"
-    },
-    {
-      "title": "Evidence-Bounded Mental Health Reasoning from Heterogeneous Speech Protocols",
-      "authors": "Chengyuan Gao, Jiang Wu, Tao Lu, Jiayan Guo, Mingkun Xu...",
-      "abstract": "Computational mental health screening using multimodal speech and text has shown great promise. However, existing models often assume all clinical speech protocols carry equivalent evidentiary validity. In reality, heterogeneous protocols, from free interviews to fixed reading tasks, support fundamentally different evidence. Forcing uniform reasoning flattens these boundaries, causing models to hallucinate symptoms from irrelevant text or overclaim support. Even advanced long chain-of-thought LLMs fail to resolve this issue, as free-form reasoning can exacerbate boundary violations. To address this, we reformulate multimodal screening as an evidence-bounded reasoning problem. We introduce the Evidence Package Benchmark, integrating 1,870 packages across six heterogeneous sources with explicit modality masks and evidence permissions. We further propose EviBound, a protocol-aware evidence control framework. Unlike direct LLM prompting, EviBound uses a profile-aware planner to restrict reasoning scope, orchestrates evidence tools via five-way acoustic consensus, and enforces a boundary critic to suppress unsupported claims. Empirical results show EviBound achieves a held-out test Depression AUROC of 0.8658, exceeding the strongest direct omni-modal baseline by +0.0811 AUROC while maintaining zero claim violations. Our work moves beyond unconstrained accuracy toward evidence-consistent, protocol-aware systems for safer clinical NLP research.",
-      "date": "2026-08-31",
-      "url": "https://arxiv.org/abs/2608.31014v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.31014v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "649b1ebba804"
-    },
-    {
-      "title": "TRIPPULSE: Multi-Agent Travel Planning with Review-Grounded Reasoning",
-      "authors": "Priyanshu Karmakar, Borru Vijay Sai, Shubhojit Mallick, Abhik Jana, Shreya Ghosh...",
-      "abstract": "Travel itinerary generation requires balancing strict spatio-temporal constraints with human preferences. Existing LLM-based planners mainly rely on structured attributes and pre- defined traveler personas, but real travel deci- sions are often shaped by reviews that reveal experiential factors such as comfort, safety, ser- vice quality, ambiance, crowding, and hidden risks absent from structured databases. Incor- porating such review information is therefore critical to realistic, user-centric itinerary gen- eration. We propose TRIPPULSE1, a multi- agent framework for review-grounded travel planning. Instead of relying on a monolithic planner (and face context and reasoning bot- tlenecks), TRIPPULSE2 decomposes itinerary generation into specialized agents (each op- erating over localized contexts) for accom- modations, transportation, meals, attractions, and events, coordinated through a global or- chestrator with scheduling mechanisms that enforce temporal and budget feasibility. We augment TRIPCRAFT with 100K+ real-world reviews and introduce Review-Grounded Per- sona Alignment (RGPA), an LLM-as-a-Judge metric for evaluating alignment with human- centric travel experiences. Experiments across multiple trip durations and diverse proprietary and open-source models show that TRIPPULSE maintains strong constraint satisfaction while generating more personalized and experien- tially grounded itineraries.",
-      "date": "2026-08-31",
-      "url": "https://arxiv.org/abs/2608.30924v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.30924v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "eca0ab58737a"
-    },
-    {
-      "title": "When Does Predictor-Based RL Align with Human Perception? A Study of Subjective Rewards in Codec-Based Speech Language Models",
-      "authors": "Joonyong Park, Jerry Li",
-      "abstract": "Codec-based text-to-speech (TTS) models make language-model post-training applicable to speech generation, but it remains unclear when learned perceptual predictors can serve as reinforcement learning rewards without losing alignment with human listeners. We study this question with Group Relative Policy Optimization (GRPO) using learned rewards for anime-like speaking style, naturalness, likability, and arousal. To prevent perceptual rewards from being optimized through transcript drift, we introduce a character error rate (CER) zone constraint and compare policy optimization with Best-of-$N$ reranking under the same reward gate. Across single-reward runs, each reward primarily improves its own target metric, showing that subjective predictors are not interchangeable quality surrogates. Multi-rater A/B tests further show uneven human transfer, while a reward-gap analysis separates average transfer from within-axis calibration: signed reward gaps significantly predict listener choices in the pooled analysis, whereas residual CER gaps do not, but per-axis calibration remains heterogeneous. Best-of-8 is a strong human-level baseline and is not clearly worse than GRPO perceptually, suggesting that GRPO should be viewed as amortizing reward-selected behavior into the policy rather than uniformly outperforming reranking. These results support analyzing subjective speech rewards as predictor-axis-base tuples and provide practical diagnostics for selecting rewards before multi-reward speech post-training.",
-      "date": "2026-08-31",
-      "url": "https://arxiv.org/abs/2608.31035v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.31035v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "3d3461b0fb9f"
-    },
-    {
-      "title": "One Policy Is Enough: Single-Agent Reinforcement Learning Outperforms Tree Search for Chemistry Tool Learning",
-      "authors": "Armin Dariani, Sifan Wu, Bang Liu, Entao Yang",
-      "abstract": "Chemistry questions often demand exact computation and database lookups that a language model cannot supply from its parameters, so it must reach for external tools. Tool use here is a three-part problem: select the right tool from a large pool, fill it with correctly typed arguments, and chain calls so that each consumes the outputs of the last. CheMatAgent, a previously published system, addresses this with hierarchical evolutionary MCTS: separate policy and execution models searching tool-call trees under two learned critics, one regressed partly onto GPT-assigned scores. We show that a single policy suffices. Our model interleaves reasoning, tool calls, and returns in one left-to-right generation, trained by a supervised warm-up and then outcome-level reinforcement learning against a programmatic reward read directly off the gold call chain, which leaves no learned critic and no judge in the training loop. On ChemToolBench multiple-tool comprehensive chemistry, on both backbones CheMatAgent use, we improve Tool F1 by 5.5% and Return F1 by 9.6% on Qwen-2.5-7B, and by 3.7% and 3.9% on Llama-3.1-8B, compared with their strongest search configuration, at one model invocation per question, against a search whose cost grows with the tree; we also lead answer Pass Rate on Qwen-2.5-7B.",
-      "date": "2026-08-31",
-      "url": "https://arxiv.org/abs/2608.30952v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.30952v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "17ec255c094a"
-    },
-    {
-      "title": "S3C-LLM: Skill-Code Guided Agentic Language Models for Spectrum-to-Structure Elucidation",
-      "authors": "Xuanle Zhao, Xinyuan Cai, Xiang Cheng, Bo Xu",
-      "abstract": "Spectroscopic structure elucidation is central to molecular analysis, but recent Large Language Model (LLM)-based methods mostly formulate it as direct spectrum-to-SMILES generation. Although this paradigm can leverage paired spectral data, it does not explicitly model the analytical workflow used by spectroscopists, such as diagnostic peak interpretation, fragment reasoning, formula constraints, and chemical consistency checking. In this paper, we introduce S3C-LLM, a skill-guided and code-grounded agentic LLM for spectrum-to-structure elucidation. Rather than directly predicting a molecule, S3C-LLM retrieves modality-specific spectroscopy skills, executes analysis code to instantiate these skills on the input spectra, and integrates the resulting peak-level evidence and formula constraints before generating SMILES. Specifically, we contribute a self-evolving spectroscopy skill library, a thinking-augmented skill-code trajectory construction pipeline, and a two-stage training strategy that teaches Qwen3-4B through supervised fine-tuning (SFT) followed by our proposed step-level reinforcement learning (RL). Experiments on diverse benchmarks show that S3C-LLM consistently outperforms current general LLMs and spectrum-specific models across spectra, while using less than 1/10th of SpectraLLM's training corpus.",
-      "date": "2026-08-31",
-      "url": "https://arxiv.org/abs/2608.30910v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.30910v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "1ec29fa5f02e"
     }
   ]
 }
