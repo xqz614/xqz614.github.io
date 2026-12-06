@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-12-05 01:34",
+  "last_updated": "2026-12-06 00:48",
   "papers": [
+    {
+      "title": "Extracting research goal criteria from biomedical abstracts",
+      "authors": "Mariana Neves, Ines Schadock, Daniel Butzke, Gilbert Schönfelder, Bettina Bert",
+      "abstract": "Extracting criteria related to the research goal of a publication can potentially support researchers in the search for the biomedical literature. Systems can make use of this information for various tasks, e.g., query processing or matching and ranking the candidates. However, this is a very subjective and complex task, which might involve various semantic types and may vary depending on the research area. Previous work has ventured into this area, but as far as we know, no specific dataset is yet available. We reused seven reviews from the European Commission with annotations about the research goal for more than 2.8k abstracts. We compiled the RG4C dataset, which we then used to fine tune a model for the automatic extraction of four criteria: “Field of Application”, “Disease Area”, “Disease Feature”, and “Biological Endpoint”. In addition to that, we manually annotated a subset of 140 abstracts (RG4Cm). We obtained f-scores (BERT-Score) that ranged from 0.64 to 0.89 for RG4C, and from 0.44 to 0.55 for RG4Cm. Datasets RG4C and RG4Cm are available at https://github.com/smafira-bf3r/rg4c. Our source code is available at: https://www.kaggle.com/code/marianaln/eu-qa-features/notebook.",
+      "date": "2026-12-04",
+      "url": "https://doi.org/10.1371/journal.pone.0333724",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "PLoS ONE",
+      "direction": "medical",
+      "id": "e0e3257ac78d"
+    },
+    {
+      "title": "Causal identification in retrieval-augmented generation: latent confounding, positivity failure and a policy-value estimand",
+      "authors": "A.Jethose Vijayakumar, T. Rajendran, S. Ramkumar, Manikandan Rajagopal",
+      "abstract": "Retrieval-Augmented Generation (RAG) has become a standard paradigm for grounding large language models (LLMs) in external knowledge, yet its retriever–reader pipeline remains vulnerable to spurious correlations between question features and retrieved evidence. Lexical overlap, entity popularity, and corpus-level co-occurrence bias the retriever toward passages that appear superficially relevant but do not contain the answer, leading the generator to amplify these signals through confident yet unfounded outputs. We argue that this is fundamentally a causal-inference problem and propose Causal Retrieval-Augmented Generation (CR-RAG), a framework that formulates the RAG pipeline as a Structural Causal Model (SCM) in which the question, retrieved evidence, and answer are linked through observable and latent confounders. CR-RAG combines (i) backdoor adjustment over a low-rank confounder representation, (ii) inverse-propensity reweighting of retrieved passages, (iii) a counterfactual data-augmentation objective that contrasts factual and intervened evidence sets, and (iv) a causal passage scorer that estimates evidence relevance under do-intervention. Across four knowledge-intensive benchmarks—Natural Questions, TriviaQA, HotpotQA, and PopQA—CR-RAG yields consistent gains over strong RAG, FiD, REPLUG, and Self-RAG baselines, with the largest improvement observed on long-tail (rare-entity) questions in PopQA where popularity confounding is most severe. Ablation studies confirm that each causal component contributes complementary benefits, and a hallucination analysis shows a relative reduction of up to 43% in unfounded answers in low-popularity buckets. The proposed framework is retriever-agnostic, training-efficient, and adds negligible inference latency, providing a principled and reproducible path toward more faithful and equitable knowledge-intensive question answering.",
+      "date": "2026-12-04",
+      "url": "https://doi.org/10.1007/s11135-026-03247-2",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Quality & Quantity",
+      "direction": "medical",
+      "id": "ff643baabfa4"
+    },
+    {
+      "title": "Exploring the Role of Artificial Intelligence in Drug Discovery and Development",
+      "authors": "Aryan Kumar Gupta, Avinash Kumar, Nakul Gupta, Piyush Mishra, Shivanshu Agrawal, ...",
+      "abstract": "AbstractBringing a new drug to market typically takes 10-15 years and more than one billiondollars, and roughly 90% of candidates that enter clinical development fail. Over the pastdecade, machine learning has moved from a supporting tool to a routine part of manydiscovery workflows. This review examines where artificial intelligence is applied across thepipeline: target identification, virtual screening, protein structure prediction, de novomolecular design, ADMET prediction, drug repurposing and clinical trial design. We alsosummarise AI-derived molecules that have reached clinical testing, including rentosertib,which entered phase III in 2026, and we distinguish independently peer-reviewed evidencefrom company reported results. Current evidence suggests that AI-derived molecules showhigh phase I success rates but phase II success rates comparable to historical averages, and noAI discovered drug had been approved by a major regulator by mid-2026. AI is most usefulfor accelerating early discovery and prioritizing experiments. It does not replace biologicalunderstanding, experimental validation or clinical judgement.",
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.5281/zenodo.24775262",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "direction": "medical",
+      "id": "cdfe14215443"
+    },
+    {
+      "title": "A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement",
+      "authors": "Junjie Wang, Yawen Wang, Mengzhuo Chen, Xiaofei Xie, Chunyang Chen...",
+      "abstract": "Large language model (LLM) agents execute tasks autonomously through natural language reasoning, multi-agent collaboration, and tool integration. Their nondeterministic decisions and complex interactions can obscure the causes of failures in long execution trajectories, complicating diagnosis and repair. This survey reviews trajectory analysis for failure attribution and system enhancement in LLM agents. We examine 55 papers published between early 2025 and April 2026 across software engineering, artificial intelligence, and human-computer interaction. We organize the literature around five dimensions: failure taxonomy, failure attribution, system enhancement and optimization, trajectory monitoring and analysis tools, and datasets and benchmarks. The field has progressed from simple LLM prompting to causal inference, fine-tuned tracer models, and dynamic intervention, but step-level attribution accuracy remains limited and benchmarks still lack diversity. We identify four complementary taxonomic perspectives, four methodological paradigms for attribution, and three families of enhancement strategies. Our assessment of existing benchmarks highlights a shift toward full observability and annotation of unrecoverable failures. We outline how fault localization, program repair, and empirical methods from software engineering can help diagnose failures and improve LLM agents. We maintain a regularly updated collection of papers on LLM agent trajectory analysis at https://github.com/IcyFeather233/Awesome-LLM-Agent-Trajectory-Analysis.",
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05702v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05702v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "7a3edb4faa95"
+    },
+    {
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "authors": "Jonathan Liu, Alex L. Zhang, Seth Karten",
+      "abstract": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughput of the NetHack Learning Environment (NLE) at 64 games per thread, and integrations into Gym and Prime Intellect's Verifiers. We accomplish this by refactoring NLE to allow saving and restoring game state, configurable game mechanics, and custom observation and action interfaces embedded in modern LLM harnesses (Prime Agent and Claude Code). We also package a new metric BAL$_{min}$ to reward balanced progression in dungeon depth and experience, motivated by successful human runs and designed to limit rewards for agents that descend without gaining experience. Experimentally, interface improvements and continual harness optimization yield modest gains in BAL$_{min}$, reaching approximately 1.5x baseline performance. To demonstrate the utility of checkpointing, we introduce Prime-Agent-Explore (PAE), an orchestrator-based search algorithm that selects saved checkpoints and guides subsequent exploration. Using 30 attempts with full vision, PAE reaches 11.4% BAL$_{min}$ and 34.7% BAL$_{max}$, improving over the single-life baseline by 8.6x and 3.5x, respectively, and exceeding the best of k independent lives with the same number of attempts by 1.6-2.8x. With fog-of-war, PAE reaches 6.0% BAL$_{min}$ and 30.9% BAL$_{max}$, against 4.0% and 13.2% for the strongest single-life entry on the BALROG leaderboard (GPT-6 Astra). We also evaluate PAE on MiniHack, Crafter, and TextWorld, where it improves over a single attempt on all three and reaches the highest reported score on TextWorld.",
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06161v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06161v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "3b00c5d4c3e7"
+    },
+    {
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "authors": "Manh Quy Nguyen, Ngoc Dung Nguyen, Dinh Hoan Trinh, Manh Quan Tran, Hoang Hung Nguyen...",
+      "abstract": "Developing sovereign large language models for low-resource languages requires strengthening language-specific knowledge without eroding the reasoning, coding, multilingual, and agentic abilities of frontier-scale pretrained models. We present VAI-1.3, a sovereign Vietnamese LLM built from the pretrained Nemotron 3 Super 120B-A12B Base model. Rather than adapting an already aligned model, VAI-1.3 rebuilds an end-to-end adaptation and post-training pipeline: continual pretraining (CPT), two-stage supervised fine-tuning (SFT-8K and SFT-128K), multi-environment reinforcement learning with verifiable rewards (RLVR), and on-policy distillation (OPD) with GRPO-based alignment, drawing on a Vietnamese data ecosystem providing more than 80B Vietnamese token exposures across the training stages. CPT builds Vietnamese knowledge while limiting catastrophic forgetting; SFT develops instruction following, long-context, and tool-use skills; RLVR improves reasoning and task completion; and OPD transfers behaviors from stronger teachers while aligning the model to Vietnamese deployment. We subsequently recalibrate the multi-token prediction head to speed up speculative decoding. Compared with the Nemotron 3 Super instruction-tuned model, VAI-1.3 improves VMLU from 76.56 to 85.47 and Vi-Safety from 81.54 to 97.99 while retaining strong general performance, including 93.33 on AIME and 78.00 on Tau2-Airline. On our Vietnamese Legal Harness Benchmark, the final checkpoint reaches 88.78 document recall, beating the larger DeepSeek-V4-Flash (87.19) and the RLVR checkpoint (80.15), while the RLVR checkpoint achieves the best Combined F1 (66.25). These results show a practical path to frontier-scale sovereign LLMs through capability-preserving language adaptation.",
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05507v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05507v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "fbef35229ead"
+    },
+    {
+      "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+      "authors": "Jack Hsieh, Neil Band, Tengyu Ma, Tatsunori Hashimoto",
+      "abstract": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing documents through next-token prediction has been highly successful, but makes each prediction with a fixed amount of computation. Prior works have considered applying reasoning reinforcement learning (RL) to pretraining as a data efficiency intervention, optimizing chain-of-thought to unroll challenging next-token predictions and hence learn more from a given document. However, these methods have required complex interventions to combat instability in text prediction rewards and have not outperformed standard continued pretraining (CPT) in compressing text. We introduce TRIP (Thoughtful ReInforcement Pretraining), which first warmstarts a text prediction reward model with CPT, teaching it to robustly condition on thoughts. This enables a simple, stable pretraining algorithm that alternates between reasoning RL and CPT using thoughts. In data-constrained CPT on a corpus of machine learning papers, TRIP matches standard CPT given $1.94\\times$ more tokens. We observe favorable scaling along the axes of unique token count, parameter count, and optimization steps, matching standard CPT given $3\\times$ more unique tokens at 8B parameters. Our results suggest a path to scaling data-constrained pretraining by directly optimizing reasoning for compression.",
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.05253v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05253v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "0de716b50fed"
+    },
     {
       "title": "Recent Advances in Gene Editing Applied to Biotechnology",
       "authors": "Israel Quiroga-Montes, José Aguilera, María Cristina Miranda-Vergara, José Luis Sánchez‐Salas, Alfredo C. Benítez-Rojas",
@@ -11916,90 +12000,6 @@
       "venue": "arXiv",
       "direction": "medical",
       "id": "5bb3ce94d369"
-    },
-    {
-      "title": "When does retrieval help medical question answering? A question-type sensitivity analysis and failure taxonomy for text-based (image-free) medical RAG, with an interpretable clinical filter (CAF-RAG)",
-      "authors": "Youssef Azami, Hamza Boulibya, Mohamed Adnane Mahraz, Mohammed Oulhadj, Hamid Tairi, ...",
-      "abstract": "Retrieval-augmented generation (RAG) is widely assumed to improve medical question answering, yet the conditions under which retrieval helps, leaves performance unchanged, or actively harms it remain poorly characterized. This paper is a diagnostic study of that question rather than the proposal of a new retrieval framework. We evaluate a deliberately text-only (image-free) pipeline in which the model receives the question and retrieved text but never the medical image, using SLAKE and VQA-RAD as sources of clinically diverse question types, and we validate externally on PubMedQA ( 𝑛 = 1 0 0 0 ). We compare six retrieval conditions across two language models. The conditions are parametric-only No-RAG, dense RAG, hybrid BM25 + dense, two cross-encoder rerankers (general and biomedical), and CAF-RAG, a training-free clinical filter whose auditable keep/remove decisions make it a diagnostic instrument. The two models are GPT-4o-mini and the open medical model BioMistral-7B, which read byte-identical retrieved context. Our central finding is negative and consistent: text-based retrieval does not significantly outperform parametric knowledge on any group we tested, and on external data it is significantly worse (PubMedQA, −0.120, 𝑝 < 0 . 0 0 0 1 ). No passage-selection method recovers it: neither reranker significantly beats plain RAG, and CAF-RAG is statistically indistinguishable from a cross-encoder reranker (＋0.002, 𝑝 = 0 . 9 1 ) while recovering part of the accuracy that retrieval costs (＋0.034 over RAG on SLAKE-CLOSED, 𝑝 = 0 . 0 2 7 ). The two models agree to within 0.002 on both effects, indicating these are properties of retrieval rather than of one model. We identify a behavioral mechanism: retrieved context displaces the model from its parametric answer prior. It moves the model toward affirmation when the context is topically related to the question (both models swing sharply toward “Yes” on SLAKE), and toward hedging when it is not (both swing toward “Maybe” on PubMedQA). We also report an audit of our own evaluation: a substring-matching artifact in lexical scoring inflated retrieval conditions more than the terse parametric baseline, and we replace it with a scorer validated against 197 blinded human gradings (91.9% agreement, 𝜅 = 0 . 7 9 ). All per-question outputs, the rebuilt knowledge base, retrieval contexts, and the scorer with its documented failure modes are released.",
-      "date": "2026-08-31",
-      "url": "https://doi.org/10.1016/j.imu.2026.101810",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Informatics in Medicine Unlocked",
-      "direction": "medical",
-      "id": "be07cdc5615f"
-    },
-    {
-      "title": "Evidence-Bounded Mental Health Reasoning from Heterogeneous Speech Protocols",
-      "authors": "Chengyuan Gao, Jiang Wu, Tao Lu, Jiayan Guo, Mingkun Xu...",
-      "abstract": "Computational mental health screening using multimodal speech and text has shown great promise. However, existing models often assume all clinical speech protocols carry equivalent evidentiary validity. In reality, heterogeneous protocols, from free interviews to fixed reading tasks, support fundamentally different evidence. Forcing uniform reasoning flattens these boundaries, causing models to hallucinate symptoms from irrelevant text or overclaim support. Even advanced long chain-of-thought LLMs fail to resolve this issue, as free-form reasoning can exacerbate boundary violations. To address this, we reformulate multimodal screening as an evidence-bounded reasoning problem. We introduce the Evidence Package Benchmark, integrating 1,870 packages across six heterogeneous sources with explicit modality masks and evidence permissions. We further propose EviBound, a protocol-aware evidence control framework. Unlike direct LLM prompting, EviBound uses a profile-aware planner to restrict reasoning scope, orchestrates evidence tools via five-way acoustic consensus, and enforces a boundary critic to suppress unsupported claims. Empirical results show EviBound achieves a held-out test Depression AUROC of 0.8658, exceeding the strongest direct omni-modal baseline by +0.0811 AUROC while maintaining zero claim violations. Our work moves beyond unconstrained accuracy toward evidence-consistent, protocol-aware systems for safer clinical NLP research.",
-      "date": "2026-08-31",
-      "url": "https://arxiv.org/abs/2608.31014v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.31014v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "medical",
-      "id": "649b1ebba804"
-    },
-    {
-      "title": "Multimodal generative AI for pre-practicum mental health support competency development: a human-supervised framework for education–childcare partnerships",
-      "authors": "Wenlan Xie, Chunye Xiang, Fan Wu, Xingda Chen",
-      "abstract": "Generative artificial intelligence (GenAI) and multimodal interaction are attracting growing attention in mental health-related education and care. At the same time, pre-service childcare professionals are increasingly expected to observe and respond sensitively to infants’ and toddlers’ emotional signals, attachment needs, separation reactions, and interaction patterns. These contextual and ethically sensitive capacities require more than lectures or procedural training. Authentic practicum remains indispensable, but safeguarding, consent, privacy, placement availability, supervisory capacity, and the unpredictability of naturally occurring situations can limit safe rehearsal. Drawing on research on large language models, conversational agents, responsive caregiving, competency-based assessment, work-integrated learning, implementation science, and health AI governance, this conceptual analysis proposes five design domains for education–childcare partnerships: competency mapping, multimodal simulation, AI-supported reflective feedback, practicum readiness assessment, and partnership governance. Multimodal GenAI is positioned as human-supervised learning infrastructure that may extend established simulation through adaptive scenario variation, contingent interaction, multimodal cue integration, and scalable formative feedback. The proposed architecture includes a developmental-fidelity gate under which synthetic infant- or toddler-like materials would be reviewed against predefined anatomical, affective, temporal, cultural, and pedagogical criteria before use. The framework defines non-clinical mental health support competence through five observable dimensions and specifies human authority, data-minimization boundaries, and a staged research pathway beginning with a candidate Pre-Practicum Mental Health Support Competency Assessment (PP-MHSCA) blueprint. The proposed competency levels, readiness categories, critical-error rules, scoring procedures, and thresholds are candidate specifications requiring stakeholder review, pilot testing, standard setting, and empirical validation before implementation. Comparative studies with conventional simulation and lecture/case preparation, followed by prospective tests of practicum performance, can determine whether the approach adds educational value. The framework offers a cautious and governable bridge to practicum without displacing educators, mentors, or real-world experience. The framework is grounded in broadly applicable professional standards and governance principles, with China proposed as the initial context for implementation and empirical evaluation. Evidence generated through this process is expected to inform the framework’s subsequent adaptation, transfer, and application in other national and regional contexts.",
-      "date": "2026-08-31",
-      "url": "https://doi.org/10.3389/fpsyt.2026.1922251",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Psychiatry",
-      "direction": "medical",
-      "id": "362d3b76e294"
-    },
-    {
-      "title": "Rebloom: translating research through multimodal interaction between social and felt worlds",
-      "authors": "Barbara Doran, Simone Clow, Andrew Lodge, Diane Macdonald, Paulina Larocca, ...",
-      "abstract": "Self-harm among young women is increasing globally, yet many do not disclose their distress, leaving families and communities unsure how to respond. Research shows that small, attuned gestures of presence and connection are often the most meaningful forms of support. ReBloom, an immersive interactive installation, was co-created to translate these insights into a publicly accessible, multimodal encounter. Created through collaboration among mental health researchers, creative technologists, artists, and 27 young women with lived experience of self-harm, the project translated research evidence into a publicly accessible encounter designed for embodied, sensory, and relational engagement. Using gesture-responsive interaction, motion capture, color transitions, sound, and narrative movement, ReBloom enabled participants to enact metaphors of attunement, emotional openness, and care. Installed in a large metropolitan shopping center, the work engaged diverse publics across ages and cultural backgrounds, generating forms of interaction ranging from playful exploration to reflective and emotionally resonant encounters. Ethnographic observation and thematic evaluation revealed that participants intuitively recognized the emotional arc of the work and frequently linked the experience to their own understandings of support, empathy, and mental health. The installation also surfaced important paradoxes in public engagement, including the tension between visibility and the desire for more private, cocoon-like spaces for reflection. This case study demonstrates how immersive, distributed storytelling can function as a powerful mode of arts-based knowledge translation, offering new pathways for communicating sensitive mental-health research in accessible, non-stigmatizing, and emotionally meaningful ways.",
-      "date": "2026-08-31",
-      "url": "https://doi.org/10.3389/fhumd.2026.1798816",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Human Dynamics",
-      "direction": "medical",
-      "id": "2d805ca2fce4"
-    },
-    {
-      "title": "Lightweight return-mapping surrogates for multiscale plasticity: a practical guide",
-      "authors": "Alireza Daneshyar, Leon Herrmann, Stefan Kollmannsberger",
-      "abstract": "Abstract This paper presents a practical guide to building lightweight neural-network surrogates for the plastic return-mapping process in concurrent multiscale (FE 2 ) simulations. Rather than proposing a new architecture, we show how a deliberately simple feed-forward network, structured to mirror the classical return-mapping update, can replace the prohibitively expensive nested fine-scale solves that dominate the cost of conventional FE 2 schemes based on FFT homogenization at the meso-scale. We walk through the full workflow: generating training data from incremental homogenization analyses, constructing a compact yet sufficient dataset, embedding material symmetries directly into the mapping, and deploying the trained network as a user-defined material subroutine (UMAT) in a standard finite-element solver—enabling widespread use. A sensitivity study examines the model’s robustness to data density, increment size, and mesh refinement, and we characterize the regimes in which the surrogate holds and where it breaks down. For the macroscopically isotropic, two-dimensional plane-stress setting considered here, the surrogate reproduces the reference response while reducing the per-analysis cost from hours to seconds with speed-ups up to 30,000 over standard FE 2 . Moreover, by eliminating the need to store and update the extensive microscale state variables, it drastically reduces memory requirements and enables substantially finer finite element discretizations that would otherwise be impossible. The approach extends naturally to three dimensions and to weaker symmetry assumptions, given an appropriate sampling strategy and dataset.",
-      "date": "2026-08-31",
-      "url": "https://doi.org/10.1007/s00466-026-02849-9",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Computational Mechanics",
-      "direction": "cell",
-      "id": "ad8625c92fc5"
-    },
-    {
-      "title": "Token-Efficient Data Reasoning Agents via Adaptive Structuring of Unstructured Data",
-      "authors": "Milad Rezaei Hajidehi, Qitong Wang, Stratos Idreos",
-      "abstract": "Valuable data remains embedded in unstructured sources: web pages, reports, contracts, filings, earnings calls, and PDFs. The big bet in enterprise AI is deploying LLM agents that reason over this data to answer complex questions for every knowledge worker. Agents can do this today, but at prohibitive cost. Each question repeatedly opens large documents to recover scattered evidence, consuming up to a million tokens. However, if the data were already structured, the same question would reduce to a cheap database lookup. For example, on FanOutQA benchmark, reasoning over an ideal pre-structured store is 28X cheaper, and the gap grows to orders of magnitude as questions fan out over more documents. Yet structuring everything in advance is not viable: documents hold vastly more possible structure than any workload will use, and the useful structure and documents are unknown until queries arrive. We propose agentic data cracking, a method that structures unstructured data adaptively and speculatively as a byproduct of reasoning itself. Structuring is adaptive because observed queries decide when it happens and what matters, and speculative because it goes beyond the current question. Whenever the agent opens a document to answer, a cracking sub-agent forks from the already-loaded context at marginal cost and extracts grounded structure likely to serve related future queries. Over time, an increasing share of queries is fully covered by structured data and answered without opening a document, keeping agentic accuracy at close to RAG cost. On FanOutQA, extended with merely one related question per test question, cracking cuts cost by 53% while preserving accuracy. Agentic data cracking is a first step toward next-generation data infrastructure for agentic reasoning over unstructured data: a shared substrate beneath the model where knowledge that reasoning already paid to uncover accumulates.",
-      "date": "2026-08-31",
-      "url": "https://arxiv.org/abs/2608.31082v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.31082v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "a48e3fabd6b0"
-    },
-    {
-      "title": "A Model with No Head and Many Thoughts",
-      "authors": "Nikita Koriagin, Yaroslav Aksenov, George Bredis, Gleb Gerasimov, Nikita Balagansky...",
-      "abstract": "Large language models decode by projecting hidden states through a large vocabulary head at every step. This operation is computationally costly and forces all reasoning to be expressed in discrete tokens. We introduce Soft Latent Thinking, a method that replaces the LM head during reasoning with a lightweight projector, enabling autoregressive rollout in embedding space where reasoning steps remain continuous rather than tokenized. Experiments on DeepSeek-Qwen-1.5B and LLaMA-3.2-3B show that Soft Latent Thinking consistently improves pass@k across all k while reducing per-step compute during chain-of-thought. Our method achieves the highest pass@32 among all soft-thinking approaches, demonstrating that effective reasoning can be carried out in continuous space without discrete token generation.",
-      "date": "2026-08-31",
-      "url": "https://arxiv.org/abs/2608.31069v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.31069v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "8f53fe2e19a6"
     }
   ]
 }
