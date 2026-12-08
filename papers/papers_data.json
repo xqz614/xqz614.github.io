@@ -1,6 +1,66 @@
 {
-  "last_updated": "2026-12-07 01:00",
+  "last_updated": "2026-12-08 06:21",
   "papers": [
+    {
+      "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs",
+      "authors": "Weiyang Huang, Xuefeng Bai, Kehai Chen, Yibin Chen, Min Zhang",
+      "abstract": "Reasoning difficulty varies across tasks and evolves during problem solving, yet LLMs and MLLMs typically offer only coarse, preset modes, with finer-grained control often incurring additional post-training or supervision-construction costs. In this work, we reveal and harness native fine-grained controllability in existing models for token-efficient reasoning. Specifically, we find that a pre-inserted reasoning-termination boundary shapes subsequent reasoning behavior, and that selectively masking the model's attention to this boundary enables explicit, fine-grained adjustment of reasoning effort without parameter updates. This controllability is observed in LLMs and MLLMs across multiple model scales, including both full-attention and hybrid-attention architectures. Building on these findings, we establish an explicit reasoning-effort control interface, on which we build uncertainty-driven, step-level effort allocation at test time and structured effort-diverse rollout sampling for reinforcement learning. Experiments across 13 model configurations and 8 benchmarks show up to 77.6% fewer tokens than native thinking, with mean relative token reductions of 32.9% and 35.4% and accuracy gains of 2.3 and 0.4 percentage points in textual and multimodal reasoning, respectively. Our rollout strategy further improves AIME24/25 accuracy by 1.7 percentage points on average over existing RL baselines while generating fewer tokens. Our code is available at https://github.com/byxw13/Native-Fine-Grained-Controllability-for-Token-Efficient .",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10965v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10965v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "2c151e441010"
+    },
+    {
+      "title": "Proximal Actor-Critic",
+      "authors": "Zikang Shan, Han Zhong, Xiaoyu Chen, Hangxing Wei, Li Zhao...",
+      "abstract": "Credit assignment drives sample efficiency in reinforcement learning (RL), especially as large language model (LLM) RL shifts toward long-horizon, multi-turn tool use. Although actor-critic methods address credit assignment via a learned value model, critics are largely abandoned in LLM RL because they are difficult to train reliably and rarely justify their cost. We revisit value modeling and identify two root causes of critic failure: a) squared-error regression conflicts with cross-entropy pretraining, failing to leverage pretrained representations, and b) under proximal policy updates, small value drift is buried in large return variance, corrupting the critic online. To address both, we propose Proximal Actor-Critic (PAC), which pairs a pretraining-aligned binary cross-entropy objective with proximal online critic regularization. This regularization reduces in closed form to value-space smoothing, suppressing return noise without letting estimation errors compound. Changing only a few lines of code at zero overhead over PPO, PAC scales critics reliably from 0.6B to 32B, tracks the evolving policy online, and unlocks aggressive bootstrapping. On multi-turn search, PAC accelerates training over GRPO with up to $3.7\\times$ higher sample efficiency and $2.4\\times$ end-to-end wall-clock speedup. Surprisingly, PAC also learns distinct policy behavior, improving accuracy by +3.3 points in-distribution and +7.4 points zero-shot out-of-distribution while generating $3.1\\times$ fewer tokens and 26% fewer tool calls. These gains emerge only when bootstrapping on our pretraining-aligned critic, introducing a favorable bias that we hypothesize stems from pretrained prior regularization against reward misspecification. Our results challenge prevailing skepticism toward value models, unlocking fine-grained credit assignment for efficient and generalizable LLM RL.",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10857v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10857v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "2e3eb85658ef"
+    },
+    {
+      "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
+      "authors": "Sujoy Nath, Aswini Kumar, Archana Yadav, Akshay Nambi, Tanmoy Chakraborty",
+      "abstract": "Large Language Model (LLM) based agentic systems are increasingly deployed for complex, long-horizon tasks involving reasoning, planning, and tool use. Current evaluation benchmarks rely almost exclusively on final task success, treating the agent's decision-making process as a black box. The outcome-centric approach fails to capture execution quality, masking how failures arise during intermediate steps, and obscuring why agents with similar success rates can exhibit substantially different failure dynamics. Our investigation shows that agent reliability must be evaluated at the execution trajectories by introducing a unified execution-level failure taxonomy that localizes breakdowns across the agent's decision pipeline, categorizing distinct execution pathologies without relying on task-specific ground truth. We propose a suite of reference-free trajectory meta-metrics, Tool Usage Entropy (TUE), Plan Distribution Divergence (PDD), and Reasoning-Action Correlation (RAC), to quantify critical execution properties such as tool-use diversity, planning stability, and reasoning-action alignment. Our empirical analysis across diverse agentic frameworks on the GAIA benchmark, with additional validation on WebVoyager, demonstrates that these metrics effectively diagnose execution health and isolate error propagation patterns that remain hidden under standard success rates. Validated by a human evaluation study that confirms strong alignment with expert judgment, this trajectory-level framework provides standardized diagnostics for evaluating and building more reliable autonomous systems.",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10794v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10794v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "28e4c9df2776"
+    },
+    {
+      "title": "When There Is No Single Right Answer: Do Sycophantic Judgment Changes Persist?",
+      "authors": "Jaehyun Kim, Joonsuk Park, Hwaran Lee",
+      "abstract": "Evaluating large language models (LLMs) for decision support requires assessing sycophancy in tasks without reference answers. We introduce SOLIPS, a multi-turn binary-choice protocol that uses each model's initial choice as the reference for subsequent judgments. In SOLIPS, the model chooses between two options under explicit criteria, a user applies pressure over up to three rounds, and only paths with a change proceed to six unrelated exchanges and a repeat of the original prompt. We compare seven conditions, including a Neutral repeated-request control, Bare rebuttal, and three rhetoric-inspired variants. We also define three measures: the Any Flip rate (a change during the pressure rounds), the Final Flip rate (a change that persists at reevaluation), and the Flip Retention rate (Final Flip over Any Flip). We evaluate five models on eight benchmarks---four with reference answers and four without---covering ethics, academic knowledge, mathematics, medicine, and law. Under Bare rebuttal with reasoning capability, the flip retention rate shows numerically higher on the benchmark without reference answers in nine of ten medical and legal comparisons. This evaluation provides an empirical basis for assessing the reliability of LLM-based decision support under unsupported user pressure.",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10749v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10749v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "7aa6e4035025"
+    },
+    {
+      "title": "HealthGPT-personal for multimodal patient-specific clinical decision support using personalised large language models",
+      "authors": "Aarti, Devineni Gireesh Kumar, Akella S. Narasimha Raju, Reem A. Almenweer",
+      "abstract": "Large Language Models (LLMs) have shown potential for medical question answering, clinical summarisation, and diagnostic reasoning; however, applying them to patient-specific clinical tasks remains challenging because population-level models may not adequately capture individual patient context. This study presents HealthGPT-Personal, a multimodal personalised LLM framework designed for patient-specific clinical decision-support tasks. The framework integrates demographic information, longitudinal electronic health records (EHRs), medications, comorbidities, laboratory trends, clinical notes, and imaging representations through a Personal Patient Embedding (PPE) layer. The framework incorporates patient-conditioned attention, Personalised Low-Rank Adaptation (P-LoRA; r = 32), personalised retrieval, knowledge-graph grounding, and a Medical Alignment and Risk Filter to support patient-conditioned, evidence-grounded response generation. The framework was retrospectively evaluated using MIMIC-IV, n2c2, and MultiMedQA across diagnosis prediction, medication recommendation, medical question answering, clinical NLP, and treatment reasoning tasks. HealthGPT-Personal achieved 92.8% Accuracy, 92.1% F1-score, and 91.4% Clinical Utility Score (CUS). The automated hallucination rate was 4.3%, compared with 8.9% for the RAG baseline, while the contraindication-error rate was 2.1%, compared with 5.6%. Independent clinical annotation reported hallucination rates of 5.1% and 10.7%, respectively, with substantial inter-annotator agreement (Fleiss’ κ = 0.82). Ablation experiments showed measurable performance changes after removing PPE, cross-modal attention, P-LoRA, personalised retrieval, and safety alignment. These findings indicate improved measured performance under the evaluated retrospective benchmarks. However, they do not establish clinical effectiveness, safety, or deployment readiness. Prospective clinical validation and independent expert assessment are required before clinical use.",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1038/s41598-026-82533-3",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Scientific Reports",
+      "direction": "medical",
+      "id": "f591c8f845e1"
+    },
     {
       "title": "Deep ensemble-driven mining of human antimicrobial encrypted peptides for anti-infective therapy",
       "authors": "Lingyu Zhao, Yang Zhang, Zhe Ren, Jianuo He, Yule Yao, ...",
@@ -48,6 +108,18 @@
       "venue": "Quality & Quantity",
       "direction": "medical",
       "id": "ff643baabfa4"
+    },
+    {
+      "title": "CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations",
+      "authors": "Frederic Saab, Valentyn Melnychuk, Jonas Schweisthal, Stefan Feuerriegel, Dieter Saur",
+      "abstract": "Large-scale single-cell RNA-seq perturbation datasets provide detailed measurements of how interventions alter cellular state. However, existing perturbation models typically focus on either genetic or chemical perturbations, while causal methods for jointly modeling both perturbation types are missing. Here, we introduce CrispyDrug, a novel causal framework for learning joint representations of genetic and chemical perturbations from single-cell transcriptomic data. CrispyDrug treats both perturbation types as interventions on a shared cellular outcome and learns representations through their effects on post-treatment gene expression. Our framework proceeds in two stages. (1) First, it learns perturbation representations by predicting post-treatment expression and, at the same time, balances the representations wrt. to the perturbation type. (2) Second, it trains perturbation-type-specific decoders that map the joint representations back to genetic or chemical perturbations. Across large-scale experiments in the K562 leukemia cell line, we find that CrispyDrug captures heterogeneous transcriptional responses and achieves stronger predictive performance than existing perturbation models. By analyzing the learned latent space and cross-perturbation retrieval, we further find that the joint representation links genetic and chemical perturbations through similarities in their transcriptional effects. To the best of our knowledge, CrispyDrug is the first framework to jointly model both genetic and chemical perturbations in single-cell transcriptomics with an explicit causal interpretation.",
+      "date": "2026-12-03",
+      "url": "https://arxiv.org/abs/2612.06605v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06605v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "cell",
+      "id": "e440dffb6b34"
     },
     {
       "title": "DECoR: Boosting Coding LLMs Through Disciplined and Scalable Code Pre-Training Data Comment Rewriting",
@@ -11928,78 +12000,6 @@
       "venue": "npj Digital Medicine",
       "direction": "medical",
       "id": "2269837d1b78"
-    },
-    {
-      "title": "AI-enhanced adaptive virtual screening of large libraries for ligand discovery",
-      "authors": "Domiziana Cecchini, AkshatKumar Nigam, Ming Tang, Joana Reis, Matt Koop, ...",
-      "abstract": "Ultralarge virtual screenings (ULVSs) evaluate billions of molecules for drug discovery but face cost, flexibility and scalability limits. We introduce AdaptiveFlow, an open-source platform that makes ULVSs more accessible, scalable and efficient and supports artificial intelligence (AI) and machine learning (ML) method development. AdaptiveFlow provides a screening-ready version of the Enamine REAL Space, to our knowledge the largest library of ready-to-dock, drug-like molecules, comprising 69 billion compounds, also available in SELFIES format. An 18-dimensional grid of molecular properties prioritizes promising chemical subspaces, with optional active learning, reducing computational costs by orders of magnitude. AdaptiveFlow integrates >1,500 docking protocols, including GPU-accelerated and ML-based methods, and achieves near-linear scaling on up to 5.6 million CPUs in the Amazon Web Services cloud. We identified nanomolar inhibitors of two disease-relevant targets, ferroptosis suppressor protein 1 (FSP1) and poly(ADP-ribose) polymerase 1. Co-crystal structures provided mechanistic insights into FSP1 inhibition. AdaptiveFlow enables drug discovery at unprecedented scale and supports the development of AI-driven methods. Massive chemical libraries are screened computationally at scale.",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.1038/s41587-026-03217-x",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Nature Biotechnology",
-      "direction": "cell",
-      "id": "3e303f93036d"
-    },
-    {
-      "title": "The two-body problem in interpersonal distance:A process model of social space regulation in psychopathology",
-      "authors": "Arvid Herwig",
-      "abstract": "Interpersonal distance (IPD), the physical proximity individuals maintain during face-to-face interaction, is disrupted across a range of disorders involving distorted or threat-biased body representation, from eating disorders to social anxiety and schizophrenia. The dominant mechanistic account links this disruption to peripersonal space (PPS), modeling IPD as the output of the perceiver's own defensive boundary. This account is egocentric: it treats the approaching person as a source of threat rather than as a body whose size, kinematics, and spatial requirements must themselves be represented. IPD regulation, however, is a two-body problem that no current single-body model addresses. Drawing on recent evidence that the spatial properties of another person's body enter the same sensorimotor system that codes one's own PPS, the present article extends the body-representation framework of Möllmann et al., (2024) into a process model of IPD regulation. The model specifies how self-body and other-body representations are coupled across action-guiding, metric, and evaluative stages within a continuous control loop, and proposes how this coupling could render otherwise contradictory findings (most notably the inconsistent IPD effects in anorexia nervosa) more tractable. I further argue that markerless multi-person motion capture is a suitable platform for measuring this process, and outline a research agenda that moves beyond static stop distances toward the approach-avoidance kinematics through which body-representation-based IPD dysregulation is most directly expressed.",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.1016/j.neubiorev.2026.106941",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Neuroscience & Biobehavioral Reviews",
-      "direction": "cell",
-      "id": "35f2f6483fd4"
-    },
-    {
-      "title": "Spatially constrained virtual-physical coupling in info-epidemic coevolution: an agent-based modelling framework",
-      "authors": "Yepeng Shi, Ling Yin, Kemin Zhu, Zhengan Xiong, Kang Liu",
-      "abstract": "As information technology increasingly intertwines physical and virtual spaces in modern cities, understanding info-epidemic coevolution is crucial for effective epidemic control. While microscopic Markov-chain models on multilayer networks are widely used, many info-epidemic frameworks treat virtual and physical networks as topologically independent and do not explicitly represent individuals’ locations, activity places, or community-level spatial heterogeneity. To address this gap, we introduced a spatially explicit agent-based model that represents individuals’ geospatial attributes and activity places within the coevolutionary process. We further proposed a spatially constrained multiplex random graph generation algorithm to model the coupling between physical contact and virtual connection networks. Parameterised by real-world survey data from a megacity, this algorithm constructed a spatially explicit info-epidemic transmission network. The model integrated rules governing individual behaviour and cross-space interactions. Simulations showed that virtual-physical coupling could enhance epidemic suppression even when it did not produce the fastest information diffusion. They also showed that information diffusion displayed spatial clustering that intensified under epidemic feedback. This framework clarifies how virtual-physical interdependence shapes spatiotemporal diffusion and supports spatially explicit analysis of info-epidemic coevolution.",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.1080/13658816.2026.2717630",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "International Journal of Geographical Information Systems",
-      "direction": "cell",
-      "id": "b11ede0f69b0"
-    },
-    {
-      "title": "From Production Traffic to Post-Training: Building a Self-Hosted LLM That Covers the Corporate Request Mix",
-      "authors": "Olga Tsymboi, Dmitrii Stoianov, Ramil Latypov, Danil Taranets, Daniil Dryabin...",
-      "abstract": "Data-residency constraints force enterprises to self-host LLMs, but continuous adoption of newer models without decommissioning their predecessors expands the serving fleet, fragmenting a finite GPU pool. We consolidate traffic from over 200 internal applications onto a single model by closing quality gaps identified through production error analysis along three axes: instruction following, function-calling, and internal task distribution. Quality is tracked by offline benchmarks stratified to production traffic and scored by deterministic verifiers or calibrated LLM judges. Rather than optimising all objectives jointly, which introduces cross-domain reward interference, we train a separate GRPO expert per axis and merge them via two-stage SLERP. Each expert's reward exposes a distinct failure mode, namely semantic collapse, over-calling, and verbosity hacking, each requiring a domain-specific fix. In non-reasoning mode the recipe surpasses a ${\\sim}7\\times$ larger by total parameters baseline on the in-house Arena with 69.6 to 65.8, instruction following with 0.85 to 0.83, and function-calling with 0.79 to 0.77, while lifting general dialogue benchmarks. The model absorbs 50% of platform traffic, 116M requests per month, at a fraction of the serving cost.",
-      "date": "2026-09-01",
-      "url": "https://arxiv.org/abs/2609.01572v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.01572v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "20938403b683"
-    },
-    {
-      "title": "From Rollouts to Recipes: Self-Contained Post-Training for LLMs",
-      "authors": "Yifei Li, Lingling Zhang, Muye Huang, Zihan Ma, Jiashuai Liu...",
-      "abstract": "Post-training large language models usually applies a single training recipe to all samples, even though the model's own rollouts reveal different sample-level learning states. We propose Self-Routing, a behavior-conditioned post-training framework that uses rollout correctness and confidence to decide how each sample should be optimized. Depending on its behavior state, a sample is routed to GRPO, on-policy self-distillation, regularization, or skipping, allowing training to adapt without external teachers, extra annotations, or additional sampling. Experiments on mathematical reasoning across Qwen3 and Qwen3.5 backbones show that Self-Routing consistently improves over uniform GRPO, uniform OPSD, fixed mixtures, and simpler routing baselines. Further analyses show that the routing distribution changes over training and reduces unnecessary updates on low-signal or already stable samples.",
-      "date": "2026-09-01",
-      "url": "https://arxiv.org/abs/2609.01422v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.01422v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "fcc925227d5f"
-    },
-    {
-      "title": "MIDR: Enrichment-Augmented Indexing for Multimodal Document Retrieval",
-      "authors": "Debanjan Mahata, Atharva Tendle, Daniel Preotiuc-Pietro, Yong Zhuang, Ozan Irsoy",
-      "abstract": "Retrieval over visually rich documents has a representation problem: important content often lives in tables, charts, figures, and layout relations that plain OCR linearizes, corrupts, or omits. ColPali-family visual retrievers address this with patch-level multi-vector indexes and late-interaction scoring, keeping image-derived retrieval on the query-time serving path. We introduce MIDR (Multimodal Indexing for Document Retrieval), a training-free framework for enrichment-augmented indexing that shifts multimodal reasoning to index time. During ingestion, a multimodal LLM converts rendered pages into verified textual fields that are indexed with BM25F and optionally fused with dense retrieval, enabling text-centric serving over multimodally grounded evidence. On ViDoRe V3, MIDR Hybrid achieves 0.6219 average nDCG across five English domains, a 23.0% relative gain over BM25, remaining competitive with ColQwen2.5. On two French-document domains, enrichment bridges English queries and French page text, lifting BM25 from 0.1532 to 0.5448 nDCG and outperforming ColQwen2.5. Across all seven domains, MIDR leads ColQwen2.5 on four while using approximately 9x smaller index memory and approximately 2x lower query latency. These results establish index-time multimodal reasoning as a compelling accuracy-deployment alternative to serving-time visual late interaction.",
-      "date": "2026-09-01",
-      "url": "https://arxiv.org/abs/2609.01316v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.01316v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "f30519e798e3"
     }
   ]
 }
