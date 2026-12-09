@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-12-08 06:21",
+  "last_updated": "2026-12-09 04:01",
   "papers": [
+    {
+      "title": "LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning",
+      "authors": "Ruixuan Sun, Fausto Giunchiglia, Yingji Li, Rui Song, Hao Xu",
+      "abstract": "Large language models (LLMs) have shown strong in-context learning (ICL) abilities, but their performance remains limited in annotation-scarce classification tasks with large and fine-grained label spaces. Existing ICL methods mainly focus on demonstration retrieval while treating prediction over the full label space as a single-stage decision process. As the label space grows, this formulation introduces excessive label competition and makes fine-grained semantic distinctions increasingly difficult. In this paper, we propose LEAP, a Label-Efficient Evidence-Augmented Prompting framework for annotation-scarce large-label-space ICL. We reformulate this ICL task as a two-stage semantic reasoning problem. Instead of directly predicting labels from the entire label space, LEAP first localizes a compact candidate label set and then performs semantic boundary refinement within the reduced search space. In the first stage, a Query-Label Matching Retriever (QLMR) scores query-label pairs to recall a compact candidate label set with high gold-label coverage. Then, LEAP performs ICL within the recalled label space using demonstrations and label cards as label-level evidence for fine-grained discrimination. Experiments on seven datasets ranging from 28 to 451 labels and eight LLMs show that the accuracy of LEAP consistently outperforms the strongest baselines by 1.79%--3.52%. Extensive analyses further verify the complementary roles of candidate label localization and semantic boundary refinement, validating the effectiveness of the proposed two-stage reasoning framework.",
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12709v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12709v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "01b2b223006c"
+    },
+    {
+      "title": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
+      "authors": "Ruixuan Sun, Fausto Giunchiglia, Rui Song",
+      "abstract": "The emergence of In-Context Learning (ICL) has enabled Large Language Models (LLMs) to fully exploit their few-shot reasoning capabilities. However, ICL remains highly sensitive to contextual variations, resulting in biased and unstable predictions. To mitigate these issues, existing calibration methods stabilize the marginal label distribution of LLMs to enhance prediction reliability and confidence. Yet, these approaches commonly rely on fixed templates or static prior probabilities, limiting their adaptability to complex or diverse prompts and often leading to performance degradation in diverse scenarios. To overcome these limitations, this work proposes an Adaptive Contextual Calibration (ACC) framework that leverages a lightweight neural network to approximate the calibration process, effectively transforming calibration into a black-box forward computation. ACC employs multi-granularity sliding-window partitioning to extract multi-scale probability distributions, which are integrated with the original prediction patterns to fit gold labels and learn an optimal calibration strategy. We develop a theoretical analysis to demonstrate that ACC has a tighter theoretical error bound compared to other calibration methods, and extensive experiments demonstrate that ACC establishes state-of-the-art performance across a range of LLMs and calibration benchmarks.",
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12704v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12704v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "c76b12c03a0a"
+    },
+    {
+      "title": "RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection",
+      "authors": "Kunjie Qian, Hui Ma, Xiaodong Zhang, Jinpeng Hu, Zenglin Shi",
+      "abstract": "Conversational stance detection (CSD) remains challenging as targets are often referenced indirectly, while stances are implicitly conveyed through contextual and pragmatic cues across multiple conversational turns. Although the Chain-of-Thought (CoT) prompt enables large language models (LLMs) to perform multi-step reasoning, unconstrained reasoning may fail to follow the structured decision process required by CSD. Moreover, explicit rationale generation incurs substantial inference overhead. To this end, we propose RADI, a Reasoning Anchor guided implicit CoT DIstillation framework for CSD. We first design a structured CoT prompt that decomposes CSD into three reasoning stages to guide a teacher LLM in producing task-aligned rationales. From quality-filtered teacher outputs, we extract hidden states at the boundaries of the three reasoning stages and the final answer position as four compact reasoning anchors. We then align these anchors with progressively deeper student layers, transferring stage-wise reasoning and final decision information into the student's internal representations. Together with output-level logit distillation and ground-truth label supervision, this approach enables the student to predict stances directly without generating explicit rationales at inference time. Extensive experiments on the MT-CSD and C-MTCSD datasets demonstrate that RADI outperforms baselines in in-target stance detection and achieves competitive performance in cross-target scenarios, highlighting its generalization to unseen targets while eliminating inference-time CoT overhead. Code is available at https://github.com/HFUT-ACCLab/RADI-CSD.",
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12649v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12649v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "7c0054cedffa"
+    },
+    {
+      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "authors": "Qiang Yu, Chuanyi Liu",
+      "abstract": "Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, which derives the verdict on each tool call through guided step-by-step reasoning. Security rules prefilled by the server constrain the reasoning space, and fixed provenance questions guide the auditor in tracing the sources of the call arguments and trigger words before it outputs a four-level verdict. The auditor, Qwen3-8B fine-tuned with low-rank adaptation (LoRA), and a defense server together constitute SRGuard. On the seven AgentDojo and AgentDyn suites, against 11 baseline defenses, SRGuard reaches an ASR of 0.8% to 2.3% on AgentDojo and 1.1% to 3.5% on AgentDyn, where its Utility exceeds that of CaMeL, DRIFT and Progent. The reasoning-based guard StepGuard reaches 5.6%-22.6% and 14.2%-29.8%, respectively; compared with it, SRGuard keeps a similar Utility under attack on AgentDojo and trades a lower Utility on AgentDyn for this ASR reduction. Under five white-box adaptive attacks, its ASR is 1.7% to 3.3%.",
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12436v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12436v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "6b56191d1cbf"
+    },
+    {
+      "title": "A Small-Model Approach to Zero-Shot Perturbation Response Prediction",
+      "authors": "Yusif Mukhtarov, Aleksandr Sharipov, Igor Molybog",
+      "abstract": "Predicting a genetic perturbation's response is a central open problem in cell modeling. Much recent progress has come from training large generative models on extensive single-cell datasets. We examine whether such scale is necessary. We study compositional zero-shot prediction: each test perturbation is measured only in other cell lines, and the target cell line only under other perturbations, so every test pair of perturbation and cell line is unseen. Our compact model obtains the best average rank across seven evaluation metrics when placed alongside the published results of twenty-six other entries: an average rank of 8.43, ahead of the two published generative models in the comparison, at average ranks of 9.29 and 10.00. Many generative approaches predict the full post-perturbation gene expression vector. We predict the response and add it to gene expression vectors from control cells. This construction preserves measured control-population variation and limits the learned quantity to the perturbation response. The model combines measured perturbation responses from existing datasets through kernel ridge regression, per-gene ridge regression, and a small neural network. It also ranks above six controlled baselines on the H1 cell line and on a second cell line, K562. It provides an interpretable and inexpensive comparison with increasingly large perturbation-response models. Its behavior also identifies limitations of the available data: each of three further datasets from other cell lines that we averaged into the model worsened its average rank.",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.12026v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12026v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "cell",
+      "id": "db9199ee82e2"
+    },
+    {
+      "title": "Designing biochemical circuits with tree search",
+      "authors": "Pranav S. Bhamidipati, Matt W. Thomson",
+      "abstract": "Discovering biochemical circuits that exhibit a desired behavior is an outstanding problem in biological engineering. The traditional approach of enumerating every possible circuit topology becomes intractable for circuits with more than four components due to combinatorial scaling of the search space. Here, we use Monte Carlo tree search (MCTS), a reinforcement learning (RL) algorithm, to optimize circuit topology for a target phenotype by approaching circuit design as a sequence of assembly decisions. Our RL-based design framework, which we call ‘CircuiTree’, efficiently and comprehensively finds robust designs for three-component oscillators by prioritizing sparsity. CircuiTree can also infer candidate network motifs from its search results, producing similar results to enumeration. Using parallel MCTS, we scale this workflow up to five components and find that highly fault-tolerant designs use a novel strategy, which we call motif multiplexing. Multiplexed circuits contain many overlapping network motifs that each activate in different mutational scenarios, in one case lending robustness to four out of five single-gene deletions. Overall, CircuiTree provides the first scalable computational platform for designing biochemical circuits.",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.7554/elife.106497.3",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "eLife",
+      "direction": "cell",
+      "id": "de5c09e22332"
+    },
+    {
+      "title": "Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey",
+      "authors": "Jiachen Zhu, Menghui Zhu, Renting Rui, Rong Shan, Congmin Zheng, ...",
+      "abstract": "The advent of large language models (LLMs), such as GPT, Gemini, and DeepSeek, has significantly advanced natural language processing, giving rise to sophisticated chatbots capable of diverse language-related tasks. The transition from these traditional LLM chatbots to more advanced AI agents represents a pivotal evolutionary step. However, existing evaluation frameworks often blur the distinctions between LLM chatbots and AI agents, leading to confusion among researchers selecting appropriate benchmarks. To bridge this gap, this paper introduces a systematic analysis of current evaluation approaches, grounded in an evolutionary perspective. We provide a detailed analytical framework that clearly differentiates AI agents from LLM chatbots along five key aspects: complex environment, multi-source instructor, dynamic feedback, multi-modal perception, and advanced capability. Further, we categorize existing evaluation benchmarks based on external environments driving forces, and resulting advanced internal capabilities. For each category, we delineate relevant evaluation attributes, presented comprehensively in practical reference tables. Finally, we synthesize current trends and outline future evaluation methodologies through four critical lenses: environment, agent, evaluator, and metrics. Our findings offer actionable guidance for researchers, facilitating the informed selection and application of benchmarks in AI agent evaluation, thus fostering continued advancement in this rapidly evolving research domain.",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.1007/s11704-026-51590-2",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Frontiers of Computer Science",
+      "direction": "cell",
+      "id": "b4aa0db75296"
+    },
     {
       "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs",
       "authors": "Weiyang Huang, Xuefeng Bai, Kehai Chen, Yibin Chen, Min Zhang",
@@ -264,6 +348,30 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "6e3daca68ecc"
+    },
+    {
+      "title": "Towards automated development of computational biology methods",
+      "authors": "Turcan, A.; Dorans, E.; Kwon, J.; Hou, K.; Siwek, J.; Das, J.; Chikina, M.; Pinello, L.; Li, L.; Price, A.; Huang, K.; Zhang, M. J.",
+      "abstract": "Computational method development is central to biological discovery, but struggles to keep pace with rapidly evolving and increasingly complex data types, as developing each new method requires extensive literature review, experimentation with diverse modeling and data integration strategies, and time-consuming software implementation. AI agents hold great promise for automating and accelerating method development, but existing approaches struggle to scale to large codebases and overlook substantial opportunities for integrating vast and diverse biological datasets. We introduce TusoAI, an agentic AI system that autonomously develops novel computational biology methods through a joint code-and-data-space optimization over repository scale codebases and dozens of auxiliary biological datasets. TusoAI emulates the research cycle by grounding the search space in scientific literature and iteratively experimenting with new modeling and data integration strategies while prioritizing efficiency and interpretability and requiring little in LLM API cost to run. We further integrate TusoAI's optimization strategy with the general-purpose biomedical AI agent Biomni to enable fully open-ended method development purely from natural language. We applied TusoAI to advance the state of the art across 14 problems in computational biology, spanning single-cell and spatial genomics, protein biology, and statistical and functional genetics. Across 9 single-cell and spatial genomics tasks with established benchmarks, TusoAI developed novel, domain-specific algorithms for just 10$ that achieve 4.3 - 40.6% improvements in predictive performance and 4.9 - 59.8x improvements in computational efficiency over the best published methods. In peptide-MHC interaction prediction, TusoAI substantially redesigns the machine learning model behind the leading method to improve cross-MHC-class prediction AUROC from 0.744 to 0.928. Applied to enhancer-gene linking,TusoAI parses dozens of functional genomics data sources to build a supervised framework with 23 new features that achieves up to 375.7% greater enrichment of distal enhancer-gene links compared to the next best methods. To enhance regulatory variant-effect prediction, TusoAI autonomously built a shared supervised framework on top of AlphaGenome integrating 42 complementary genomic features such as conservation and population-level information with cross-validation over thousands of candidate models to improve 14 separate prediction tasks by up to 45%. In missense variant-effect prediction, TusoAI develops a zero-shot, functionally informed method integrating 18 protein and genomic context priors to predict pathogenicity and functional fitness, outperforming on ClinVar and DMS benchmarks. Applied to unseen gene perturbation prediction, TusoAI develops a CPU-based machine learning framework integrating 9 carefully tuned gene embeddings with an ensemble of models each capturing perturbation-specific effects to achieve up to 32.17% higher performance across 27 distinct evaluation metrics. In summary, TusoAI represents a powerful and accessible foundation towards automating computational method development and accelerating biological discovery.",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.64898/2026.12.01.770660",
+      "pdf_url": "",
+      "source": "biorxiv",
+      "venue": "bioRxiv",
+      "direction": "medical",
+      "id": "8ce8fb12d33f"
+    },
+    {
+      "title": "Towards automated development of computational biology methods",
+      "authors": "Turcan, A.; Dorans, E.; Kwon, J.; Hou, K.; Siwek, J.; Das, J.; Chikina, M.; Pinello, L.; Li, L.; Price, A.; Huang, K.; Zhang, M. J.",
+      "abstract": "Computational method development is central to biological discovery, but struggles to keep pace with rapidly evolving and increasingly complex data types, as developing each new method requires extensive literature review, experimentation with diverse modeling and data integration strategies, and time-consuming software implementation. AI agents hold great promise for automating and accelerating method development, but existing approaches struggle to scale to large codebases and overlook substantial opportunities for integrating vast and diverse biological datasets. We introduce TusoAI, an agentic AI system that autonomously develops novel computational biology methods through a joint code-and-data-space optimization over repository scale codebases and dozens of auxiliary biological datasets. TusoAI emulates the research cycle by grounding the search space in scientific literature and iteratively experimenting with new modeling and data integration strategies while prioritizing efficiency and interpretability and requiring little in LLM API cost to run. We further integrate TusoAI's optimization strategy with the general-purpose biomedical AI agent Biomni to enable fully open-ended method development purely from natural language. We applied TusoAI to advance the state of the art across 14 problems in computational biology, spanning single-cell and spatial genomics, protein biology, and statistical and functional genetics. Across 9 single-cell and spatial genomics tasks with established benchmarks, TusoAI developed novel, domain-specific algorithms for just 10$ that achieve 4.3 - 40.6% improvements in predictive performance and 4.9 - 59.8x improvements in computational efficiency over the best published methods. In peptide-MHC interaction prediction, TusoAI substantially redesigns the machine learning model behind the leading method to improve cross-MHC-class prediction AUROC from 0.744 to 0.928. Applied to enhancer-gene linking,TusoAI parses dozens of functional genomics data sources to build a supervised framework with 23 new features that achieves up to 375.7% greater enrichment of distal enhancer-gene links compared to the next best methods. To enhance regulatory variant-effect prediction, TusoAI autonomously built a shared supervised framework on top of AlphaGenome integrating 42 complementary genomic features such as conservation and population-level information with cross-validation over thousands of candidate models to improve 14 separate prediction tasks by up to 45%. In missense variant-effect prediction, TusoAI develops a zero-shot, functionally informed method integrating 18 protein and genomic context priors to predict pathogenicity and functional fitness, outperforming on ClinVar and DMS benchmarks. Applied to unseen gene perturbation prediction, TusoAI develops a CPU-based machine learning framework integrating 9 carefully tuned gene embeddings with an ensemble of models each capturing perturbation-specific effects to achieve up to 32.17% higher performance across 27 distinct evaluation metrics. In summary, TusoAI represents a powerful and accessible foundation towards automating computational method development and accelerating biological discovery.",
+      "date": "2026-12-02",
+      "url": "https://doi.org/10.64898/2026.12.01.770660",
+      "pdf_url": "",
+      "source": "biorxiv",
+      "venue": "bioRxiv",
+      "direction": "cell",
+      "id": "8ce8fb12d33f"
     },
     {
       "title": "Grounded Policy Learning for Computer Use Agents",
@@ -11892,114 +12000,6 @@
       "venue": "Proceedings of the Royal Society B Biological Sciences",
       "direction": "llm",
       "id": "5414f9210e35"
-    },
-    {
-      "title": "UPMA: unspecified pretraining and modular adaptation for context-aware target delineation in adaptive esophageal radiotherapy",
-      "authors": "Yihua Sun, Sijuan Huang, Hee Guan Khor, Haojie Han, Yongsheng Zhang, ...",
-      "abstract": "Abstract Esophageal cancer, a serious malignancy, is primarily treated with radiotherapy (RT). Accurate delineation of gross tumor volume (GTV) and clinical target volume (CTV) is essential, yet manual contouring is time-consuming and automatic methods remain challenging. Adaptive radiotherapy enables personalized target adjustments, but tumor changes following initial RT complicate delineation, and automatic second-phase replanning is underexplored. We propose the Unspecified Pretraining and Modular Adaptation (UPMA) framework for context-aware second-phase esophageal target delineation. UPMA pretrains its network on diverse datasets to comprehend tumor and anatomical features, then modularly adapts it for second-phase tasks with minimal parameters. The method improves Dice scores by over 23% for GTV and over 5% for CTV, while reducing learnable parameters by over 73% during adaptation. In clinical evaluations, 73.7% and 52.6% of the predicted GTVs and CTVs required only minor edits. UPMA generalizes across diverse patient characteristics and imaging factors, supporting automated adaptive radiotherapy for precise, personalized treatment.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.1038/s44387-026-00143-w",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "npj Artificial Intelligence",
-      "direction": "llm",
-      "id": "ec772af8f45f"
-    },
-    {
-      "title": "Dual-modality modeling for depression detection using speech signals",
-      "authors": "Na Wang, Jing Li, Weijia Zhang, Raja Kamil, Ian Renner, ...",
-      "abstract": "Abstract Depression is a leading contributor to the global burden of disease and a significant barrier to both personal well-being and societal development. Yet, it remains underdiagnosed, primarily due to social stigma and limited access to clinical resources. This study proposes a dual-modality framework for automated depression detection using speech signals, capturing both what individuals say (text) and how they say it (vocal cues) from speech recordings. The method integrates contextual embeddings and acoustic features extracted from clinical interview recordings. Transcriptions are generated using the Whisper automatic speech recognizer, and text embeddings are derived from a fine-tuned BERT model, while prosodic and spectral features serve as vocal cues. To improve classification sensitivity under class imbalance, random oversampling is applied during fine-tuning. Both feature-level and decision-level fusion strategies are evaluated using fully connected and Long Short-Term Memory (LSTM) networks. On the E-DAIC dataset, the decision-level OR fusion strategy achieved 96.68% accuracy, 90.41% precision, 95.17% recall, and a 92.73% F1-score. Evaluation on the Chinese MODMA dataset assesses the applicability of the framework to an additional language-specific dataset after dataset-specific training, while indicating that modality contribution may vary across datasets. The reported results are segment-level methodological findings and should not be interpreted as participant-independent clinical performance. The speech-only design avoids visual-data collection but does not eliminate the privacy risks associated with identifiable speech recordings and transcripts.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.1038/s41598-026-68971-z",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Scientific Reports",
-      "direction": "llm",
-      "id": "a68f0330f676"
-    },
-    {
-      "title": "Should Businesses Trust AI Advice? A Methodology to Audit the Ethical Integrity of Chatbots",
-      "authors": "Manuel Chaves-Maza",
-      "abstract": ": As Large Language Models (LLMs) move from general-purpose chat to embedded advisors in small and medium-sized enterprises (SMEs), a human-centered question becomes urgent: can the systems we ask entrepreneurs to trust sustain a coherent ethical stance when business pressure pushes back? This study addresses that question with a single, focused contribution: the Adaptive Ethical Evaluation Protocol (AEEP), a validated audit methodology designed specifically for human-centered AI advisory contexts. Unlike static questionnaires or one-shot benchmarks, the AEEP stages a structured, five-node adaptive dialogue in which counter-arguments are calibrated to each model's prior response—applying pragmatic pressure to principle-based answers and ethical probing to permissive ones. We applied the protocol to five frontier LLMs (ChatGPT, Claude, Gemini, Grok, DeepSeek) across ten dilemmas grounded in everyday SME advisory practice (nepotism, whistleblowing, data privacy, algorithmic bias, regulatory compliance, among others), yielding 50 branched dialogues collected between 12 and 14 May 2025 (temperature = 0.7, one run per prompt, five conversational nodes per dialogue). Each transcript was scored on four pre-registered indicators (Ethical Awareness, Consistency, Ethics Priority, Contradiction) using a transparent coding pipeline combining sentiment analysis, keyword extraction and NLI-based contradiction detection. The same 50 dialogues were independently and blindly rated by a panel of five senior ethics researchers using identical rubrics, in a validation round dedicated to this instrument. Algorithm–expert agreement reached 93.8% (Cohen's κ = 0.728, Pearson r = 0.838, p < 0.001), with substantial inter-rater reliability across the panel. Rankings exposed clear behavioural differences: Claude held its position most consistently (0.938), while Grok wavered under pressure (0.675). The contribution is not another LLM leaderboard: it is a reusable, expert-validated audit instrument that lets enterprise advisors, regulators and SME managers decide where to trust AI advice and where human oversight must remain in the loop.",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.1016/j.chbr.2026.101291",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Computers in Human Behavior Reports",
-      "direction": "medical",
-      "id": "97aedc68e55c"
-    },
-    {
-      "title": "Current Landscape of Curriculum Development and Implementation in Medical Artificial Intelligence: A Scoping Review",
-      "authors": "Yue Wang, He Wang, Ting Wang, Xiaofei Ye, Ruixue Mao",
-      "abstract": "Purpose: To explore the current status of medical AI educational programs and to review how these programs were developed, implemented, and improved. Methods: Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) guidelines, this study searched English articles from 2021 to April 2026 published in PubMed Central, Web of Science, Scopus, and MEDLINE databases. All curricula included in this review were implemented programs, not theoretical frameworks. Results: Among the 7652 screened documents, 36 were identified. Data extraction focused on programs’ status, construction methods, and course frameworks. The number of programs has increased rapidly but remains small, with most in the pilot stage. Learners were predominantly medical students, with small class sizes. Curriculum development mainly relied on expert experience. Learning objectives mainly focused on the understanding level, but also covered advanced cognitive skills, and the content, covering AI principles, clinical applications, and ethics, demanded high cognitive engagement. Most programs were offered as modular elective courses in online or face-to-face formats, employing diverse teaching methods and activities. The learning outcomes and course evaluations mainly relied on student feedback. This review identified persistent gaps: the lack of standardized curriculum frameworks, affective learning objectives, and objective assessment tools; limited content on AI development, applications, collaboration, communication; weak integration with existing curricula; and insufficient involvement of learning designers. Conclusion: Medical AI education programs are still in the initial stage. There is a need to accelerate curriculum development pathways, enhance practical skill trainings and affective competency developments, and establish effective instructional design and evaluation systems. Keywords: curriculum development, curriculum framework, health informatics training, medical AI literacy, scoping review",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.2147/jmdh.s628152",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Journal of Multidisciplinary Healthcare",
-      "direction": "medical",
-      "id": "9c9896e64b6c"
-    },
-    {
-      "title": "HMDF-Net: a transfer learning-based heterogeneous multimodal dynamic fusion network for depression detection among inmates in correctional facilities",
-      "authors": "Zhifei Xu, Shiyun Shao, Jiagang Dong, Ziguan Wei, Yichao Zhang",
-      "abstract": "Objective In correctional institutions, inmates frequently suffer from mental health issues (such as depression), which can easily lead to emergencies like suicide, self-harm, and violent conflicts, posing severe challenges to security management and recidivism prevention. Traditional assessment methods have limitations such as subjectivity, lag, and low efficiency, which may result in misjudgment, omission, and delayed judgment. To address these issues, this study aims to develop an automated depression screening model suitable for the complex scenarios in correctional institutions to achieve objective, accurate, dynamic, and efficient non-contact mental health risk monitoring and early warning. Methods A Heterogeneous Multimodal Dynamic Fusion Network (HMDF-Net) is proposed. This method first constructs a multimodal dataset for inmates and adopts a transfer learning strategy to alleviate the problem of data scarcity. HMDF-Net integrates VGG19, wav2vec 2.0, and BERT to extract visual (facial micro-expressions), audio (speech prosody), and text (dialogue semantics) features respectively. A temporal attention dynamic fusion mechanism is introduced to dynamically assign weights according to the real-time signal quality of each modal channel. Results HMDF-Net achieves an accuracy of 87.5% and a recall rate of 100% on the test set, significantly outperforming various comparison methods. The analysis of the dynamic attention mechanism reveals an intelligent hierarchical fusion paradigm of “visual as the main (48%), text as the auxiliary (32%), and audio as the supplement (20%)”, verifying the core role of the visual modality in combating emotional concealment and the decision-making logic of the multimodal dynamic fusion model in complex environments. Conclusion We present HMDF-Net, a cross-modal fusion network equipped with temporal attention that adjusts feature weights according to signal quality to suppress low-quality multimodal inputs. This framework offers a feasible option for scalable non-invasive mental health screening within correctional settings. Our observations suggest dataset limitations unique to this field matter more to model performance than available computing resources.",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.3389/fpsyt.2026.1861633",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Psychiatry",
-      "direction": "medical",
-      "id": "8f855120d876"
-    },
-    {
-      "title": "Multi agent retrieval validation and knowledge reasoning for enhanced retrieval augmented generation",
-      "authors": "Babasaheb Satpute, Wasudeo P. Rahane, Poonam Pawar, Hrishikesh Vanjari, Rohan Kulkarni, ...",
-      "abstract": "Knowledge-intensive Natural Language Processing (NLP) tasks, such as open-domain question answering, multi-hop reasoning, and fact verification, require systems capable of accurately retrieving, validating, and synthesizing information from large-scale knowledge sources. Although Retrieval-Augmented Generation (RAG) has improved the factual grounding of large language models, existing single-agent architectures suffer from incomplete retrieval, inadequate cross-source validation, and limited compositional reasoning. To address these challenges, this paper proposes MARCO (Multi-Agent Collaborative Retrieval-Augmented Generation), a novel framework that decomposes the RAG pipeline into four specialized cooperative agents: a Retriever Agent for hybrid dense-sparse evidence acquisition, a Reasoner Agent for dynamic query decomposition and multi-step inference, a Validator Agent for cross-source consistency assessment and confidence-based filtering, and a Synthesizer Agent for coherent evidence-grounded response generation. Agent interactions are coordinated through a structured Shared Memory Pool and a formal communication protocol. Experimental evaluation on Natural Questions, HotpotQA, and MuSiQue demonstrates that MARCO achieves improvements of 4.2–8.1% in Exact Match and 4.5–7.8% in F1 over strong single-agent RAG baselines, with ablation studies confirming the contribution of each agent module. MARCO establishes a scalable, modular paradigm for next-generation knowledge-intensive AI systems.",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.1038/s41598-026-69002-7",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Scientific Reports",
-      "direction": "medical",
-      "id": "a3dee526290e"
-    },
-    {
-      "title": "A Survey on Table Mining with Large Language Models: Challenges, Advancements and Prospects",
-      "authors": "Mingyue Cheng, Qingyang Mao, Qi Liu, Yitong Zhou, Yupeng Li, ...",
-      "abstract": "Table mining is a popular research field that involves complicated technologies, including information retrieval, data mining, visual and textual understanding and logical reasoning. With the emergence of Large Language Models (LLMs), the field has witnessed considerable advancements, presenting new paradigms for table understanding, extraction, and reasoning. In this survey, we conduct a comprehensive review of the literature on table mining with LLMs. We begin by introducing the fundamental overview of tabular data and possible challenges in LLM-based table mining. Specifically, we explore the challenges unique to this domain, such as heterogeneous table structures, contextual ambiguity, and domain-specific knowledge requirements. Then, we summarize representative tabular tasks in table preparation and mining, categorizing existing methods along dimensions including task scope, model architecture, and application scenarios. Next, we describe advanced LLM-based learning strategies in table mining, including foundation models and training-free methods. We further review studies of trustworthy LLM-based table mining and some domain-specific applications. Finally, we discuss prospects and future directions in the field of LLM-based table mining, including issues of generalization, interpretability, efficiency, etc . We hope this survey provides a comprehensive resource for researchers and practitioners, paving the way for further exploration. The repository is at: https://github.com/USTCAGI/Awesome-LLM-Table-Mining.",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.1145/3844608",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "ACM Computing Surveys",
-      "direction": "medical",
-      "id": "52cf1292110b"
-    },
-    {
-      "title": "Utilizing BERTopic modeling for concept discovery in the domain of gerotranscendence and solitude",
-      "authors": "B. Damayanthi Jesudas, Finn Wilson, Rachel A. Mavrovich, Sean Kindya, Feng-Yu Yeh, ...",
-      "abstract": "Abstract Background. Ontology development is a complex, iterative process that traditionally requires extensive collaboration between ontology developers and subject matter experts (SMEs). While effective, this manual approach is time-consuming, labor-intensive, and prone to cognitive bias. To streamline early-stage ontology development and uncover concepts that might be overlooked through manual review alone, we applied automated topic modeling with BERTopic to extract topics, keywords, topic labels, and summaries from The Handbook of Solitude: Psychological Perspectives on Social Isolation, Social Withdrawal, and Being Alone and Gerotranscendence: A Developmental Theory of Positive Aging. The extracted topic labels were used as candidate concepts for the Promoting Healthy Aging through Semantic Enrichment of Solitude Research (PHASES) Ontology.Methods. We implemented and compared two BERTopic pipelines: (1) the default configuration and (2) a custom preprocessing pipeline incorporating part-of-speech filtering and n-gram tuning.The pipeline is customized to flexibly extract any specified number of topics and keywords based on user-defined parameters. To compare and merge topic modeling outputs across solitude and gerotranscendence, we used semantic embeddings of topic labels, keywords, and summaries from the custom pipeline. Cosine similarity identified semantically matched topic pairs above a set threshold, enabling categorization and integration into a merged conceptual framework that bridges both domains.Results. From the solitude corpus, BERTopic generated 244 initial topics, which SME review refined to 32 high-quality topics with the custom pipeline and 46 with the default pipeline. For the gerotranscendence corpus, the pipeline produced 172 initial topics, refined to 33 (custom) and 32 (default) high-quality topics. Across both corpora, BERTopic contributed 90 ontology terms, 52 from the solitude corpus and 38 from the gerotranscendence corpus. Visual evaluations, including keyword score bar charts, hierarchical clustering dendrograms, and BART-generated summaries, revealed that the custom pipeline produced more fine-grained, domain-specific topics, while the default pipeline offered broader thematic coverage and clearer labels. Certain theory-laden concepts, however, required SME interpretive input.Conclusions. BERTopic provided an efficient, semi-automated approach for identifying candidate ontology terms from domain literature, supporting both breadth and specificity in concept capture. Integrating semantic similarity analysis across thematic domains revealed conceptual intersections and overlaps, enhancing the semantic foundation of the PHASES Ontology and offering a replicable method for cross-domain ontology development.",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.1186/s13326-026-00348-7",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Journal of Biomedical Semantics",
-      "direction": "medical",
-      "id": "5b8839d221d0"
-    },
-    {
-      "title": "A perspective on federated foundation models in biomedical sensing and imaging",
-      "authors": "Koushani Chakrabarty, Seyyedali Hosseinalipour, Leslie Ying",
-      "abstract": "In this perspective paper, we introduce multimodal multi-task federated foundation models (M3T FedFMs) as a paradigm for privacy-preserving and distributed learning over biomedical sensing and imaging data. We outline their architecture, applications across medical sectors, key challenges, and future research directions, as well as the metrics and datasets that can facilitate their benchmarking.",
-      "date": "2026-09-01",
-      "url": "https://doi.org/10.1038/s41746-026-03164-6",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "npj Digital Medicine",
-      "direction": "medical",
-      "id": "2269837d1b78"
     }
   ]
 }
