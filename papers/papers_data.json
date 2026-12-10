@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-12-09 04:01",
+  "last_updated": "2026-12-10 08:05",
   "papers": [
+    {
+      "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+      "authors": "Ruoxi Liu, Philipp Koehn",
+      "abstract": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations. Common alignment objectives, such as distance-based and contrastive losses, reward complete match between the representations of parallel sentences without explicitly distinguishing task-relevant differences from language identity. In a controlled steering experiment where we decompose cross-lingual representation differences into language and performance components, we find that steering along the full representation difference not only erodes output-language identity, but also yields smaller performance gains compared to steering along the estimated performance component. In practice, obtaining such a language agnostic alignment signal through decomposition is difficult, and often relies on the assumption that language-specific information can be separated from task-relevant content by a fixed linear transformation. We instead ask if we can *learn* the alignment signal directly through *probing*. We propose MAPP (Multilingual Alignment through Performance-gap Probing), which trains nonlinear probes on multilingual parallel middle-layer representations using machine translation performance gaps as supervision, then uses their scores in new domains to guide LLM alignment. Across three tasks, MAPP yields larger performance gains than the distance-based and contrastive alignment baselines while preserving output-language identity.",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15402v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15402v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "5ee5ba563786"
+    },
+    {
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "authors": "Di Zhu, Zihan Chen, Lei Nico Zheng",
+      "abstract": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The distribution of available facts measures sharing, accuracy at a given number of facts measures reasoning, and 7,326 runs let us measure both. (1) Sharing improves in every generation: the share of runs with every private fact stated rises from 0 to about 0.86, while accuracy reaches 0.80 after one generation and gains only 0.03 in the next three. (2) Reasoning does not move: on HiddenBench an agent with every fact available is right 0.84 to 0.89 of the time in every generation, and one curve per lineage reproduces the accuracy of all eight trained models within 0.03. With that curve fixed, accuracy under RCI is bounded by 0.86 to 0.87, below the 0.92 of one agent given every fact. (3) One generation of RCI is worth two extra copies of every fact, and a model of transmission and integration predicts accuracy at each level of redundancy: training makes facts arrive, and an arrived fact is used about four times in five. (4) Recursion needs the group's latest output: continuing on the untrained model's output loses sharing and costs 0.10 to 0.14 in accuracy at the third generation. On hidden-profile tasks, RCI removes a communication failure and leaves the reasoning of the members where it was: the recursion compounds the behaviour that its check rewards, and the base model's reasoning caps accuracy.",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15369v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15369v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "711bc86a3ee5"
+    },
+    {
+      "title": "UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces",
+      "authors": "Bahar İlgen",
+      "abstract": "Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical. Existing approaches primarily characterise uncertainty at the output level or within individual traces, offering limited insight into how uncertainty evolves within and across multiple reasoning chains. This paper presents UNTRACE, a visual analytics framework for investigating uncertainty dynamics in generated reasoning traces. For each question, UNTRACE samples multiple reasoning chains, segments them into steps, and aligns semantically related steps across chains, combining token entropy and cross-chain semantic divergence to characterise step-level predictive uncertainty and semantic variability. It introduces a conceptual model of seven dynamics (emergence, accumulation, amplification, divergence, propagation, collapse, and resolution) and operationalises them as detectable patterns. Coordinated overview, trajectory, and flow views enable analysts to identify questions with unusual uncertainty dynamics, locate divergence, and relate elevated uncertainty to final-answer agreement and correctness. We evaluate UNTRACE through quantitative analysis of 500 biomedical questions across three open-weight reasoning models from two model families, including tests of pre-specified hypotheses and complementary case studies. In two of the three models, incorrect consensus was associated with a higher proportion of elevated-uncertainty positions along aligned reasoning trajectories than correct consensus. UNTRACE enables analysts to investigate uncertainty dynamics that may remain obscured by output-level assessments, even when reasoning chains agree on a final answer.",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14917v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14917v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "35552814ca34"
+    },
+    {
+      "title": "The Shelf Life of LLM Findings",
+      "authors": "Owen Queen, James Zou",
+      "abstract": "Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities. Empirical LLM research has often focused on characterizing specific failure modes to track capabilities, risks, and biases, but these studies rarely follow up on such claims as new model generations are released. In this work, we present a longitudinal re-evaluation of 50 findings across 20 models from eight developers, released between July 2024 and September 2026. We implement paper-specific tests, check reproduction against original results, and measure how much of each reference effect remains across model releases. We standardize the re-evaluation of empirical claims about LLMs across a variety of claim types, allowing us to map their persistence over successive model releases. Of the 50 findings, 22 (44%) have expired, 17 (34%) have weakened, eight (16%) persist, and three (6%) have strengthened. All nine reasoning findings have expired or weakened, whereas persistent and strengthened findings predominantly concern preferences and judgment, including sycophancy, evaluator self-preference, and nonuniform sampling. Among the 22 expired findings, we estimate that the time from publication to expiration is about 14.7 months. This work provides a framework for revisiting empirical LLM findings and updating expectations about which behaviors carry over to newer models. Through this retrospective study, we call attention to the fragility of empirical findings about LLMs, motivating new ways to dynamically test LLM failure modes.",
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.14811v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14811v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "bc354add0618"
+    },
+    {
+      "title": "\"The Explanation Makes Sense\": An Empirical Study of LLM News Classification and Its Influence on Human Judgment",
+      "authors": "Qile Wang, Prerana Khatiwada, Avinash Chouhan, Ashrey Mahesh, Joy Mwaria, ...",
+      "abstract": "The spread of media bias is a significant concern as political discourse shapes beliefs and opinions. Political news bias classification is inherently subjective, depending on reader interpretation of tone, framing, and language. While Large language models (LLMs) can assist at scale, their influence on human judgment remains poorly understood. To advance understanding of how AI-generated explanations influence subjective judgment, we investigate how LLMs classify U.S. news by political ideology and examine how their explanations shape human decision-making. We first compared GPT models with prompt engineering to state-of-the-art supervised machine learning on a 34k public dataset. We then collected 17k news articles and tested GPT-4 predictions with Brief and Detailed explanations. In a between-subjects study (N=124), we examined how LLM-generated explanations influence human judgment and confidence. Results show that AI assistance significantly increases confidence (p <.001), regardless of whether GPT predictions are reliable. Detailed explanations were associated with about three times higher odds of decision switching than Brief explanations, suggesting that explanations may support interpretive reasoning while also increasing confidence and agreement with AI, even when they diverge from publisher-level labels. Through thematic analysis, we identify the benefits and risks of AI explanations in subjective decision contexts, offer recommendations for responsible AI design, and release our dataset to support future research.",
+      "date": "2026-12-08",
+      "url": "https://doi.org/10.1145/3873966",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "ACM Transactions on Social Computing",
+      "direction": "medical",
+      "id": "b5c91e75b03b"
+    },
+    {
+      "title": "Artificial intelligence approaches for diabetes management a critical review of models evidence and challenges",
+      "authors": "Sheetal Kumar, Shwetank Arya, Manmohan Rawat, Manoj Singh",
+      "abstract": "Aim In recent years, diabetes management has become a global challenge, particularly affecting the Indian subcontinent. Diabetes management remains costly and resource-intensive, particularly in low- and middle-income regions. Therefore, artificial intelligence (AI) has emerged as a promising tool to support efficient and affordable diabetes care. This study aims to systematically examine existing AI technologies and applications and to propose a conceptual Artificial Intelligence-Driven Decision Support System (AIDSS) reference framework for diabetes management in the Indian subcontinent. Method A literature search covering studies published between 2011 and 2025 was conducted in WoS, IEEE, and Scopus using keywords such as “diabetes,” “AI,” “decision support system (DSS),” and “diabetes applications” to investigate AI models for diabetes screening, monitoring, prediction, classification, and treatment. The study was based on a PRISMA-guided critical narrative review in which 517 records were identified and 108 studies met the inclusion criteria. Result AI-based models demonstrate promising outcomes and real-time assistance for predicting early diabetic stages, pre- and post-complications, insulin and dietary monitoring, and patient education. The review indicates that an integrated AI-driven decision support system combining prediction, monitoring, risk assessment, and personalized recommendations could provide a more comprehensive approach to diabetes management. Conclusion The findings indicate that Diabetes Management as a Service (DMaaS) can improve diabetes management by providing personalized healthcare, continuous monitoring, help for daily physical activity and nutritional planning, and medication optimization. However, there are still issues in validation, explainability and wide scale implementation. The originality of this study is the proposal of a conceptual AIDSS reference framework that combines data collecting, analysis, security measures, and stakeholder involvement to assist future AI-enabled diabetes care and inform subsequent system development and clinical assessment.",
+      "date": "2026-12-08",
+      "url": "https://doi.org/10.1007/s44163-026-02686-y",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Discover Artificial Intelligence",
+      "direction": "medical",
+      "id": "009210aae192"
+    },
+    {
+      "title": "Artificial intelligence virtual organoid extracellular vesicles (AIVO-EVs)",
+      "authors": "Peiran Song, Yan Wu, Qirong Zhou, Shihao Sheng, Yuxiao Lai, ...",
+      "abstract": "Organoids have become an important platform for disease modeling, drug screening and individualized medical treatment, but problems such as batch-to-batch variability, difficulty reconstructing the microenvironment, and high costs of large-scale production limit their broader adoption in high-throughput research and clinical translation. As lipid bilayer-enclosed particles released by cells, extracellular vesicles (EVs) carry molecular cargo, including nucleic acids, proteins, and lipids; mediate intercellular communication; and have potential applications in liquid biopsy and therapeutic delivery. However, their high heterogeneity, co-isolation of non-vesicular components, and variability in isolation, purification, and characterization processes increase the difficulty of mechanistic interpretation and clinical translation. Inspired by recent advances in artificial intelligence (AI)-driven biological modeling, this review proposes artificial intelligence virtual organoid extracellular vesicles (AIVO-EVs) as a digital twin framework designed to link physical organoid-EV systems with their computational counterparts. By integrating organoid cellular states, EV biogenesis, cargo loading and sorting, release, transport, and recipient-cell responses, the framework aims to support bidirectional data exchange, iterative model updating, and experimentally testable predictions of tissue-level phenotypes. We further discuss potential applications and major challenges, including mechanistic discovery, drug screening, therapeutic optimization, and personalized medicine. Ultimately, AIVO-EVs may help accelerate EV-based diagnostic and therapeutic development.",
+      "date": "2026-12-08",
+      "url": "https://doi.org/10.20517/evcna.2026.154",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Extracellular Vesicles and Circulating Nucleic Acids",
+      "direction": "cell",
+      "id": "5ddbc1845865"
+    },
     {
       "title": "LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning",
       "authors": "Ruixuan Sun, Fausto Giunchiglia, Yingji Li, Rui Song, Hao Xu",
@@ -11916,90 +12000,6 @@
       "venue": "Frontiers in Digital Health",
       "direction": "medical",
       "id": "9ff0b4367b0f"
-    },
-    {
-      "title": "Artificial intelligence: transforming drug discovery",
-      "authors": "Shiva Mishra",
-      "abstract": "Artificial intelligence (AI) has improved medication research and development by shortening schedules, decreasing costs, and raising success rates. AI uses machine learning (ML), deep learning (DL), and natural language processing (NLP) to analyse large datasets and quickly identify pharmacological targets, forecast chemical efficacy, and optimise medication designs. It speeds up lead development by predicting pharmacokinetics, toxicity, and probable side effects. It also improves clinical trial designs through better patient recruitment and data analysis. Recent advances in protein structure prediction and generative molecular design have further expanded the potential of AI in pharmaceutical research. However, challenges include data quality, algorithmic bias, lack of interpretability, validation, reproducibility, and regulatory concerns remain. Overall, AI represents a powerful complementary technology that may significantly accelerate the discovery and development of safer and more effective medicines. This article highlights the role of artificial intelligence in drug discovery, its applications, challenges and future perspectives.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.18203/2319-2003.ijbcp20263250",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "International Journal of Basic & Clinical Pharmacology",
-      "direction": "medical",
-      "id": "066e51eb728c"
-    },
-    {
-      "title": "Decoding cancer with artificial intelligence: Transforming research, diagnosis, and therapy with future insights",
-      "authors": "Muneera Anwer, Krupa Bhaliya, Ming Q. Wei",
-      "abstract": "Cancer remains one of the leading global health burdens, with increasing complexity in genomic, imaging, and clinical datasets presenting significant challenges for effective management. Artificial intelligence (AI) has emerged as a powerful tool to address these challenges by enabling pattern recognition, knowledge integration, and data-driven decision-making. This review highlights recent advances in the application of AI across cancer research, diagnosis, and therapy. In research, AI accelerates drug discovery and repurposing, enhances genomic data interpretation, and facilitates biomarker identification through multi-omics integration. In diagnosis, AI has demonstrated high technical performance in radiology for lesion detection and image segmentation, in pathology for tumour grading and molecular prediction, and in liquid biopsy for non-invasive biomarker analysis. In therapy, AI supports precision medicine by predicting treatment responses, monitoring disease progression, and optimizing clinical trial design. Despite these advances, barriers such as data heterogeneity, algorithmic bias, interpretability, and regulatory challenges remain. Future directions, including explainable AI, federated learning, multimodal modelling, and digital twins, hold promise for translating AI-driven innovations into routine oncology practice. Significance Statement This review provides a timely synthesis of recent (2020-2025) advances in artificial intelligence across cancer research, diagnosis, and therapy, highlighting applications in drug discovery, genomics, multi-omics biomarker identification, and clinical decision-making. By integrating technological progress with translational and clinical relevance, this work serves as a valuable resource for bridging AI innovation with precision oncology practice. As a narrative review, the literature was identified through targeted PubMed, Scopus, and Google Scholar searches, combining terms for artificial intelligence, machine learning, and deep learning with cancer-related keywords, with priority given to peer-reviewed studies published between 2020 and 2025, seminal earlier works, and official regulatory or guideline documents. Within each domain, representative studies were selected to illustrate methodological diversity, clinical context, and current translational readiness rather than to provide exhaustive coverage of an extremely rapidly evolving field.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.1016/j.tranon.2026.103006",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Translational Oncology",
-      "direction": "cell",
-      "id": "4e8306144856"
-    },
-    {
-      "title": "Artificial intelligence is reshaping neuroscience across scales",
-      "authors": "Mackenzie Weygandt Mathis",
-      "abstract": "Across every scale at which we study the brain, from folded proteins and single neurons to cortical populations and the moving body, artificial intelligence (AI) has shifted from a bespoke tool into a driver of measurement and, increasingly, a generative engine for hypotheses. Here, I review recent progress (and open challenges) in applying AI for neuroscience along this scale axis: structure prediction for proteins, simulation-based inference for biophysical neurons, latent and dynamical models for neural populations, task-trained networks as minimal models of circuit computation, computer vision for animal behavior, neuromusculoskeletal modeling for biomechanics, and the multimodal, agentic systems now promising to automate discovery itself.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.1016/j.conb.2026.103265",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Current Opinion in Neurobiology",
-      "direction": "cell",
-      "id": "d2cc0fba8fa0"
-    },
-    {
-      "title": "Beyond static responses: multi-agent LLM systems as a new paradigm for social science research",
-      "authors": "Jennifer Haase, Sebastian Pokutta",
-      "abstract": "Abstract As large language models (LLMs) transition from static tools to fully agentic systems, their potential for transforming social science research is well recognized. This paper introduces a structured framework for understanding the diverse applications of agentic LLM systems, ranging from simple data processors to complex, multi-agent systems capable of simulating emergent social dynamics. By mapping this developmental continuum across six levels, the paper clarifies the technical and methodological boundaries between different agentic architectures, surveying current capabilities and future potential. It highlights how lower-tier systems streamline conventional tasks like text classification and data annotation, while higher-tier systems enable new forms of inquiry, including the study of group dynamics, norm formation, and large-scale social processes. However, these advancements also raise challenges around reproducibility, ethical oversight, and emergent biases. The paper critically examines these concerns, arguing for sound validation methods, interdisciplinary collaboration, and standardized evaluation metrics. It argues that while agentic LLM systems offer considerable potential for the social sciences, using them responsibly will require careful, context-sensitive deployment and ongoing methodological refinement. The paper concludes with a call for future research that balances technical innovation with ethical responsibility, working toward agentic systems that not only replicate but also extend social science methodology.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.1057/s41599-026-08832-2",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Humanities and Social Sciences Communications",
-      "direction": "llm",
-      "id": "33b0b009dd31"
-    },
-    {
-      "title": "Iterated Agent for Symbolic Regression",
-      "authors": "Zhida Song, Zeyu Cai, Shutao Zhang, Jiaoyun Wei, Jichen Pan, ...",
-      "abstract": "Abstract Symbolic regression (SR), the automated discovery of mathematical expressions from data, is a cornerstone of scientific inquiry. However, it is often hindered by the combinatorial explosion of the search space and a tendency to overfit. Popular methods, rooted in genetic programming, explore this space syntactically, often yielding overly complex, uninterpretable models. This paper introduces IdeaSearchFitter, a framework that employs Large Language Models (LLMs) as semantic operators within an evolutionary search. By generating candidate expressions guided by natural-language rationales, our method biases discovery towards models that are not only accurate but also conceptually coherent and interpretable. We demonstrate IdeaSearchFitter's efficacy across diverse challenges: it achieves competitive, noise-robust performance on the Feynman Symbolic Regression Database (FSReD), outperforming several strong baselines; discovers mechanistically aligned models with good accuracy-complexity trade-offs on real-world data; and derives compact, physically-motivated parametrizations for Parton Distribution Functions in a frontier high-energy physics application. IdeaSearchFitter is a specialized module within our broader iterated agent framework, IdeaSearch, which is publicly available at \\href{https://www.ideasearch.cn/}{https://www.ideasearch.cn/}.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.1088/1572-9494/aea105",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Communications in Theoretical Physics",
-      "direction": "cell",
-      "id": "95ef16276fa8"
-    },
-    {
-      "title": "New thinking for the next generation of antimalarials",
-      "authors": "Hannah Asiki, Jason Hlozek, Kathryn J. Wicht, John G. Woodland, Kelly Chibale",
-      "abstract": "Abstract Despite decades of intensive research and substantial clinical gains, malaria remains a major global health challenge exacerbated by the continued emergence of drug-resistant strains of the causative agent, Plasmodium parasites. Encouragingly, recent advances in functional genomics, chemical biology and computational science are reshaping antimalarial drug discovery. In this review, we examine the discovery and development of next-generation antimalarials, including advances in phenotypic and target-based screening, omics-enabled target discovery and emerging therapeutic modalities such as long-acting agents, targeted covalent inhibitors and host-directed therapies. We further evaluate the opportunities and limitations of drug repurposing and discuss how artificial intelligence and data-driven approaches are reshaping target identification, compound optimisation and clinical development. Finally, we argue that future success will depend not only on scientific innovation but also on interdisciplinary collaboration, equitable partnerships, open science and the development of accessible therapies tailored to malaria-endemic populations.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.1038/s44321-026-00515-4",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "EMBO Molecular Medicine",
-      "direction": "cell",
-      "id": "52cd44ea8b80"
-    },
-    {
-      "title": "Firelight and the origins of spoken language",
-      "authors": "Catherine Hobaiter, Nathaniel J. Dominy",
-      "abstract": "Abstract Language and fire are hallmarks of the human condition, but most scholars treat them as independent traits. We develop a theory for the origin of language that links both touchstones of human evolution. First, we show that precursors to language were probably rooted in the gestural systems of living apes. Next, we show that attempts to explain the evolution of spoken language in utilitarian terms (a) are undermined by evidence of these abilities in other species and (b) overestimate the need for language to sustain daily practicalities of early small-scale social groups. Instead, we draw attention to the fireside niche as the likely site for the origin of language during oral storytelling. Fireside storytelling could: (i) resolve the conundrum of why load-bearing aspects of meaning shifted from gesture to speech, and (ii) promote hierarchical structure and a shift away from embodied gesture into arbitrary generative speech, enabling communication outside of direct experience and into social imagination: from our distant past and future, to other places and peoples. We examine visual properties of firelight to consider how it could enhance the effectiveness of storytelling. We generate testable predictions to address how firelight propelled the characteristically human expression of language.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.1098/rspb.2026.0602",
-      "pdf_url": "",
-      "source": "conference",
-      "venue": "Proceedings of the Royal Society B Biological Sciences",
-      "direction": "llm",
-      "id": "5414f9210e35"
     }
   ]
 }
