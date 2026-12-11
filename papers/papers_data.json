@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-12-10 08:05",
+  "last_updated": "2026-12-11 09:35",
   "papers": [
+    {
+      "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
+      "authors": "Mengchen Zhao, Shuoran Jiang, Yang Yang, Xiangping Wu, Mushi Liu...",
+      "abstract": "Comprehensively evaluating the diverse medical capabilities of large language models (LLMs) remains challenging, particularly in Chinese-language contexts. This study aims to develop a comprehensive Chinese medical benchmark that jointly evaluates medical knowledge acquisition, knowledge application, and ethical decision-making. We developed CMed-Eval, comprising 19 sub-datasets organized into three progressively challenging task families: explicit knowledge mining, implicit knowledge exploitation, and medical ethics evaluation. Unlike existing benchmarks centered primarily on medical question answering or examinations, CMed-Eval integrates structured information extraction, complex knowledge-intensive tasks, and medical ethics within a unified framework. It also incorporates diagnosis and treatment data covering 121 rare diseases. Nine LLMs were evaluated under zero-shot and few-shot settings, and two representative models were further instruction-tuned for comparison. The evaluated models exhibited substantial performance variation across task families. Instruction tuning produced the largest improvements on explicit-knowledge tasks, smaller gains on implicit-knowledge tasks, and the most limited gains on medical-ethics tasks, indicating that its effectiveness decreases as tasks require more complex knowledge application and ethical reasoning. CMed-Eval provides a systematic and fine-grained framework for assessing Chinese medical capabilities in LLMs. Its innovative integration of progressively organized knowledge tasks, medical ethics evaluation, and rare-disease scenarios enables a more comprehensive identification of model strengths and limitations and offers guidance for the targeted development of medical LLMs.",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16947v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16947v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "5e05891f0f91"
+    },
+    {
+      "title": "Improved Cross Tokenizer Distillation via Sequence Alignment Maximization",
+      "authors": "Mohd Abbas Zaidi,  Anshumann, Akhil Kedia, Dong Shin, Kangwook Lee...",
+      "abstract": "Strong open-source LLMs are now widely available, creating demand for efficient, scalable cross-tokenizer knowledge distillation (CTKD). However, the effectiveness of cross-tokenizer distillation is fundamentally bottlenecked by alignment between teacher and student tokenizers. In this work, we develop a method to improve sequence alignment between models by selectively reducing their vocabularies. The key insight is identifying exposure-closure, a structural property of the token deletion set of BPE tokenizers that ensures training-free, efficient and lossless probability transfer from the original tokenizer space to the reduced space. For a given heterogeneous model pair, we search for high-alignment vocabularies in the exposure-closed reduction space. Our method improves pairwise sequence alignment by 57 percentage points on Gemma4, Phi4 and Qwen3.5 models. Improved sequence alignment boosts the effectiveness of CTKD methods. On Gemma4-E2B $\\to$ Qwen3.5-0.8B multilingual skill transfer, our CTKD approach beats baseline CTKD methods by a 2.1:1 win/loss ratio. These downstream distillation gains transfer well to other student families (Gemma4-E2B $\\to$ Granite-4.0-1B-Base) and larger scales (Gemma4-12B $\\to$ Qwen3.5-4B).",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16905v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16905v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "8ddbc6c17c46"
+    },
+    {
+      "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+      "authors": "Nicholas Kluge Corrêa, Anna Höpfner, Aniket Sen",
+      "abstract": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in long-lived public sources and filtered with closed-book probes; numeric answers are scored by a typed, deterministic grader without an LLM judge (99.0% agreement with human review on 300 audited answers); and a frozen snapshot serves all tools offline, so runs replay exactly. Across 26 models, scores range from 0% to 99.2%, while thirteen models without tools solve only 2.7% of attempts. Local and live scores correlate at r=0.99, yet live search endpoints can substantially affect performance (degraded in five of ten live runs, costing one model up to 15 points), making live results less reliable and reproducible. Reasoning yields mixed results: in eleven of thirteen model pairs, its larger generation budget degrades accuracy. We release the tasks, harness, snapshot, and all traces for community use and further development.",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16826v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16826v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "be8508a1e85b"
+    },
+    {
+      "title": "HopAlign: Test-Time Alignment of Intermediate Executions with Question Structure for Multi-Hop Question Answering",
+      "authors": "Wentao Deng, Zhenyun Deng, Shiyin Deng, Haoqiu Zeng, Wolfgang Mayer...",
+      "abstract": "Multi-hop question answering (MHQA) requires a sequence of dependent retrieval and reasoning decisions. However, an intermediate execution may correctly answer its query using retrieved evidence yet still fail to advance the overall reasoning toward answering the original question. To address this execution gap, we propose HopAlign, a test-time execution optimization framework that aligns intermediate executions with question-derived structure in MHQA. Each execution comprises a reasoning intent, an executable query, retrieved evidence, and an intermediate answer. Based on the information resolved so far, HopAlign activates an unresolved structural requirement derived from the input question. At each hop, it ranks retrieval-grounded candidates with a history-aware reward model. It then combines the highest- and lowest-scoring executions as a contrastive pair with the active requirement to diagnose what the highest-scoring execution fails to establish. The resulting textual feedback guides revision before reasoning advances to the next hop. Experiments across three MHQA benchmarks and two LLM backbones demonstrate consistent gains in final-answer performance. Execution-level analyses further show higher joint query-evidence-answer validity and a lower execution-gap rate.",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.16573v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16573v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "1b8f64a41f38"
+    },
+    {
+      "title": "Transformer-Based Sentiment Analysis for Automated Classification of Clinical Internship Experiences in Health Sciences Education",
+      "authors": "Lloy Pinedo, S. Saavedra, Jorge Raúl Navarro-Cabrera, Nérida González-González, Richard Injante, ...",
+      "abstract": "Clinical internship reports contain valuable information about students’ training experiences, yet reviewing this material manually is time-consuming and difficult to maintain as the volume of feedback grows. This work evaluates whether Transformer-based language models can automatically classify the sentiment expressed in clinical internship narratives written by health sciences students. The experiments used a validated corpus of 221 comments. Sentiment labels were assigned through a weak-labeling strategy, and the data were split into training (80%) and test (20%) sets using stratified sampling. Five conventional classifiers built on term frequency-inverse document frequency (TF-IDF) representations were evaluated alongside two pretrained Transformer models, BETO Sentiment and RoBERTuito Sentiment. Among the evaluated methods, BETO obtained the highest Macro-F1 score (0.609) with an Accuracy of 0.756. Nevertheless, McNemar’s exact test found no significant difference between the two Transformer models (p = 0.4531), suggesting comparable predictive performance on this dataset. In addition to comparing classification models, the study presents a reproducible workflow covering corpus preparation, sentiment label generation, model evaluation, and statistical validation. The proposed approach offers a practical basis for incorporating automated text analytics into academic monitoring and quality improvement initiatives in health sciences education.",
+      "date": "2026-12-09",
+      "url": "https://doi.org/10.3991/ijoe.v22i12.62330",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "International Journal of Online and Biomedical Engineering (iJOE)",
+      "direction": "medical",
+      "id": "90fca0b3be74"
+    },
+    {
+      "title": "Adaptive gated cross-modal fusion for trimodal multi-label chest X-ray classification: a leakage-controlled evaluation",
+      "authors": "Shaik Farjana, C. S. Pavan Kumar",
+      "abstract": "Automated chest X-ray interpretation may benefit from combining radiographs with report text and structured clinical data, but multimodal gains are easily inflated by information leakage. We present AGCMF, an adaptive gated cross-modal fusion framework that encodes radiographs (ResNet-50), report text (Bio_ClinicalBERT) and four leakage-free clinical features (view position and a prior-study disease-burden score), and evaluate it against six ablation models trained under an identical protocol on a patient-level split of 5,227 MIMIC-CXR studies (1,500 patients; 735 test studies). With current-report text, AGCMF achieved a mean AUC of 0.956 (95% CI 0.943–0.968), significantly higher than image-only (0.737) and image-plus-clinical (0.741) models (Holm-adjusted p = 0.003), but statistically equivalent to text-only (0.956) and simple image–text fusion (0.959). Because the labels are extracted from the same reports, we also evaluated a clinically realistic setting that uses only pre-interpretation text (indication and prior report): mean AUCs fell to 0.73–0.77, and AGCMF (0.741) did not differ significantly from simpler fusion. Standard training made fusion models report-dependent; modality-dropout training improved report-free external performance on CheXpert (AUC 0.702 to 0.776). After Platt scaling, calibration was good (expected calibration error 0.016). In this leakage-controlled setting, adaptive gating provided no measurable advantage over simple fusion.",
+      "date": "2026-12-09",
+      "url": "https://doi.org/10.1038/s41598-026-83508-0",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Scientific Reports",
+      "direction": "medical",
+      "id": "15e255a3e6a6"
+    },
+    {
+      "title": "Identifying interdisciplinary integration in research articles with multi-agent large language models",
+      "authors": "Xumu Jiang, Alireza Abbasi, Yu Zhang, Wenjie Zhang",
+      "abstract": "Understanding interdisciplinarity has long been central to scientometric research. Traditional bibliometric methods mainly rely on journal-level classifications and citation data to represent disciplinary diversity and integration, making it difficult to accurately capture differences in disciplinary composition and cross-disciplinary integration within articles, particularly when interdisciplinary articles are published in single-discipline journals. We propose a multi-agent large language model (LLM) framework for fine-grained identification of interdisciplinary integration in research articles at scale. This framework treats disciplinary identification as a staged, multi-agent process rather than a single-pass classification task. Instead of directly assigning discipline labels at the article level, initial disciplinary assignments are derived from standardised bibliographic text fields and refined through staged, content-based assessment. By constructing article-level discipline labels from sentence-informed assignments, the framework identifies disciplinary components and cross-field integration that are not captured by journal-level discipline categories. We apply the framework to a large collection of research articles and compare the resulting article-level discipline assignments with journal-level labels. The clear difference between them suggests that journal-level labels miss disciplinary content within individual articles. External evaluation on a sampled set of human expert annotations further shows that the proposed framework achieves substantially higher agreement with expert judgments than embedding-based, zero-shot, and single-pass LLM classification baselines. Overall, the proposed framework provides a more effective way to identify interdisciplinary integration at the article level than journal-based methods, with staged assessment supporting efficient large-scale application.",
+      "date": "2026-12-09",
+      "url": "https://doi.org/10.1007/s11192-026-05902-9",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Scientometrics",
+      "direction": "medical",
+      "id": "030308859259"
+    },
     {
       "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
       "authors": "Ruoxi Liu, Philipp Koehn",
@@ -240,6 +324,18 @@
       "venue": "Communications Biology",
       "direction": "cell",
       "id": "009b02c23647"
+    },
+    {
+      "title": "Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction",
+      "authors": "Zhang, T.; Li, Y.; Liu, J.; Wang, H.; Sheng, X.; Cai, H.",
+      "abstract": "Predicting transcriptional responses to genetic perturbations in new cellular contexts or for unmeasured targets is central to virtual-cell modeling. Here we analyzed harmonized single-cell Perturb-seq screens from independent studies under study-family holdout (Context-OOD), global target holdout (Target-OOD) and their combination (Double-OOD) to determine what transfers from existing measurements and where additional measurements improve prediction. Across held-out study families, a source-scaled mean of measured same-target responses provided a strong baseline that learned models did not consistently outperform. In X-Atlas, finite-cell sampling accounted for an estimated 64% of measured response energy, and the unperturbed-cell features we tested did not reliably predict the response scale required in each query context. At 32 reference cells per target, distributing measurements across four donor contexts improved both response accuracy and target discrimination relative to concentrating them in one. In X-Atlas, profiling eight local anchor perturbations at 32 cells each in every query context recovered 78% of the gain over the donor mean attainable by fitting a single scale to the held-out responses. In Double-OOD, allocating 4,096 cells to local anchors yielded higher response accuracy but slightly lower target discrimination than profiling the evaluation targets in reference contexts. In Target-OOD, gains from prior-informed models were concentrated among targets with reproducible responses, and the model that performed best on the development panel did not outperform a zero-response baseline on 7,323 out-of-panel targets from the same K562 genome-wide screen. The value of additional measurements therefore depends on existing perturbation evidence and on whether the goal is response accuracy or target discrimination.",
+      "date": "2026-12-04",
+      "url": "https://doi.org/10.64898/2026.12.03.771076",
+      "pdf_url": "",
+      "source": "biorxiv",
+      "venue": "bioRxiv",
+      "direction": "cell",
+      "id": "51be82c78a22"
     },
     {
       "title": "Digital twin applications in smart management of crop physiological functions",
@@ -11904,102 +12000,6 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "415fef532083"
-    },
-    {
-      "title": "FiMI Banking: A Sovereign Model for Indian Retail Banking",
-      "authors": " NPCI AI Research Team, Aman Kumar, Asit Desai, Chandra Bhushan, Harsh Sharma...",
-      "abstract": "Banks need conversational systems that can answer product questions, assist customers with account-related requests, and operate safely within strict operational and regulatory constraints. General-purpose language models do not reliably meet these requirements. They fall short when a task requires grounded information, correct tool use, or cautious handling of bank-specific sensitive situations. We introduce FiMI Banking, a controlled Indian retail-banking setting. We build it from vetted banking documents, structured ground truth, synthetic customer backgrounds, and banking tools. We evaluate two post-training approaches: preference optimization for response-level behavior, and reinforcement learning with verifiable rewards for multi-turn tool-use tasks. Preference optimization improves safe behavior substantially: out-of-scope refusal rises from 52% to 80%. Reinforcement learning improves edge-case performance from 0.509 to 0.718 and order-sensitive task performance from 0.590 to 0.679, while using 29% fewer generated tokens. These results show that preference optimization and verifiable-reward reinforcement learning address complementary requirements for reliable banking agents.",
-      "date": "2026-09-03",
-      "url": "https://arxiv.org/abs/2609.03960v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.03960v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "59dba501d159"
-    },
-    {
-      "title": "Two-Stage Reinforcement Learning for Sound and Adversarial Test Generation in Code LLMs",
-      "authors": "Jiacheng Xu, Wentao Zhang, Zhiyi Lyu, Fuxiang Zhang, Chaojie Wang...",
-      "abstract": "Reinforcement learning (RL) has substantially advanced code generation with large language models (LLMs) through executable feedback. The feedback for coding problems mainly comes from specific test cases, where high-quality test cases are often scarce since they should be both sound and discriminative. We thus turn to study the auto-generation of test cases using the learned model. We find this is naturally an adversarial RL problem: the model is expected to generate effective test cases as counterexamples, depending on the solver's current failure modes. We propose Test Cases Scaling (TCS), a two-stage RL framework for effective test generation. Both stages train a test generator from a rolling policy-aligned buffer: Stage 1 generates tests consistent with the reference solution, and Stage 2 restricts the buffer to current failure modes and learns counterexample tests. Across TACO and LiveCodeBench, TCS improves both pass@1 and inference-time answer selection according to generated tests. We find the learned test generator also enables effective selection among other LLM outputs.",
-      "date": "2026-09-03",
-      "url": "https://arxiv.org/abs/2609.03955v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.03955v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "7f6831a822e6"
-    },
-    {
-      "title": "AI models as consciousness attributors: how LLMs ascribe consciousness to other agents",
-      "authors": "Bongsu Kang, Chang-Eop Kim",
-      "abstract": "Research on AI consciousness has largely focused on whether AI systems are conscious and how humans attribute consciousness to them. Yet large language models (LLMs) increasingly function as consciousness attributors, generating judgments about whether and to what degree other entities are conscious. We introduce model-generated consciousness attribution as an object of empirical operationalization and diagnosis, defining an attribution rule as the recurring relationship between features of a target and an evaluator’s ratings, without implying subjective belief, intention, or experience. An illustrative probe compared the attribution patterns of nine contemporary models with a human reference. Nearly all model runs occupied the same region of the human-derived measurement space, characterized by comparatively strong, positive weighting of metacognitive self-reflection. The models also produced broadly similar rankings of fictional AI characters from movies, while differing in their overall rating levels. We propose a diagnostic agenda organized around three questions: how model attribution is oriented relative to human references, how attribution rules vary across models, and how observed patterns depend on the cue sets, targets, and task formats through which they are measured. As LLM-generated judgments circulate through public, professional, and academic settings, diagnosing these attribution rules can help characterize how AI systems participate in shaping interpretations of AI consciousness. This remains distinct from the ontological question of whether the systems themselves are conscious.",
-      "date": "2026-09-03",
-      "url": "https://doi.org/10.3389/fpsyg.2026.1926286",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Psychology",
-      "direction": "llm",
-      "id": "bcb930bc6372"
-    },
-    {
-      "title": "AdaH-Chain: Deterministic capacity-aware GNNs sharding in heterogeneous blockchains",
-      "authors": "Ziyao Wang, Yongjiao Sun, Hengtai Zhao, Yishu Wang, Hangxu Ji, ...",
-      "abstract": "Abstract Modern blockchain sharding protocols increasingly deploy Graph Neural Networks (GNNs) to optimize state partitioning. However, executing these learning heuristics across heterogeneous networks introduces two funda-mental challenges. First, hardware-dependent floating-point arithmetic evaluates inconsistently across disparate instruction set architectures. This inconsistency triggers arithmetic state divergence and permanent consensus failures. Second, existing methods enforce uniform load distribution across shards. This ignores physical hardware disparities and forces powerful nodes to idle while waiting for resource-constrained validators, creating severe straggler bottlenecks. To address these challenges, we propose AdaH-Chain, a deterministic capacity-aware sharding framework. First, we design a Cross-ISA Deterministic Execution Engine. It replaces unsafe floating-point operations with a symmetric fixed-point quantization mechanism to mathematically guarantee bit-wise consensus safety. Second, we introduce a Capacity-Aware GNN Sharding algorithm. This mechanism maps extracted transaction subgraphs proportionally to verified hardware throughput limits, effectively eliminating the straggler effect. We evaluate AdaH-Chain using real transaction traces containing one million accounts from the Ethereum Mainnet. Experimental results confirm that the fixed-point engine preserves 94.7%of the original topological clustering accuracy while ensuring a 0% consensus divergence rate. By structurally aligning workloads with hardware capacities, AdaH-Chain delivers a peak throughput of 4,800 TPS, achieving a 1.9× gain over state-of-the-art learning protocols.",
-      "date": "2026-09-03",
-      "url": "https://doi.org/10.26599/tst.2026.9010087",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Tsinghua Science & Technology",
-      "direction": "llm",
-      "id": "f733b1d92d1e"
-    },
-    {
-      "title": "SWIM: Student Writing Simulation via Proficiency-Conditioned Generation",
-      "authors": "Heejin Do, Jakub Kontak, Mrinmaya Sachan",
-      "abstract": "Writing proficiency manifests in how students develop content, organize ideas, choose words, and use language. Despite growing interest in LLM-based student simulation, whether LLMs can reproduce such multidimensional variation in extended writing remains largely unexplored. In this work, we explore if language models can realistically simulate student writing, and introduce SWIM, a task that formulates Student Writing sIMulation as proficiency-conditioned essay generation. We evaluate prompting, supervised fine-tuning (SFT), and reinforcement learning (RL) methods for writing simulation using automated essay scoring as a measure of profile alignment. Extensive experiments reveal that prompting provides limited proficiency control, even for strong proprietary LLMs with rubric-grounded strategies. In particular, while models can adjust content-oriented traits, they struggle to reproduce the lexical, grammatical, and organizational variation in different proficiency levels. SFT substantially improves alignment, while RL with the proposed proficiency-alignment reward yields further gains across all writing traits and essay prompts. Our findings suggest that explicit supervision enables substantially stronger profile alignment than prompting alone, while authentic low-proficiency writing remains challenging to reproduce.",
-      "date": "2026-09-02",
-      "url": "https://arxiv.org/abs/2609.03215v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.03215v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "9e43a89ac998"
-    },
-    {
-      "title": "Post-Training Language Models for Gold-Medal Performance in Coding Competitions",
-      "authors": "Aleksander Ficek, Sean Narenthiran, Mehrzad Samadi, Somshubra Majumdar, Boris Ginsburg",
-      "abstract": "Competitive programming has become a key test of large language model reasoning, with international competitions such as IOI and ICPC representing its most challenging settings. We present an end-to-end specialization pipeline combining large-scale problem curation, synthetic reasoning traces, supervised fine-tuning (SFT), and reinforcement learning (RL). Using 22,000 curated problems, we train Nemotron-3-Nano-CC (30B-A3B) with SFT and RL and Nemotron-3-Ultra-CC (550B-A55B) with SFT alone. We further introduce GenCorrect, a feedback-driven test-time compute strategy that iteratively generates, evaluates, and refines diverse solutions. On IOI 2025, Nano-CC improves from 130 points to 291 after post-training and to 468 with GenCorrect, exceeding the gold threshold of 438.3 while Ultra-CC reaches 502. Guided by these results, we develop a competition-specific Ultra-CC system and evaluate it prospectively during IOI 2026. Under the same time, internet-access, and submission constraints as human contestants, it scores 535.4 out of 600, exceeding both the gold threshold of 361.12 and the top human score of 498.27. To our knowledge, this is the first AI system to outscore the highest-scoring human contestant on an IOI problem set.",
-      "date": "2026-09-02",
-      "url": "https://arxiv.org/abs/2609.02849v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.02849v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "e8bc10115116"
-    },
-    {
-      "title": "AI-driven optimisation of drug delivery systems for therapeutic enhanced efficacy",
-      "authors": "Shalini Jaiswal",
-      "abstract": "By guaranteeing that medicinal materials reach the intended spot in the body with maximum efficacy and few side effects, drug delivery systems (DDS) are essential to modern medicine. However, time-consuming and expensive trial-and-error methods are frequently used in traditional drug delivery systems. Predictive modelling, formulation optimisation, and tailored therapy have all been made possible by the development of artificial intelligence (AI), especially machine learning and deep learning, which have drastically changed pharmaceutical research. This study examines how AI-assisted optimisation affects therapeutic results in drug delivery systems. Advanced drug carrier design, pharmacokinetic and pharmacodynamic behaviour prediction, and real-time drug release monitoring are all made possible by AI technologies. Additionally, specialized delivery methods like nanoparticle-based carriers, which increase drug bioavailability and lower toxicity, are made possible by AI-driven models. AI has a lot of promise, but there are still issues with data quality, regulations, and model interpretability. Future medication delivery is anticipated to be revolutionized by the integration of AI with digital health platforms, nanotechnology, and precision medicine. This study highlights important technologies, applications, difficulties, and opportunities while examining the function of AI-assisted optimization in drug delivery systems and assessing its potential to enhance therapeutic outcomes.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.37446/jmedsurg/ra/4.1.2026.1-8",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Journal of Medical Surgical and Allied Sciences",
-      "direction": "medical",
-      "id": "ffca7484e0db"
-    },
-    {
-      "title": "Multimodal medical diagnosis: a mini review of LLM–vision fusion models in low-resource healthcare settings",
-      "authors": "Kahakashan Ashraf, Md. Hamid Hosen, Nuzhat Tabassum Farah, Md Kishor Morol, Tze Hui Liew, ...",
-      "abstract": "Recent advances in large language models (LLMs) and vision transformers have enabled multimodal systems that integrate clinical text with medical imaging for diagnostic decision-making. While these systems show promising results on benchmark datasets in well-resourced research settings, their applicability in low-resource healthcare environments where diagnostic disparities are most severe remains limited and poorly understood. This mini review synthesizes key developments in LLM–vision fusion architectures from 2018 to 2026, with a focus on radiology-oriented visual question answering (VQA) and report generation systems viewed from a deployment perspective. Rather than comprehensively cataloguing multimodal medical AI, we synthesize the evolution of LLM–vision fusion architectures and discuss complementary deployment-enabling strategies, including parameter-efficient adaptation, post-training quantization, federated learning, and multilingual support, where they directly improve the feasibility of radiology AI in resource-constrained healthcare settings. Rather than focusing solely on performance benchmarks, we examine these approaches through a deployment-oriented lens, highlighting trade-offs between representational capacity, computational efficiency, interpretability, and memory footprint. We argue that current progress remains substantially shaped by model scaling and benchmark optimization, which often do not address the memory, connectivity, and annotation constraints of low-resource healthcare systems. While cross-modal transformer architectures provide strong representational alignment, their computational demands and reliance on large curated datasets limit real-world deployment. In contrast, emerging directions including parameter-efficient fine-tuning, post-training quantization, federated learning, and modular agent-based systems offer more tractable pathways toward clinical integration under hardware and data constraints. To bridge the gap between benchmark performance and clinical utility, we identify concrete challenges in data scarcity, multilingual coverage, and calibration, and propose a shift toward lightweight, interpretable, and hardware-aware multimodal AI. This perspective highlights the need to move beyond scaling-centric design toward models that can run on 4–8 GB VRAM, operate offline, and generalize across languages and imaging equipment.",
-      "date": "2026-09-02",
-      "url": "https://doi.org/10.3389/fdgth.2026.1862236",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Digital Health",
-      "direction": "medical",
-      "id": "9ff0b4367b0f"
     }
   ]
 }
