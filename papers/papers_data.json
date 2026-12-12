@@ -1,6 +1,78 @@
 {
-  "last_updated": "2026-12-11 09:35",
+  "last_updated": "2026-12-12 10:01",
   "papers": [
+    {
+      "title": "The Orphan Model Problem: A Critical Review of Bioethical and Epistemic Issues of Medical Deep Learning Model Implementation",
+      "authors": "Aarthi Muthukumar, Surbhi Nandikolmath, Isain Zapata",
+      "abstract": "This critical review evaluates the challenges associated with translating machine learning and deep learning models from theoretical demonstrations of performance and clinical utility into routine clinical practice. To understand this gap, we draw on social theory to develop the concept of the “orphan model”. We define an orphan model as a technically promising medical AI system that, despite evidence supporting further clinical evaluation and a plausible clinical use case, fails to progress toward meaningful clinical integration because of avoidable implementation barriers. We conceptualize orphan models as actors within incomplete socio-technical networks whose development consumes substantial computational resources while generating limited impact in patient care. Using the findings of a structured methodology for this critical review, we argue that the orphan model problem constitutes an inherent epistemic and ethical challenge to the bioengineering field. We also identify patient data governance and institutional data siloing as important structural constraints contributing to deployment barriers, alongside challenges involving clinical utility, regulatory requirements, workflow integration, and long-term maintenance. We further examine how current research incentives encourage model development while often neglecting the requirements for deployment and long-term adoption. As a structural intervention targeting this constraint, we discuss federated learning, distributed research networks, and synthetic data as complementary strategies for improving cross-institutional validation and reducing barriers to clinical integration. We propose an implementation roadmap to avoid generating orphan models that integrates these strategies, since the future success of medical AI should be evaluated not only by technical performance, but also by its ability to achieve sustainable deployment and measurable benefit for patients. This, in turn, reframes success around its integration, which is an essential factor in reducing epistemic waste.",
+      "date": "2026-12-11",
+      "url": "https://doi.org/10.3390/bioengineering13121535",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Bioengineering",
+      "direction": "medical",
+      "id": "b92ef733df56"
+    },
+    {
+      "title": "KAN-Mamba Based Multimodal System for Intelligent Automated Depression Recognition",
+      "authors": "Di Lin, Baohong Zheng, Xue Jiang, Weiwei Wu, Yue Yu",
+      "abstract": "Depression is a widespread mental disorder with severe impacts on physical and mental health. Standard clinical diagnosis relies on psychiatric interviews and self-report scales, whose subjectivity introduces misdiagnosis risks arising from cognitive bias, individual expressive differences, and clinician experience. Multimodal behavioral analysis facilitates objective depression assessment, yet existing deep learning models are limited by poor long-sequence modeling efficiency and inadequate spatiotemporal fusion, restricting their clinical applicability. This paper presents a multimodal depression recognition framework based on efficient long-sequence modeling with the AVEC2014 dataset. We propose a Kolmogorov–Arnold Network-enhanced Mamba (KAN-Mamba) network for multimodal feature fusion, leveraging structured state-space models with linear complexity. The proposed KAN-Mamba captures long-sequence temporal dependencies and multimodal audiovisual correlations at low computational overhead. On AVEC2014, KAN-Mamba achieves an accuracy of 0.889, an F1-score of 0.888, and an ROC-AUC of 0.931 for binary depression classification and obtains an MAE of 5.76 and RMSE of 7.41 for continuous BDI-II score regression, outperforming the compared baselines while requiring only 0.87M parameters and 0.72 G FLOPs. These results demonstrate effective low-complexity feature representation for depression screening.",
+      "date": "2026-12-11",
+      "url": "https://doi.org/10.3390/bioengineering13121534",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Bioengineering",
+      "direction": "medical",
+      "id": "2053def221e4"
+    },
+    {
+      "title": "DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI",
+      "authors": "Xiaochen Ma, Hao Liang, Zhou Liu, Zhen Hao Wong, Zhengyang Zhao, ...",
+      "abstract": "The increasing demand for high-quality data to train Large Language Models (LLMs) has highlighted the need for scalable, reliable, and semantically rich data preparation pipelines. However, such pipelines are still commonly assembled from ad-hoc scripts and loosely defined workflows with implicit data dependencies and fragmented intermediate state, complicating validation, reuse, and replay across costly stochastic model calls. To address these issues, we present DataFlow, a unified, programmable, and extensible framework for LLM-driven data preparation. DataFlow represents transformations as operators with explicit input/output key contracts over shared storage and provides a PyTorch-style API for composing them into pipelines whose key dependencies and execution order are validated before execution. The runtime records model-call metadata and intermediate artifacts to support replay. DataFlow instantiates this programming model in 195 operators and six end-to-end pipelines spanning text, reasoning, code, Text-to-SQL, RAG, and knowledge extraction. Building on these contracts, DataFlow-Agent constructs pipelines from natural-language specifications using the operator registry and validates them with the pipeline compiler. In a matched coding-agent setup, DataFlow-Agent raises executable-workflow success rate from 88.3% to 96.5% and cuts per-run cost by 72.5% versus the same agent using ad-hoc scripts. At the system level, matched operator benchmarks show competitive throughput relative to Data-Juicer and NeMo Curator. At the application level, datasets produced by DataFlow yield competitive or improved downstream performance across six workflows at matched training scales, with gains spanning Text-to-SQL, code, and mathematical reasoning. Further, a unified 10K-sample dataset produced by DataFlow enables base models to surpass those trained on the 1M Infinity-Instruct data. These results demonstrate that DataFlow provides a practical and high-performance foundation for reusable, inspectable, and scalable LLM data preparation, establishing a system-level basis for data-centric AI development.",
+      "date": "2026-12-10",
+      "url": "https://doi.org/10.1145/3856326",
+      "pdf_url": "",
+      "source": "conference",
+      "venue": "Proceedings of the ACM on Management of Data",
+      "direction": "medical",
+      "id": "f332fac6de9c"
+    },
+    {
+      "title": "BAE: Machine Translation Evaluation Beyond Semantic Adequacy",
+      "authors": "Ching Wing Kwok, Yichen Lu, Yuxuan Wang, Beining Zhang, Wei Dai...",
+      "abstract": "Machine translation metrics and LLM-based evaluators have made substantial progress in translation evaluation. However, existing methods such as COMET primarily focus on translation correctness and offer limited interpretability. Evaluating overall translation quality beyond semantic adequacy remains challenging. We present BeyondAdeEval (BAE), a reference-free and interpretable method for evaluating translation quality from semantic adequacy to finer-grained quality beyond semantic adequacy. We design BAE-Rubric, a principled, human-aligned hierarchical rubric that formalizes translation quality, guides data construction, and enables our model to learn structured, rubric-grounded rationales. Building on this rubric, we introduce (i) BAE-Bench, a preference-graded translation benchmark constructed through controlled modification of high-quality translations, with 6,960 training samples and a human-annotated test set supporting pointwise scoring and pairwise ranking; and (ii) BAE-Series, a family of evaluation models from 4B to 9B parameters that produces human-aligned, multidimensional, and explainable translation evaluations. On BAE-Bench, our models outperform all evaluated baselines, achieving relative improvements of 28% and 24% in Spearman and Pearson correlation over the strongest learned metrics. We also achieve state-of-the-art performance on T-index (Human) and demonstrate zero-shot cross-lingual generalization on MQM24. Our code and data are available at https://github.com/SeleiXi/BAE",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.15964v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15964v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "231b5b784066"
+    },
+    {
+      "title": "How to Train a Frontier LLM-based ASR Model",
+      "authors": "Shiladitya Dutta, Zakaria Aldeneh, Shaoen Qin, Loren Lugosch, Zijin Gu...",
+      "abstract": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performance. To address this gap in the literature, we build one such system end to end: CTC pre-training of the acoustic encoder, SFT of an adapter and language model decoder, and RL post-training of the decoder with GRPO. At each stage, we ablate and sweep the design space, reporting which architecture and training choices improve or degrade word error rate. The resulting model achieves SoTA performance on English ASR among competing systems in the 1-billion-parameter class.",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.15931v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15931v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "91cfd8a9faa1"
+    },
+    {
+      "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+      "authors": "Guanxiong Luo, Qianjun Zheng, Tianchi Yu, Junqing Ma",
+      "abstract": "Below two bits per weight, distilled language models keep most of their knowledge but lose long-chain reasoning: a $1.30$ GB ternary Qwen3.5-4B retains $86\\%$ of the bf16 core score but only $29\\%$ of its AIME score. Looping layers adds computation without adding bits, yet strong looped models are pretrained as loops from scratch. We present LoopBit, which converts a dense checkpoint into a low-bit looped model by distillation, with no looped pretraining. Every pass reuses one shared ternary core, and each refinement pass adds its own 16-bit low-rank correction, initialized from the quantization error the previous pass leaves, so the loop learns to refine rather than repeat. Because all pass-specific parameters are 16-bit, reinforcement learning can then train the loop alone, leaving the ternary core, the one-pass model and the file size unchanged; we train it on rollouts decoded with LoopCD, which extrapolates the change a loop makes to the hidden state at no extra compute. On Qwen3.5-4B, the $1.42$ GB LoopBit model ($5.9\\times$ smaller than bf16) beats a $1.30$ GB unlooped ternary model trained on the same data by $1.9$ points on the thinking-mode core average and $3.8$ on AIME. Loop-only RL with LoopCD decoding then raises every benchmark average (core $+2.1$, AIME 2025/26 $+6.5$, agentic & reasoning $+7.0$, non-thinking core $+3.1$) with no significant loss on any benchmark, and widens the looped model's lead over its own single pass, which RL leaves unchanged, from $3.4$ to $4.8$ core and from $7.1$ to $11.5$ AIME points.",
+      "date": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.15928v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15928v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "f5dfc9928dda"
+    },
     {
       "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
       "authors": "Mengchen Zhao, Shuoran Jiang, Yang Yang, Xiangping Wu, Mushi Liu...",
@@ -134,6 +206,30 @@
       "id": "bc354add0618"
     },
     {
+      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "authors": "Mingxuan Li, Jingbo Zhou, Le Zhang, Dejing Dou, Hua Wu",
+      "abstract": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing spreadsheet calculations. How to systematically train agents through reinforcement learning (RL) to make precise, user-specified edit actions across applications remains underexplored. A central challenge is to translate the intended effects of diverse Office operations into conditions that can be verified reliably in the saved file. We present OfficeRL, to our knowledge the first open RL environment for training Office-editing agents with verifiable rewards across Word, Excel, and PowerPoint. We unify editing tasks across the three applications by encoding the expected effects of Office operations as 675 executable rules over Office Open XML (OOXML) files. Then we use a synthesis pipeline that combines rules to create multi-goal editing tasks for documents retrieved from Common Crawl or generated by LLMs. A deterministic scorer applies the relevant rules and whole-file integrity checks to each submitted document. We train Qwen3.5-9B on these tasks in OfficeRL using group-relative RL (DPPO-TV). The resulting model, OfficeRL-9B, outperforms its base model on four external professional benchmarks (SpreadsheetBench Verified, PPT-Eval, WordEval, and OmegaUse-OfficeVal) and surpasses the larger Qwen3.5-35B-A3B on each benchmark's primary metric. Relative to Qwen3.5-9B, it improves the success rate on PPT-Eval by 20.0 percentage points and the pass rate on SpreadsheetBench Verified by 18.8 points. We openly release all assets at https://github.com/baidu-frontier-research/OfficeRL.",
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.13448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13448v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "7166737b69fc"
+    },
+    {
+      "title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations",
+      "authors": "Yunqi Zhang, Vassil Dimitrov, Shaileshh Bojja Venkatakrishnan, Shayan Hamidi Dehshali",
+      "abstract": "Components of large language model (LLM) systems that should compute the same function do not: a training engine that rescores reinforcement learning (RL) rollouts gets different log-probabilities than the inference engine that generated them, GPUs from different vendors and generations give different outputs, and auditors cannot tell tampering and bugs from numerical noise. Implementations add the same products in different orders, and rounding to BF16 occasionally turns a last-bit difference into a different stored value. Existing fixes, such as deterministic, batch-invariant kernels, make every component run the same kernels in the same order, which ties agreement to one implementation. We specify the result instead. Under correctly rounded inference, every stored value is the exact result of its operation, rounded once, so any two compliant implementations produce identical bits, whatever their kernels, batching, parallelism, or GPU. Exact computation is slow, but today's FP32 results almost always round correctly already. Certified rounding keeps fast tensor-core arithmetic, proves most outputs correctly rounded with a rigorous error bound from a validated hardware model, and recomputes the rest. For attention, an integer base-2 running maximum makes FlashAttention's BF16 probabilities independent of tiling. With Certunda, our implementation, the whole Llama-3.1-8B-Instruct model gives the same bits on NVIDIA H100 and AMD MI300X across batch sizes, tensor-parallel degrees, and decoding modes, and only 2-8% of linear-layer outputs are recomputed. Our RL rollouts generated on MI300X and rescored on H100 agree on every log-probability, while vLLM and Hugging Face differ on more than 90% of tokens. In small-batch decoding, certification costs 1.6-2.2x the same kernel without it, and with FP64 matrix units for larger batches, certified rounding is 6-144x faster than exact accumulation.",
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.12468v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12468v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "110d4d35b033"
+    },
+    {
       "title": "\"The Explanation Makes Sense\": An Empirical Study of LLM News Classification and Its Influence on Human Judgment",
       "authors": "Qile Wang, Prerana Khatiwada, Avinash Chouhan, Ashrey Mahesh, Joy Mwaria, ...",
       "abstract": "The spread of media bias is a significant concern as political discourse shapes beliefs and opinions. Political news bias classification is inherently subjective, depending on reader interpretation of tone, framing, and language. While Large language models (LLMs) can assist at scale, their influence on human judgment remains poorly understood. To advance understanding of how AI-generated explanations influence subjective judgment, we investigate how LLMs classify U.S. news by political ideology and examine how their explanations shape human decision-making. We first compared GPT models with prompt engineering to state-of-the-art supervised machine learning on a 34k public dataset. We then collected 17k news articles and tested GPT-4 predictions with Brief and Detailed explanations. In a between-subjects study (N=124), we examined how LLM-generated explanations influence human judgment and confidence. Results show that AI assistance significantly increases confidence (p <.001), regardless of whether GPT predictions are reliable. Detailed explanations were associated with about three times higher odds of decision switching than Brief explanations, suggesting that explanations may support interpretive reasoning while also increasing confidence and agreement with AI, even when they diverge from publisher-level labels. Through thematic analysis, we identify the benefits and risks of AI explanations in subjective decision contexts, offer recommendations for responsible AI design, and release our dataset to support future research.",
@@ -216,6 +312,18 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "6b56191d1cbf"
+    },
+    {
+      "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+      "authors": "Sanghwan Kim, Kristiyan Sakalyan, Leo Schwinn, Quentin Bouniot, Zeynep Akata",
+      "abstract": "Recent work has shown that frozen large language models (LLMs) can correct their own predictions by re-executing a block of their own layers. Prior methods exploit this recursive structure at inference time, either by searching for the right block to repeat or by training a router to select one. These evaluations target pretrained or instruction-tuned LLMs, whereas deployed models undergo a longer training pipeline that adds multimodal continual pretraining, supervised fine-tuning, and reinforcement learning. We investigate whether the recursive structure that these methods rely on survives this pipeline. We measure a recursion budget, the fraction of instances that the default forward pass gets wrong but some recursion route gets right, by exhaustively evaluating every route in a small, closed recursion family. Tracking it across the training stages of several LLM and multimodal LLM (MLLM) families, we find that the budget is large in pretrained models and shrinks along the pipeline, and what remains becomes harder to reach. Test-time routing methods that improve the pretrained LLM give little or no gain after post-training. One reason is that post-training has already internalized part of the recursive structure into the default forward pass. On instances it newly solves, we find its hidden-state updates align with the best recursion route more than with null routes. Instead of recovering recursion at test time, we thus propose recursion-aware post-training, which adds a fixed per-category recursion route to the training forward pass as an inductive bias. At the same parameter count, it outperforms standard GSPO in reasoning and perception categories, though it requires one model per category and the category at inference.",
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.11435v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11435v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "646a623a4e72"
     },
     {
       "title": "A Small-Model Approach to Zero-Shot Perturbation Response Prediction",
@@ -11892,114 +12000,6 @@
       "venue": "Discover Artificial Intelligence",
       "direction": "llm",
       "id": "637ff031b61e"
-    },
-    {
-      "title": "A Hybrid LLM/Model-Based Architecture for Flexible and Adaptive Robot Coaching",
-      "authors": "Luigi Gargioni, Rachid Alami, Daniela Fogli",
-      "abstract": "Abstract Human-Robot Interaction (HRI) presents significant challenges in accurately assessing situations, adapting robotic behavior to human intentions, ensuring explainability, pertinence, and acceptability, and effectively managing uncertainty. Traditional model-based approaches provide reliability but struggle with human unpredictability, often approximating human behavior through specific models that fail to encompass all possible scenarios. Conversely, statistical approaches, such as Large Language Models (LLMs), offer greater adaptability but lack deterministic guarantees. This paper introduces a hybrid architecture that integrates structured methodologies with the flexibility of LLMs to enhance robotic coaching in dynamic environments. The proposed architecture leverages deterministic modules for critical constraints and safety guarantees while employing LLMs for contextual understanding, natural language interaction, and adaptation to unpredictable human behaviors. Through a healthcare robotic coach scenario implementation and the conduction of a user study, we aim to demonstrate how this balanced approach enables effective monitoring of task execution, dynamic adaptation to human states, and seamless verbal interaction while maintaining system reliability. By bridging deterministic and statistics-based techniques, the proposed architecture aims to advance HRI toward safer, more transparent, flexible, and adaptive interactions.",
-      "date": "2026-09-03",
-      "url": "https://doi.org/10.1007/s12369-026-01423-w",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "International Journal of Social Robotics",
-      "direction": "medical",
-      "id": "6b5775d6417c"
-    },
-    {
-      "title": "Integrating artificial intelligence across the cancer drug discovery pipeline using a design-test-refine workflow",
-      "authors": "Jinming Bai, Jessica Sarah Faure, Tawfeeq Ahmed Khalfe, Rongqin Huang, Carly Ann Burmeister, ...",
-      "abstract": "Artificial intelligence-driven drug design (AIDD) is increasingly transforming cancer drug discovery, but its applications are often considered as individual computational tasks rather than interconnected stages of the drug discovery pipeline. This mini-review addresses this gap by firstly identifying the following four interconnected stages of anticancer drug development (1) target identification and biomarker-guided prioritization (2), structure-based and generative molecular design (3), perturbational mechanism-of-action assessment, and (4) drug response, resistance, and combination prioritization. It, secondly, describes how AI can be integrated across these four stages in a design-test-refine workflow where AI-generated predictions are progressively evaluated and refined through experimental and patient-relevant evidence. We emphasize that the role of AI in predicting target dependency, molecular activity, mechanism-of-action, or drug response should be to guide rather than replace experimental discovery or clinical judgment. Key limitations to the application of AIDD in cancer are highlighted, including in training and benchmarking data, in accounting for biological heterogeneity, as well as in model generalization. Importantly, robust validation across increasingly complex cancer models is required and it is proposed that AIDD should be used to prioritize testable treatment predictions. Ultimately, translationally useful AIDD workflows should move beyond isolated predictions toward iterative, biologically informed therapeutic development, to form a holistic design-test-refine workflow.",
-      "date": "2026-09-03",
-      "url": "https://doi.org/10.3389/fonc.2026.1937655",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Oncology",
-      "direction": "cell",
-      "id": "f85279baa2fb"
-    },
-    {
-      "title": "Digital Distrust: Patient-Centred Communication and the Calibration of Epistemic Reliance in the Era of Online Self-Diagnosis and AI Symptom Checkers",
-      "authors": "Nonye Tochi Aghanya, Osinakachi Akuma Kalu",
-      "abstract": "Background: Patients are coming to consultations informed by search engines, social media and generative AI. Clinicians may characterize this as distrust of clinicians. Actualities are messier, and our language for talking about how communication breaks down is limited. Purpose: Operationalize the concept of digital distrust, disambiguate it from related concepts with which it is often confused, and report a communication framework grounded in theory for clinical practice. Methods: Methodology is an interpretive conceptual integration, described per guidelines for conceptual articles and interpretive description. We performed an iterative, theory-driven integration of peer-reviewed scholarly literature from digital health, health communication, judgement and decision-making, and bioethics scholarship, interpreted by the first author’s practice-grounded understanding developed across over thirty years of clinical nursing practice. No primary data were generated or analyzed. Findings: Five themes emerged from our analysis. Pre-informed consultations are normalized. Conversational fluency is becoming dissociated from clinical credibility. Checking behavior is varied depending on information source, with conversational artificial intelligence (AI) less often double-checked than search engines. Rather than merely possessing divergent epistemic authorities, patients navigate them. Patients also hold back information to preserve the relationship. The interpersonal exchange is where trust is appraised or misappraised. Implications: We reconceptualize patients' digital distrust as an epistemic recalibration gone awry at the margins of an otherwise benign revolution in information access, rather than a generalized loss of faith in clinicians. We propose five working categories of digitally mediated stance that patients take during consultations, as well as the Digital Calibration Protocol (DCP), a four-step communication maneuver (Acknowledge – Clarify – Educate – Reframe). Conclusion: Blanket acceptance or rejection of patients' digital content is indefensible. Patient-centered communication provides a mechanism for recalibrating patients' reliance. Here, we introduce the DCP as a hypothesis-generating framework in need of empirical testing.",
-      "date": "2026-09-03",
-      "url": "https://doi.org/10.47485/2767-5416.1162",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Journal of Medical Clinical Case Reports",
-      "direction": "medical",
-      "id": "941e9262451a"
-    },
-    {
-      "title": "NucGen3D: A synthetic framework for large-scale 3D nuclear segmentation with open-source training data and models",
-      "authors": "Emma Grandgirard, Theotime Dmitrasinovic, Corinne Barreau, Coralie Sengenès, Mathieu Serrurier, ...",
-      "abstract": "A bstract Robust nuclear segmentation in 3D microscopy images is a critical yet unresolved challenge in quantitative cell biology, hindered by the scarcity and variability of annotated volumetric datasets. Because such data are difficult to obtain, most state-of-the-art approaches, including Cellpose, segment individual 2D slices and then heuristically reconstruct 3D volumes, thereby losing critical spatial context. Our analysis of expert annotator performance confirms that ignoring 3D context introduces substantial variability in nuclear detection and annotation. While a few 3D models have been trained on small or toy datasets, no large-scale, openly available resource currently exists to enable robust training of high-capacity 3D segmentation networks. To address this, we present NucGen3D, a customizable simulation framework that generates large-scale, annotated 3D microscopy datasets from limited 2D input, specifically the 2018 Data Science Bowl dataset. NucGen3D produces realistic 3D volumes across diverse biological and imaging scenarios, including variations in nuclear morphology, spatial arrangement, acquisition artifacts, and imaging noise. Using this synthetic data, we trained two models from scratch: a 2D convolutional neural network under Cellpose-like conditions, and a fully 3D convolutional model that extends the 2D settings. We evaluated both on a challenging, independent real-world dataset with complex nuclear architectures. Both models, especially the 3D model, consistently outperformed state-of-the-art methods, including those trained on larger annotated datasets or based on more complex architectures. These results demonstrate that synthetic data can effectively substitute for real 3D annotations in training performing models at scale. To promote reproducibility and further research, we release both the NucGen3D framework and the fully trained 3D segmentation model as open source, making this the first end-to-end open resource for large-scale 3D nuclear segmentation.",
-      "date": "2026-09-03",
-      "url": "https://doi.org/10.1016/j.compbiomed.2026.111905",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Computers in Biology and Medicine",
-      "direction": "cell",
-      "id": "7a1d2d116545"
-    },
-    {
-      "title": "Legibility is Not Interpretability: Comparing Judged and Actual Importance in Chain-Of-Thought Reasoning",
-      "authors": "Kevin Du, Alexander Hoyle, Laura Ruis, Acyr Locatelli",
-      "abstract": "Reasoning traces from chain-of-thought models appear to offer a legible window into how a model arrives at its answer. A growing body of work treats them as such, using LLM judges to diagnose errors, evaluate faithfulness, and provide step-level supervision via process reward models and generative critics. These practices rely on the text of a reasoning step carrying information about its functional role. But does the text actually encode information about which reasoning steps matter? We operationalize the importance of a reasoning step as its advantage: the change in expected reward, e.g., producing the correct final answer, from including that step, estimated via Monte Carlo rollouts. Basing ground truth on these estimates, we evaluate whether LLM judges can identify high-advantage steps and find that sufficiently capable LLMs can outperform a prevalence baseline but fall well short of a noise ceiling. Fine-tuning a model as a step-level critic yields strong improvement for incorrect responses but remains distant from ceiling for correct responses, suggesting that step importance is only partially recoverable from the text of the reasoning trace. Our findings contribute to a growing body of chain-of-thought faithfulness work that cautions against treating the legibility of reasoning traces as interpretability, especially with implications for process reward modeling.",
-      "date": "2026-09-03",
-      "url": "https://arxiv.org/abs/2609.04194v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.04194v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "f7b2ad314cb5"
-    },
-    {
-      "title": "Sequential Beats Joint: On the Interplay between On-Policy Distillation and RLVR",
-      "authors": "Boyan Li, Bingsen Chen, Chenghao Yang, Ping Nie, Chen Zhao...",
-      "abstract": "Reinforcement learning with verifiable rewards (RLVR) and on-policy distillation (OPD) have emerged as two dominant methods for post-training reasoning LLMs. Prior work uses OPD's dense token-level supervision to complement the sparse RL reward, fusing the two signals within a single step: either as a \\emph{weighted-additive combination} or a \\emph{teacher-modulated rescaling} of the RL advantage. In this paper, we show that a simple two-stage scheme, OPD-then-RL, consistently outperforms pure OPD, pure RLVR, and all such joint baselines across logic and math reasoning benchmarks. Beyond the empirical results, we further provide a systematic understanding of this through pass@$k$ behavior, learning dynamics, and parameter updates, yielding a consistent explanation: OPD expands the student's coverage of teacher-supported solutions and RL sharpens within that support, while jointly optimizing the two signals causes them to interfere.To provide a practical recipe, we find that the OPD validation score is the key signal for when to switch to RL, and that OPD is a better cold start for RL than SFT. Together, our results establish OPD-then-RL as a simple yet strong way to combine the two methods, turning two entangled signals into complementary stages.",
-      "date": "2026-09-03",
-      "url": "https://arxiv.org/abs/2609.04108v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.04108v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "14471a2ab701"
-    },
-    {
-      "title": "When Models Edit Too Much: On the Fidelity of Minimal Code Edits",
-      "authors": "Tongyao Zhu, Wei Hern Lim, Min-Yen Kan",
-      "abstract": "Large language models (LLMs) are increasingly used to edit existing code, but correctness alone is not enough: useful repairs should also be minimal, reviewable, and faithful to the original implementation. We study over-editing, the tendency of a model to rewrite code beyond what is required to fix a bug. We construct an evaluation framework from 400 BigCodeBench problems by injecting controlled AST-level corruptions into reference solutions, giving each repair task a known minimal patch. Across frontier LLMs, over-editing is widespread even among strong models like GPT-5.5: high Pass@1 can coexist with unnecessarily large edits and added cognitive complexity. A preservation instruction substantially reduces this behavior, lowering average excess Levenshtein distance from 0.195 to 0.131, reducing added cognitive complexity by 26.6%, and increasing Pass@1 by 2.3 points. However, these gains do not simply follow from a larger reasoning budget or larger models. We next ask whether minimal editing can be learned directly during post-training. We observe that supervised fine-tuning overfits to seen corruption patterns, whereas reinforcement learning gives the best out-of-domain edit-fidelity and performance-retention trade-off. These results position edit fidelity as a distinct axis of code-repair quality and show that it can be measured and learned.",
-      "date": "2026-09-03",
-      "url": "https://arxiv.org/abs/2609.04061v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.04061v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "d21e0fbf9aee"
-    },
-    {
-      "title": "Representational alignment yields generalizable safety in language models",
-      "authors": "Lingyu Li, Yan Teng, Yingchun Wang, Xia Hu",
-      "abstract": "Aligning large language models (LLMs) is essential for their safe deployment. Current alignment methods mainly optimize observable responses, yet models remain vulnerable when the same harmful intent is recast in unfamiliar or adversarial forms that humans can easily recognize. Prototype theory offers an account of this adaptability. Human concepts are represented around central cases, and new instances are categorized according to their graded typicality relative to these prototypes. Here we show that such categorization of moral concepts is weakly preserved in current LLMs. Across 23 LLMs, models often failed to distinguish opposed moral categories or preserve fine-grained typicality within each category. These deficits persist across parameter sizes and alignment stages. We developed representational similarity optimization, which directly aligns the latent representations in LLMs with the categorization expressed in human moral judgements, without supervising generated responses. In matched experiments using the same 251,334 moral annotations, standard behavioral alignment learned the intended moral judgements at the response level while leaving the categorization structure largely unchanged and increasing vulnerability across adversarial evaluations. Reorganizing moral categorization produced more modest gains in explicit judgements but consistently improved adversarial robustness across model scales on diverse benchmarks and attack strategies. Our findings provide functional support for the view that prototype-based categorization contributes to behavioral adaptability. They also show that transferring this representational principle to LLMs yields generalizable safety under adversarial conditions.",
-      "date": "2026-09-03",
-      "url": "https://arxiv.org/abs/2609.04022v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.04022v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "ac291e8c2368"
-    },
-    {
-      "title": "Investigating the Ability of Large Language Models to Analyze Recipes for Diabetes",
-      "authors": "Revathy Venkataramanan, Aditya Luthra, Venkatesan Nadimuthu, Amit Sheth",
-      "abstract": "Several studies have evaluated the ability of Large Language Models (LLMs) for meal planning, yielding positive outcomes. These models can process natural language inputs and leverage learned knowledge from their pretraining to generate meal plans. In this work, we investigate the ability of LLMs to analyze the suitability of given recipes for diabetes. The primary challenge for LLMs is to retrieve relevant dietary guidelines for diabetes, decompose recipes into ingredients and cooking methods, and apply these guidelines to determine the recipe's suitability. To study these challenges, we employ three kinds of prompts namely, (i) Direct Query Prompt (ii) Context-Guided Prompt, and (iii) Exemplary Context Prompt that incorporate different levels of diabetes dietary guidelines from medical sources. We introduce a benchmark dataset curated for this investigation consisting of 7607 recipes that include 3807 recipes suitable for diabetes and 3800 recipes not suitable for diabetes. Our results demonstrate that most LLMs are cautious in predicting recipes as suitable to prevent detrimental outcomes. Further, the models that can reason using the dietary guidelines performed better in predicting the suitability of recipes for diabetes. Overall, Mistral-7B and Llama 70B showed superior performance to their counterparts.",
-      "date": "2026-09-03",
-      "url": "https://arxiv.org/abs/2609.03967v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.03967v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "415fef532083"
     }
   ]
 }
