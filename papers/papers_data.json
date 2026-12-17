@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-17 00:45",
+  "last_updated": "2026-12-17 22:40",
   "papers": [
+    {
+      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+      "authors": "Qize Yu, Ziteng Cui, Yue Chen, Alex You, Haojun Zhang...",
+      "abstract": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent harness. Skydive Duo couples a 100% frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, the latent harness answers unseen spoken queries, bridges frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when a differentiable latent harness can grow and bridge specialist organs around frozen anchors.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27098v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27098v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "3f235f1bd816"
+    },
+    {
+      "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+      "authors": "Dai Ba Nguyen, Tin Van Huynh, Kiet Van Nguyen, Ngan Luu-Thuy Nguyen",
+      "abstract": "Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the best of our knowledge the first Vietnamese benchmark for citation-grounded question answering over multiple documents. It pairs every answerable question with sentence-level gold evidence and includes two no-answer regimes, in which the model should abstain. ViOMuRe contains 5,452 LLM-generated items in six domains. All scores are computed on a human-audited gold set of 188 items (121 answerable items from 53 question clusters, 29 distractor-only and 38 no-context items), and the remaining items form a silver release for development and training. Our results also suggest that the LLM verifier we tested is not sufficient on its own for such items, because it missed most errors that require reasoning across passages. Evaluating 13 models, we find that correct answers often do not cite their support statement by statement. Exploratory analyses suggest that, for the most accurate models, this is mainly a matter of where citations are placed, which an instruction to cite every statement largely corrects, whereas more of the failures of less accurate models are unsupported or missing citations. Citation scores therefore depend on both the citation rule and the prompt, and we recommend that benchmarks report both. The data, labels and code will be released when the article is accepted.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27085v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27085v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "f250fd57b570"
+    },
+    {
+      "title": "Are we aligned yet?",
+      "authors": "Shiyun Dong, Minh Vu Pham, Jie Mei",
+      "abstract": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute similarly. This inference is called LLMorphism by some, a heuristic in which fluent language is treated as evidence of a mind. Here, we categorize the claims made by brain-LLM alignment studies into four levels of increasing strength, ranging from linear predictivity to LLMs as theories of cognition, and show that the stronger claims rest on weak methodological grounds. Reported alignment can be inflated by various confounds and is highly dependent on the choice of similarity measure. In addition, claims of a shared mechanism tend to fail under targeted, controlled testing. Finally, we present design principles that alignment studies must meet before drawing conclusions about human cognition based on observations from LLMs.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27075v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27075v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "6f3e53659be3"
+    },
+    {
+      "title": "Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work",
+      "authors": "Juliette Woodrow, Zikun Zhu, Chris Piech",
+      "abstract": "Summarizing what a student understands is at the heart of nearly every task in education, yet reliably automating this process has remained a grand challenge. Large language models offer a new opportunity: they can ingest rich records of student work and produce concise natural-language summaries that are interpretable by teachers and transferable across systems. But using these summaries effectively requires a principled way to measure their quality. We introduce Learner Insight Tracing (LIT), a framework for generating short natural-language insights that describe what a student understands and where they are struggling, and for evaluating them zero-shot. We evaluate insights by their ability to predict future student work, using contrastive prediction to compare unstructured future work without relying on exact string matching over code or mathematical reasoning. Our best method, recurrent structured generation, outperforms many baselines and preserves much of the predictive signal of the full student history while reducing representation size by more than an order of magnitude. We evaluate across 2,240 students on nine assignments spanning three courses, including one open-source dataset for reproducibility. We also deploy LIT in a large online programming course, surfacing insights for 5,449 students to 451 volunteer teachers. We release all prompts and code.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27012v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27012v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "08d29160edf0"
+    },
+    {
+      "title": "Human brain maps shape psychological response profiles in LLMs",
+      "authors": "Leo Chi U Seak, Veith Weilnhammer, Raymond J. Dolan",
+      "abstract": "Can human brain maps guide how a large language model answers psychological questionnaires? Using a fixed brain encoder, we trained adapters to align predicted brain responses to neutral text with cortical maps derived from functional neuroimaging studies. We supplied no questionnaire items or example answers during training. Maps associated with depression and anxiety each increased symptom endorsement on both questionnaires, with little change on an empathy questionnaire. The depression effect was seen across five independent training runs. Across 295 maps, the similarity between maps correlated with the similarity of response profiles estimated from token probabilities. Sampled scores showed a similar association among 140 eligible maps. These findings show that brain maps can steer questionnaire scores without explicit behavioural supervision.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26929v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26929v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "7c06e22d466e"
+    },
+    {
+      "title": "Implicit Neural Tokenizers",
+      "authors": "Benjamin Minixhofer, Clara Meister, Omer Goldman, Anna Korhonen, Edoardo M. Ponti",
+      "abstract": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization. In particular, adapting the subword tokenizer of existing language models yields improvements on character understanding, long context, maths, and coding tasks when the original tokenizer is suboptimal for the domain. INTs can also subsume manual tokenizer transfer, as popularly used to improve on the LLM efficiency-capabilities Pareto front for a particular domain, by instead training the tokenizer with a combination of a language modelling loss and a compression reward. Overall, INTs provide an alternative to latent tokenization that retains the well-established advantages of subword-level LLMs in architectural homogeneity, scalability and efficiency, while nevertheless being fully neural, end-to-end trainable systems from bytes to bytes.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.26601v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26601v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "ec70ef8a7989"
+    },
+    {
+      "title": "A SYSTEMIC REVIEW ON - AI IN PHARMACOVIGILANCE",
+      "authors": "Pallavi S. Kedar1*, Vishal Namdev Dhage2, Dhananjay Ashok Landge3",
+      "abstract": "Background: Pharmacovigilance is an essential component of healthcare that focuses on the detection, assessment, understanding, and prevention of adverse effects associated with medicines. The increasing availability and complexity of safety information from spontaneous reporting systems, electronic health records, scientific literature, social media, clinical trials, and real-world data have created challenges for conventional pharmacovigilance approaches. Objective: This review aims to provide an overview of the role and applications of artificial intelligence (AI) in pharmacovigilance and to discuss its potential contribution to improving medicine-safety monitoring. Scope of the Review: The review discusses the applications of machine learning, deep learning, natural language processing, predictive analytics, generative AI, and large language models in adverse drug reaction detection, safety signal detection, individual case safety report processing, literature surveillance, social media monitoring, predictive pharmacovigilance, and real-world data analysis. Key Findings: AI-based approaches can facilitate the rapid analysis of large volumes of structured and unstructured safety information, reduce repetitive manual tasks, improve the identification and prioritization of potential safety signals, and support efficient processing of pharmacovigilance data. AI can also support predictive safety assessment and the interpretation of complex safety information. Conclusion: The integration of AI into pharmacovigilance has the potential to improve the efficiency, scalability, and responsiveness of medicine-safety monitoring. Appropriate human oversight, validation, and responsible implementation will be essential to ensure that AI-based approaches effectively support pharmacovigilance and contribute to improved patient protection.",
+      "date": "2026-12-15",
+      "url": "https://doi.org/10.5281/zenodo.25235244",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "World Journal of Pharmaceutical Research",
+      "direction": "medical",
+      "id": "6fda61c90743"
+    },
+    {
+      "title": "DRText: An Evidence-Grounded Structured Text for Diabetic Retinopathy Reporting",
+      "authors": "Afrah Alshehri, Arwa Basbrain, Abrar A. Alhawsawi, Abeer Aljahdali",
+      "abstract": "Background/Objectives: DRText is a resource grounded in evidence that organizes information about diabetic retinopathy (DR) for the systematic production and assessment of severity-guided reports. It links the 16,266 BRSET image-level metadata records from 8524 patients to five severity-specific knowledge blocks and the standardized six-section reporting schema. Methods: The DRText platform implements evidence-based text generation using a Retrieval-Augmented Generation (RAG) baseline. Our methodology integrates biomedical embeddings, retrieval through FAISS, and Llama 3.3 to generate evidence-supported text. Four disease-positive class-level reference reports were generated with LLM assistance. Separately, two ophthalmology consultants completed 667 evaluations of generated reports associated with 626 unique retinal images, covering all five DR categories. Results: Based on a descriptive comparison using four reference reports, at top-5 retrieval, the mean BERTScore F1 was 0.6440 for approximately 400-character chunks and 0.8437 for 100-word chunks with a 20-word overlap, although chunk length and overlap differed. Because the reference reports were generated with a large language model (ChatGPT 5) and the automatic reports with Llama 3.3; BERTScore reflects agreement between two language models rather than clinical accuracy. In 667 evaluations, 526 reports were judged acceptable by the doctors (78.86%). Average scores on a scale of one to five for completeness, correctness, and conciseness were 4.157, 3.700, and 4.145, respectively. The observed agreement between ophthalmologist judgments and those of the secondary GPT-based system was 44.23% (Cohen’s κ = 0.0195). Conclusions: These outcomes demonstrate the value of DRText as a severity-based textual content repository supported by technical and clinical assessments. The automatic comparison is purely descriptive, while the generated reports are not meant to replace or be the sole basis for clinical decisions.",
+      "date": "2026-12-15",
+      "url": "https://doi.org/10.3390/diagnostics16244294",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Diagnostics",
+      "direction": "medical",
+      "id": "562da64726ec"
+    },
     {
       "title": "Digital twins and autonomous platforms for nanomaterials synthesis and discovery",
       "authors": "Aydin Bordbar-Khiabani, Siavash H. Khajavi, Zixuan Liu",
@@ -11904,102 +12000,6 @@
       "venue": "Communications Biology",
       "direction": "medical",
       "id": "360d407fd331"
-    },
-    {
-      "title": "Quantum computing in drug discovery",
-      "authors": "Harshraj Gadbail, Rajendra Rewatkar, Nishant Jumde, Mrinal Manker, Pratik Nagre, ...",
-      "abstract": "Early-stage decisions in the pharmaceutical development process carry outsized consequences for eventual clinical success, yet the computational tools underpinning these decisions remain fundamentally constrained. Computer-aided drug design (CADD) has transformed how researchers navigate chemical space and predict ligand–target interactions, but classical implementations rely on mechanical force-field approximations that fail to capture polarisation, charge transfer, and electron correlation effects central to molecular recognition and reactivity. Quantum-mechanical treatments that correctly describe these phenomena scale exponentially with system size on classical hardware, rendering them impractical for drug-relevant biomolecules. Quantum computing offers a physically motivated path beyond this scaling barrier: by exploiting superposition, entanglement, and interference, quantum algorithms can in principle simulate electronic structure with polynomial resource requirements for targeted problem classes. This article provides a theoretical review of how quantum computation integrates throughout the drug discovery pipeline, from target identification to lead optimisation. Its primary contribution is a pipeline-level mapping of quantum methods—including the Variational Quantum Eigensolver (VQE), quantum machine learning, and quantum-enhanced optimisation—to specific drug development stages. The review critically distinguishes near-term NISQ (Noisy Intermediate-Scale Quantum: current devices with 50–1,000 noisy qubits operating without full error correction) capabilities from fault-tolerant quantum computing (FTQC) requirements, quantifies current resource gaps through a worked CYP3A4 case study, and identifies algorithmic limitations (barren plateaus, ansatz expressibility, measurement overhead), hardware scalability, and error correction overhead as the principal barriers to practical deployment.",
-      "date": "2026-09-07",
-      "url": "https://doi.org/10.3389/fddsv.2026.1815176",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Drug Discovery",
-      "direction": "cell",
-      "id": "5e6e49291ec1"
-    },
-    {
-      "title": "Empowerment or disempowerment? How generative AI consultation shapes the health decision-making among the new generation of older adults",
-      "authors": "Haibei Chen, Zhengyuan Qian, Xianglian Zhao",
-      "abstract": "Generative artificial intelligence has lowered the threshold for access to health information, but increased access does not equate to optimal use. While the new generation of older adults benefit from greater convenience, their decision-making risks have not decreased correspondingly, thereby constituting a new health decision-making paradox. To uncover the underlying mechanism by which generative AI health consultations influence decision quality, this study integrates triadic reciprocal determinism and metacognitive theory, constructing an analytical framework with “generative AI health consultation-intelligent information-health decision quality” as the core pathway. Intelligent information is divided into five stages: attention, perception, discernment, trust, and reliance. This study introduces intelligent boundary awareness, algorithmic pandering awareness, and health autonomy orientation as moderating variables, thereby characterizing differentiated effects under varying cognitive and behavioral contexts. Furthermore, this study employs a hybrid methodological approach that combines structural equation modeling and fuzzy-set qualitative comparative analysis to test the model, identifying three types of high-quality health decision-making patterns: trust-reinforced, autonomous adaptive, and cognitive adoption modes. The results indicate that: (1) Generative AI health consultation improves decision quality not merely by increasing the supply of information, but by reshaping new generation of older adults' cognition and engagement patterns with intelligent information; (2) Intelligent boundary awareness, algorithmic pandering awareness, and health autonomy orientation significantly moderate the translation of intelligent information into decision quality, thereby revealing cognitive and agentic boundaries of decision efficacy; (3) The three identified patterns transcend linear explanations based on single factors, health decision quality depends on differentiated alignment among information cognition, technological relationships, and individual autonomy. Therefore, the key to enhancing the efficacy of generative AI health consultations is to shift from tool provision to empowerment, with a primary focus on strengthening intelligent information discernment, rational trust, and autonomous decision-making capabilities in the new generation of older adults.",
-      "date": "2026-09-07",
-      "url": "https://doi.org/10.3389/fpubh.2026.1947697",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Public Health",
-      "direction": "medical",
-      "id": "f64d3f81d4e8"
-    },
-    {
-      "title": "Transforming Intelligent Systems through Retrieval-Augmented Generation: Opportunities and Emerging Challenges",
-      "authors": "Mallikarjunarao Sunke, Srikanth Gudi, Sriharsha Gudi",
-      "abstract": "Thanks to the development of basic models and the high quality of the data, the emergence of AI-generated content has accelerated. Despite its incredible success, there are still challenges that are yet to be addressed in AI content generation, such as the processing of long-trail information, maintaining up-to-date knowledge, addressing high inference and training expenses, and addressing data leakage. The shift to address those challenges has been called Retrieval Augmented Generation (RAG). RAG has brought the process of gathering information, which improves the process of data generation by recovering relevant information from available data sources, resulting in robustness and accuracy. RAG has become the foundation of Natural Language Processing (NLP) to effectively fill the gap between factual accuracy of knowledge and fluency of “Large Language Models (LLMs)”. This study traces the root of RAG from its beginnings as a framework for knowledge-based tasks to its current state as an agentic, modular and complex runtime of knowledge. This study is an in-depth analysis of the evolution of Naïve RAG to Modular and Advanced RAG models, and the introduction of new innovations, such as self-reflection, dense vector recovery, and the use of different models. They are then examined to provide detailed feedback on how to make RAG truly dynamic and usable as a verifier when applying them to organizations.",
-      "date": "2026-09-07",
-      "url": "https://doi.org/10.22214/ijraset.2026.84791",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "International Journal for Research in Applied Science and Engineering Technology",
-      "direction": "medical",
-      "id": "9695ac475d5b"
-    },
-    {
-      "title": "A perspective on training machine learning force fields for solid-state electrolyte materials",
-      "authors": "Zihan Yan, Shengjie Tang, Yizhou Zhu",
-      "abstract": "Abstract Machine learning force fields enable high-accuracy modeling of solid-state electrolytes (SSEs). This perspective evaluates dataset size, reference quality, and model architectures. We show that crystalline frameworks of bulk SSEs favor efficient learning, prioritizing data quality over quantity. Crucially, force RMSE does not reliably predict transport performance. By analyzing locality and benchmarking frameworks, we provide practical guidelines for modeling bulk SSEs to accelerate the development of next-generation solid-state batteries.",
-      "date": "2026-09-07",
-      "url": "https://doi.org/10.1038/s44456-026-00014-4",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "npj Energy Materials",
-      "direction": "cell",
-      "id": "03f7628d83e2"
-    },
-    {
-      "title": "Stochastic neural networks for quantum devices",
-      "authors": "Bodo Rosenhahn, Tobias J. Osborne, Christoph Hirche",
-      "abstract": "Abstract This work presents a formulation to express and optimize stochastic neural networks as quantum circuits in gate-based quantum computing. Motivated by a classical perceptron, stochastic artificial neurons are introduced and combined into a quantum neural network. The Kiefer-Wolfowitz algorithm in combination with simulated annealing is used for training the network weights. Several topologies and models are presented, including shallow fully connected networks, Hopfield Networks, Restricted Boltzmann Machines, Autoencoders and convolutional neural networks. We also demonstrate the combination of our optimized neural networks as an oracle for the Grover algorithm to realize a quantum generative AI model.",
-      "date": "2026-09-07",
-      "url": "https://doi.org/10.1007/s42484-026-00438-w",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Quantum Machine Intelligence",
-      "direction": "llm",
-      "id": "f91359eeac5e"
-    },
-    {
-      "title": "AI-driven educational reform: enhancing talent cultivation in computer-related majors for the digital era",
-      "authors": "Jun Wang, Pengfei Li",
-      "abstract": "The rapid development of artificial intelligence (AI) has driven the emergence of new quality productive forces, reshaping talent demands in the digital era. In response to this transformation, this study explores a comprehensive reform of the talent cultivation model in computer-related majors, deeply integrating AI technologies into the curriculum, teaching methods, and practical training. Grounded in the “new engineering” educational philosophy, the proposed model emphasizes interdisciplinary integration, personalized learning, and collaborative education, aligning with the education, science, and talent strategy outlined in the 20th National Congress of the Communist Party of China. This strategy highlights the importance of using education to drive technological innovation and cultivate high-quality talent with innovative thinking and practical skills. The reform framework includes course restructuring, smart teaching integration, interdisciplinary collaboration, practice-oriented learning enhancement, and a comprehensive evaluation system. This model uses the comprehensive evaluation system to systematically assess students’ technical proficiency, innovation awareness, and practical problem-solving skills, providing data-driven insights to support educational reform and optimize teaching strategies. The reform framework has been phased in across four undergraduate programs, aiming to establish a replicable and scalable talent cultivation model under the paradigm of AI-driven educational transformation. Preliminary results show significant improvements in students’ technical capabilities, innovation capacity, and readiness to solve real-world challenges.",
-      "date": "2026-09-07",
-      "url": "https://doi.org/10.3389/fpsyg.2026.1790916",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Psychology",
-      "direction": "llm",
-      "id": "6920d2fd6c89"
-    },
-    {
-      "title": "Evidence-domain translation in the Lyme disease controversy over persistent post-treatment symptoms",
-      "authors": "Teo Sušnjak, Lorenz Brehme, Kunal Garg, Gordana Avramovic, Leona Gilbert",
-      "abstract": "The debate between post-treatment Lyme disease syndrome (PTLDS) and chronic Lyme disease (CLD) reflects different views about the causes and treatment of persistent symptoms attributed to Lyme disease, including symptoms that continue after recommended antibiotic treatment. This study examines how competing positions in the controversy draw on different scientific evidence domains, and how findings from those domains are extended into broader clinical and mechanistic claims. We analysed a 2000–2024 literature corpus using a prompt-optimised three-model large language model ensemble to classify abstracts by stance, theme and model-derived study design. We then conducted targeted full-text audits of selected retreatment and treatment-duration trials, and preclinical persistence studies. Across the higher-volume evidence domains, model-derived claim orientations differed by study-design tier. Observational studies and commentaries showed PTLDS-oriented distributions, whereas case reports or series, animal models, and in vitro studies showed CLD-oriented distributions. The smaller RCT and guideline tiers were also PTLDS-oriented, but the small numbers and wide confidence intervals made this direction uncertain. The clinical trial audit showed that some trials reported short-term or symptom-specific improvements, while the interpretation of these findings depended on their durability, endpoint consistency, eligibility criteria, treatment burden, and safety. The citation-conditioned preclinical audit identified findings that support several candidate mechanisms and generate hypotheses for further study, but these findings did not by themselves establish viable infection as the cause of persistent human symptoms or demonstrate the efficacy of prolonged antimicrobial treatment. The findings show a recurring distinction between mechanism-level evidence and the evidence needed to establish patient-level causation or durable clinical benefit. They map how these different forms of evidence are distributed and translated across the PTLDS–CLD literature.",
-      "date": "2026-09-07",
-      "url": "https://doi.org/10.3389/fcimb.2026.1913455",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Cellular and Infection Microbiology",
-      "direction": "llm",
-      "id": "d34873c31460"
-    },
-    {
-      "title": "Dynamic obstacle avoidance method for 3D animation group based on multi-agent reinforcement learning",
-      "authors": "Zhenzhen Wang, Nannan Yang, B. Dong",
-      "abstract": "At the forefront of 3D animation, virtual reality and robotics, it is difficult to realistically and efficiently simulate the group behavior of a large number of people and objects. Previously, traditional rule-based or optimization-based methods often encountered critical problems such as local collisions, unnatural trajectories, or the inability to escape deadlocks—especially in complex, high-density, and dynamic environments. In addition, these old methods also have limitations in overall coordination and flexibility, as they typically rely on local optimal calculations that fail to account for global group dynamics, inevitably leading to deadlocks in high-density continuous control scenarios. To tackle these specific limitations, our proposed approach integrates a localized attention mechanism. By supplying the transformer encoding into a policy network, each “agent” effectively collects and filters information about nearby agents and dynamic obstacles, proactively anticipating collision threats to maintain global coordination. It is noteworthy that the proposed method utilizes a comprehensive reward function that balances obstacle avoidance, movement efficiency, and path fluency. We have fully tested this method called Attention-MAPPO for populations with low/high density, static/dynamic barriers in the Unity 3D modeling environment. The experimental results show that the average obstacle avoidance success rate of this method in all tasks is 92.6%, and the average movement time is 12.4 s. Compared with the baseline standard MAPPO, its success rate has increased by an average of 4.4%, and the average movement time has been shortened by 6.8%, showing significant performance improvement. Furthermore, ablation studies on the attention mechanism clearly demonstrate its crucial role in achieving optimal performance in highly complex dynamic environments. This study provides a powerful and scalable solution for a real, effective team simulation that has a big impact on interactive virtual environments, game development and intelligent robots.",
-      "date": "2026-09-07",
-      "url": "https://doi.org/10.1007/s44163-026-02052-y",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Discover Artificial Intelligence",
-      "direction": "llm",
-      "id": "7fee0d8729ca"
     }
   ]
 }
