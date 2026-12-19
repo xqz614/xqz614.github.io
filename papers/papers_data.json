@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 22:38",
+  "last_updated": "2026-12-19 21:54",
   "papers": [
     {
       "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
@@ -24,6 +24,18 @@
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "direction": "cell",
       "id": "f28bca9cca6c"
+    },
+    {
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "authors": "Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing...",
+      "abstract": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
+      "date": "2026-12-17",
+      "url": "https://arxiv.org/abs/2612.27713v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27713v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "8378e54f6e61"
     },
     {
       "title": "DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER",
@@ -132,6 +144,30 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "edd4ce12e6e7"
+    },
+    {
+      "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
+      "authors": "Mohammad Sadegh Rasooli, Chao-Wei Huang, Suwon Shon",
+      "abstract": "Prompt-based contextual biasing, which gives a speech large language model (speech LLM) a list of relevant names in its prompt, improves automatic speech recognition, but current models are too large and too slow with long lists for devices such as wearables. We bring prompt-based biasing to a small streaming speech LLM through two parallel efforts. For accuracy, biasing supervised fine-tuning (SFT) on lists that mix true entities with many distractors is followed by biasing-aware reinforcement learning (RL) that rewards the right list entries and penalizes wrong ones. For efficiency, batch-shared lists let training utterances share one list, masked list attention exposes the list to only a few decoder layers, and a train-free per-step top-k retrieval keeps only the best-matching entries visible at each step. With 1000-entry lists, the model reduces word error rate (WER) by 10% on six public test sets, with 69% fewer entity-word errors, and by 46% on non-public test sets with each user's contact list, all relative to non-biasing baselines. On device with 4-bit weights, top-k retrieval makes each decoding step 1.9x faster than attending to the whole list, and without a list, the model stays within 0.2 WER points of a model trained without lists.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.27663v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27663v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "8f23102b0e7f"
+    },
+    {
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "authors": "Kuiye Ding, Zhen Huang, Han Chen, Ying Zhang, Lu Qin...",
+      "abstract": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Ablations explain this pattern: WSP gains come mostly from rescaling the embeddings of one or two tokens, typically the end-of-turn token or the tokens that form the answer tags, which control when the model stops and how it marks its final answer. Consistent with this, the gains from constrained decoding, which needs no training and modifies no weights, match those of WSP, and WSP edits transfer poorly across tasks.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.25872v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25872v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "8863031cdc79"
     },
     {
       "title": "The Rise of AfricaNLP: Contributions, Contributors, Community Impact, and Bibliometric Analysis",
@@ -11964,42 +12000,6 @@
       "venue": "Frontiers in Psychology",
       "direction": "medical",
       "id": "61d8ff595e9b"
-    },
-    {
-      "title": "Transformer-based deep learning models for lung cancer detection and classification: a comprehensive review",
-      "authors": "Neha Thakur, Pradeep Chouksey, Parveen Sadotra, Mayank Chopra, Gaurav Thakur, ...",
-      "abstract": "Abstract Lung cancer is one of the most aggressive and life-threatening diseases worldwide, responsible for a large percentage of cancer-related deaths each year. Early and accurate diagnosis plays a crucial role in improving patient outcomes and reducing mortality rates. However, traditional diagnostic approaches often fail to detect tumors in their initial stages, leading to delayed treatment. Recent developments in deep learning have introduced transformer-based models that demonstrate remarkable capability in analyzing medical images. These models effectively capture spatial and contextual information from medical imaging, enabling better detection, segmentation, and classification of lung tumors. This review presents a detailed examination of transformer-based architectures applied to lung cancer detection and classification. The review summarizes findings from recently published studies to examine current transformer-based approaches, their applications, and emerging research trends. It discusses their performance, strengths, and limitations compared with earlier methods and explores key challenges such as limited labeled data, dataset imbalance, computational complexity, and lack of interpretability. The reviewed studies show that transformer-based models deliver promising performance, although their results vary depending on the dataset, validation method, and model design. The paper also highlights potential future directions, including model optimization, data standardization, and validation across diverse clinical environments, to enhance the reliability and integration of transformer-based models in healthcare applications.",
-      "date": "2026-09-08",
-      "url": "https://doi.org/10.1007/s44163-026-02069-3",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Discover Artificial Intelligence",
-      "direction": "medical",
-      "id": "aa87a4331bc2"
-    },
-    {
-      "title": "Architectural good practices for reproducible benchmarking in protein machine learning",
-      "authors": "Julián García-Vinuesa, Diego Fernández-Villegas, Michelle Soto-García, Xavier Cadet, Mehdi D. Davari, ...",
-      "abstract": "Reliable benchmarking in protein machine learning requires biological tasks, datasets, representations, execution conditions, and evaluation regimes to be explicitly defined and traceable. Protein-specific dependencies, including label semantics, negative-class construction, evolutionary relationships, similarity control, inferred structures, protein language model configurations, and potential pretraining contamination, can alter benchmark interpretation. This Perspective provides an operational, protein-specific synthesis of established reproducibility practices through an artefact-linked architecture. We define five core requirements for verifiable benchmarking, including deterministic curation, persistent and versioned artefacts, explicit interface contracts, reproducible execution, and transparent evaluation. Prediction provenance, uncertainty, calibration, and explainability are treated as an additional decision-readiness layer. These requirements are translated into minimum records, provenance links, and verification checks. An antimicrobial peptide classification case study demonstrates their application to alternative task formulations, negative-class definitions, dataset compositions, and partitioning strategies within a controlled workflow.",
-      "date": "2026-09-08",
-      "url": "https://doi.org/10.3389/fbinf.2026.1925740",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Bioinformatics",
-      "direction": "cell",
-      "id": "ad267cac0730"
-    },
-    {
-      "title": "Divergent biological consequences of APOE isoforms across industrialized and non-industrial environments",
-      "authors": "Marina M. Watowich, Rachel M. Petersen, Layla Brassington, Audrey M. Arner, Grace Rodenberg, ...",
-      "abstract": "Abstract The apolipoprotein ε4 (APOE ε4) isoform directly alters cholesterol and immune biology and is associated with an increased risk of neurodegenerative and cardiometabolic disease in industrialized settings; nevertheless, APOE ε4—which is ancestral in humans—has persisted over evolutionary time. One potential explanation is that the costs and benefits of APOE ε4 were significantly different in the environments in which humans evolved compared to those we experience today. In support, previous work has suggested that living in a high pathogen environment, engaging in high levels of physical activity, or eating a low fat diet can dampen the detrimental effects of APOE ε4, and has revealed positive effects for fertility. However, direct tests of whether APOE isoforms are associated with different biological outcomes in non-industrial versus industrialized contexts are lacking. Working with the Turkana of Kenya and the Orang Asli of Peninsular Malaysia—two Indigenous groups in which individuals of shared ancestry span a continuum of subsistence, non-industrial to urban, industrialized lifestyles—we investigated how APOE genotypes impact cholesterol, immunological, and reproductive traits and tested for genotype x environment (GxE) interactions. First, we confirmed established genotype effects across lifestyles, showing that more APOE ε4 alleles are associated with higher total cholesterol, higher LDL cholesterol, and lower HDL cholesterol. Second, we tested for lifestyle interactions, finding lifestyle-dependent effects of genotype on innate immune biomarkers in the Orang Asli but not Turkana. Finally, we show that more APOE ε4 alleles are correlated with an extended reproductive lifespan, however this effect is relatively weak, is not consistent across populations, and does not correspond with a higher reproductive output. Together, our study provides evidence that industrialized environments can modify the biology of APOE ε4; however, we find that APOE ε4 is not universally beneficial in non-industrial contexts, highlighting the role of local environmental variation in determining its specific costs and benefits.",
-      "date": "2026-09-08",
-      "url": "https://doi.org/10.1371/journal.pgen.1012285",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "PLoS Genetics",
-      "direction": "cell",
-      "id": "07879d507da0"
     }
   ]
 }
