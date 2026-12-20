@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-12-19 21:54",
+  "last_updated": "2026-12-20 22:08",
   "papers": [
+    {
+      "title": "Beyond accuracy: energy- and calibration-constrained model selection for reliable drug safety natural language processing",
+      "authors": "Talha Asif, Muhammad Ahmad Zia, Atif Ikram, Bassam Mohammad Elzaghmouri, Marwan Abu-Zanona, ...",
+      "abstract": "Artificial intelligence systems now screen patient drug reviews for early signals of adverse drug reactions, a task that has become an active component of pharmacovigilance research and surveillance. Privacy rules and procurement limits often place that screening on locally available hardware, which raises two questions that are usually studied separately: what a model costs to run, and whether its predicted probabilities remain reliable once the input distribution moves. This study introduces energy- and calibration-constrained model selection, a framework treating both as explicit constraints. Fifteen candidate configurations were assembled from five models and three recalibration options, then characterized on directly measured energy, adaptive expected calibration error with cluster bootstrap intervals, and threshold-free discrimination. Energy was integrated from processor power counters and sampled accelerator board power. Partitioning was performed at the review level, so no review contributed to both training and evaluation, and the complete selection was repeated across 10 independent review-level partitions. PsyTAR supplied the development corpus and CADEC an untouched external target. Under a conservative rule comparing the upper confidence bound of calibration error against the constraint, a strict setting leaves the feasible set empty, and the framework reports that rather than forcing a choice. In this evaluation, isotonic recalibration produced the lowest out-of-domain calibration error for four of the five architectures, while single-parameter temperature scaling failed to bring the linear model within the constraint. Under cluster resampling the two transformer arms were neither distinguishable nor equivalent in-domain at the prespecified margin, whereas the larger external corpus detected a statistically significant difference that nonetheless remained inside that margin. Across the 10 partitions the selected model family was stable while the selected recalibration method was not. Measured inference energy spanned roughly three orders of magnitude across the five arms.",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.36922/aih026370139",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Artificial Intelligence in Health",
+      "direction": "medical",
+      "id": "85772c9f57d2"
+    },
+    {
+      "title": "Rule-Guided Prompting of Large Language Models for Clinical Symptom Extraction in Pediatric Diarrhea",
+      "authors": "Jeffrey P. Ferraro, Joni Aoki, Per Hans Gesteland, Joel Howard, Andrew T. Pavia, ...",
+      "abstract": "Background Pediatric diarrheal illness is a cause of inappropriate antibiotic use, contributing to antimicrobial resistance. Although clinical prediction rules (CPRs) can aid with clinical decision support for antibiotic use, their validation and implementation are limited by the lack of structured symptom data in electronic medical records. Methods We developed a rule-guided, prompt-based natural language processing (NLP) approach using large language models (LLMs) to extract clinically relevant diarrhea-associated findings from free-text pediatric emergency department notes. Two groups annotated 997 notes for six findings: diarrhea, bloody diarrhea, diarrhea duration (≤14 days vs >14 days), fever, nausea, and vomiting. Two open-weight LLMs (LLaMA 3.1 [8B] and LLaMA 3.3 [70B]) were evaluated using identical prompts without task-specific fine-tuning. Performance was assessed against adjudicated annotations using standard classification metrics. Results Both models performed well for commonly documented findings, with higher accuracy observed for the 70B model. For diarrhea, fever, and vomiting, the 70B model achieved F1 scores ≥0.97. Differences between the 70B and 8B models were most pronounced for less frequently documented or context-dependent findings, including nausea and diarrhea duration. For diarrhea duration classification, macro-averaged F1 was higher with the 70B model (0.78; 95% CI 0.74–0.81) compared with the 8B model (0.58; 95% CI 0.56–0.61). Conclusions Prompt-engineered LLMs can accurately extract clinically meaningful symptoms from free-text pediatric notes without task-specific training. This approach provides a practical, scalable foundation for external validation of CPRs and future clinical deployment, supporting disease surveillance and antibiotic stewardship highlighting the potential of LLM-based data extraction for future clinical applications.",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1093/ofid/ofag858",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Open Forum Infectious Diseases",
+      "direction": "medical",
+      "id": "8be5e973de8b"
+    },
     {
       "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
       "authors": "Lihu Chen, Gael P. Varoquaux",
@@ -11976,30 +12000,6 @@
       "venue": "Scientific Reports",
       "direction": "medical",
       "id": "2ea25a71b38b"
-    },
-    {
-      "title": "On AI’s role in training professionals in assisted reproductive technology",
-      "authors": "Yingming Zheng, Qijing Wang, Xijing Chen, 徐丽, Xiangrong Xu",
-      "abstract": "The rapid advancement of Assisted Reproductive Technology (ART) demands equally innovative approaches to professional training. Traditional educational models in reproductive medicine are often limited by inconsistent quality, variable clinical exposure, and prolonged learning curves. This paper proposes a comprehensive, AI-enhanced training framework designed to standardize and accelerate the education of clinicians, surgeons, and embryologists. The framework integrates six core domains: adaptive learning for theoretical knowledge, AI-driven simulations for clinical decision-making, virtual reality for surgical and embryology skills, large language model-based interactions for patient communication training, and automated tools for objective competency assessment. By leveraging technologies such as computer vision, machine learning, and immersive simulation, this platform is intended to deliberate practice in a safe, repeatable environment while potentially reducing training costs and ensuring uniform competency standards. It should be emphasized that this framework remains conceptual at this stage; it has not yet been implemented or empirically validated, and the described benefits are prospective rather than demonstrated. Future directions include the integration of digital twin technology and the development of ethical guidelines to support widespread implementation in reproductive medicine education.",
-      "date": "2026-09-08",
-      "url": "https://doi.org/10.3389/frai.2026.1856714",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Artificial Intelligence",
-      "direction": "medical",
-      "id": "06cbde80914c"
-    },
-    {
-      "title": "Adaptation and usability study of the fear of cancer recurrence therapy for parents of survivors of childhood cancer (Parent-FORT)",
-      "authors": "C.E. Holy, Jeffery Brinson, Janelle Gibson-Haerle, K. Brooke Russell, Lesleigh S. Abbott, ...",
-      "abstract": "Introduction Fear of cancer recurrence (FCR) is a common and distressing concern for caregivers of survivors of cancer. At clinical levels, FCR is persistent, impairs quality of life, increases psychological distress, and increases health-system costs. Emerging evidence suggests that about half of parents of survivors of childhood cancer report clinically significant FCR, with associated negative impacts. No interventions currently target parent FCR. The Fear of Recurrence Therapy (FORT) group intervention efficaciously reduces FCR and improves quality of life for survivors of adult cancer. Our aim was to adapt FORT for virtual delivery for parents of survivors of childhood cancer and evaluate its usability. Methods Using the ADAPT and FRAME frameworks, we collaborated with 10 parents with lived experience to modify FORT for this population. Following adaptation, two trained therapists facilitated a usability trial of the adapted program (Parent-FORT) with one group of parents. Therapists and participants completed feedback questionnaires after each session to assess usefulness, usability, and readiness for future users, as well as a final exit interview. Descriptive statistics were used to summarize questionnaire data. Content analysis was used to summarize qualitative data from exit interviews. Results Five mothers whose children were diagnosed with childhood cancer were enrolled and four (Alberta, n = 2; Ontario, n = 2) completed the usability trial. Significant changes were made to the intervention language and content, resulting in an additional session. Key changes included the addition of exercises on navigating parent–child conversations about new physical symptoms and on exploring identity after cancer. Inclusion criteria were also broadened from one-year post-treatment to one-month post-treatment. Feedback indicated preliminary evidence of usability and acceptability. Qualitative analyses of exit interview data identified four themes: connectedness of the group, general format, satisfaction with the content and exercises, and overall impact. Discussion Parent-FORT reflects the first FCR intervention designed specifically for parents of survivors of childhood cancer. Meaningful co-design with parents was essential to the success of the adaptation. These preliminary findings support Parent-FORT’s readiness for testing in a future feasibility pilot study.",
-      "date": "2026-09-08",
-      "url": "https://doi.org/10.3389/fpsyg.2026.1815418",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Psychology",
-      "direction": "medical",
-      "id": "61d8ff595e9b"
     }
   ]
 }
