@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-20 22:08",
+  "last_updated": "2026-12-22 01:13",
   "papers": [
+    {
+      "title": "Artificial Intelligence in Pharmaceutical Sciences: Applications, Scientific Evidence, and Challenges in Clinical and Industrial Implementation",
+      "authors": "Ravindra Hanwate, R. M. Kawde, N. S. Khairnar, S. S. Chavan, Sudhir Narwade",
+      "abstract": "Artificial intelligence (AI) is being explored across many stages of pharmaceutical research and practice, from the selection of drug candidates to the monitoring of medicine quality and safety. This review considers the methods most often discussed in this field—machine learning, deep learning, natural language processing, computer vision, and generative models—and examines how they are being applied to target identification, molecular design, protein-structure analysis, drug repurposing, ADMET prediction, formulation development, drug delivery, clinical research, manufacturing, quality control, pharmacovigilance, and personalised medicine. It also considers developments in protein-structure prediction, molecular generation, multi-omics analysis, and digital-twin modelling. These applications do not all have the same level of evidence: some are established research tools, while others remain at an exploratory or early-validation stage. The review therefore looks beyond reported computational performance to the issues that determine whether a model can be trusted in practice, including data provenance, external validation, interpretability, reproducibility, privacy, regulatory credibility, and experimental confirmation. It argues that AI is most useful when it addresses a clearly defined problem and supports, rather than replaces, the judgement of pharmaceutical scientists, clinicians, and quality professionals. Its contribution must be demonstrated for the intended use and supported by appropriate laboratory, clinical, and regulatory evidence.",
+      "date": "2026-12-19",
+      "url": "https://doi.org/10.67308/irjist.161",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "International Research Journal of Innovation in Science and Technology",
+      "direction": "medical",
+      "id": "5adb7a7b9c79"
+    },
+    {
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "authors": "Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli, Alexandre Lanau, Philippe Martin...",
+      "abstract": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimensionality reduction techniques construct models by preserving structure in the measured high-dimensional data along low-dimensional spaces. However, the nonlinearities can produce excess distortions that lead to model parameters that are difficult to interpret, and to inaccurate predictions for new out-of-distribution (OOD) data from previously unseen conditions. We address these limitations through a process we term Structural Curvature Decomposition (SCD). SCD produces a mathematically complete decomposition of all distortions in dimensionality reduction, and selectively regularizes them to model and extrapolate the structure of not only the data, but also of the underlying physical processes that generate the data for accurate OOD prediction. To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outperforms other methods in predicting gene expression profiles in unseen conditions and time points, and more importantly it provides consistent latent embeddings that preserving both local and global structure, and recovers known single-gene and gene program drivers. Broadly, we anticipate that applying SCD to data-driven models will enable more robust, predictive, and generalizable models in any high-dimensional system with emergent low-dimensional behavior.",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31348v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31348v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "cell",
+      "id": "556708974983"
+    },
+    {
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "authors": "Ethan Mendes, Syrine Belakaria, Alan Ritter, Jennifer Neville, Jihoon Tack",
+      "abstract": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses, suggesting that learning to reason about environment dynamics helps agents generalize beyond their training data. Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially.",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31328v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31328v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "e0b2437ad184"
+    },
+    {
+      "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+      "authors": "Levon Papikyan, Elliot Lichtman, Awni Altabaa, John Lafferty",
+      "abstract": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic and language by adapting a frozen, pretrained LLM. Our approach builds a variational autoencoder (VAE) using lightweight LoRA adapters attached to a frozen Qwen2.5 backbone, which serves as an encoder and a prefix-conditioned decoder. To disentangle specific attributes, we align the latents to external reference distributions. However, instead of using the full adapted hidden state $h_{\\text{LoRA}}$, we align the residual $Δh = h_{\\text{LoRA}} - h_{\\text{base}}$ of the adapted model relative to the frozen base model. As a case study, we show how the proposed LARVAE architecture separates topical information from language information when trained on English documents, enabling zero-shot cross-lingual topic transfer when presented with four unseen languages. The aligned latent also drives the English-only decoder to write on-topic text in four languages it was never trained on, prompted only by a short cue in the target language.",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31244v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31244v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "7a2864f3700a"
+    },
+    {
+      "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+      "authors": "Kuo-cheng Wu, Zexin Wei, Zijie Qiu, Tan Lee, Shuquan Ye...",
+      "abstract": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence. Mechanism recovery is scored against source-reported annotations, evidence support with mechanism-specific criteria (MechRubric), and both jointly with ES-nDCG@3. Neither chemistry-specialized models nor tool-augmented LLMs reliably outperform direct reasoning. We propose MechCAL, a planner-centered multi-agent loop that targets evidence gaps, collects structural and computational evidence, and audits each claim. Across three backbones, MechCAL improves ES-nDCG@3 by 40.4%-77.8% and Recall@3 by 31.1%-44.4% over direct reasoning.",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31142v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31142v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "15960c7631d2"
+    },
+    {
+      "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+      "authors": "Haijiang Liu, Chao Gao, Muzhi Zhou, Daniel Hershcovich, Jinguang Gu",
+      "abstract": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries because they lack verifiable cultural grounding and coherent rationales that connect context to predictions. We introduce Cultural Synthesis (CulturalSynth), a coupled knowledge--reasoning system that combines structured cultural knowledge distillation with preference-guided rationale synthesis to bridge this gap. CulturalSynth distills external knowledge into eight sociologically grounded cultural perspectives, generates preference-filtered chain-of-thought rationales, and releases CulturalSynth-WVS, a simulatable dataset of 15,040 culturally grounded country-question pairs covering 65 countries, augmented with post-hoc rationales for reproducible cross-cultural social simulation. Models fine-tuned on CulturalSynth-WVS achieve over 30% relative gains in 1-Jensen--Shannon divergence (1-JSD) and earth mover's distance (EMD), together with a 32% reduction in worst-case cross-cluster dispersion (the performance gap between the best- and worst-performing country clusters) on the World Values Survey, with transferable gains on Hofstede's Values Survey Module. Robustness check reveals a residual cultural/equity contribution of +0.09 to +0.13 in 1-JSD, confirming that the proposed pipeline contributes measurable equity value.",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31127v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31127v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "7bec932eb93c"
+    },
+    {
+      "title": "How Do Stories Influence Online Conversations?",
+      "authors": "Joel Mire, Sophie Wu, Karina H. Halevy, Jocelyn J. Shen, Maria Antoniak...",
+      "abstract": "How does informal storytelling influence diverse online discourse? Narrative communication has been theorized as a means of persuasion and perspective-taking, yet prior research has mostly relied on lab experiments or narrow observational settings, limiting ecological validity. To address this gap, we conduct a matched observational study of narrative influence on various forms of reader perspective in $25{,}458$ conversations across $48$ online communities, using context-grounded LLM predictions of reader stance, empathy, and integrative reasoning. We further investigate how communicative intent and reader engagement moderate narrative influence. We find that while narrative communication has small positive associations with stance support and, more weakly, empathy in replies, it has a weak negative association with integrative reasoning, and that the heterogeneous storytelling contexts in social media complicate prominent psychological accounts of narrative influence. Altogether, our work advances understanding of narrative influence in naturalistic online settings, while identifying open questions at the intersection of narrative and online discourse.",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.31017v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.31017v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "b580067731d5"
+    },
+    {
+      "title": "Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning",
+      "authors": "Guangming Lu, Huimin Han, Cong Feng, Mengyin Lu, Yu Sun",
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) has become the dominant paradigm for eliciting sophisticated reasoning in large language models, but it often suffers from low sample efficiency when the initial policy struggles to explore high-reward trajectories: on the hardest problems -- those where the base policy rarely produces a correct rollout -- few positive trajectories are sampled, on-policy updates have little successful behavior to amplify, and the student effectively stops improving on the problems that most require improvement. We address this sample-efficiency bottleneck through scaffolding: during training we transiently expose the student to a portion of a stronger teacher's correct reasoning, and gradually withdraw that scaffolding so that the final stage of training is plain RL under the verifiable reward alone. The scaffolding restores a learning signal on problems where the verifiable reward by itself provides little, while the fading schedule ensures the converged policy is still trained against the verifiable objective. We call this framework Credit-Guided Scaffolding (CGS). On a constructed strict-difficulty subset of MATH, CGS reaches 15.37% test-hard accuracy -- +12.2 pp over outcome-only GRPO (3.17%), and +1.2 pp over SFT followed by outcome GRPO (14.21%).",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30147v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30147v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "390d759b0344"
+    },
     {
       "title": "Beyond accuracy: energy- and calibration-constrained model selection for reliable drug safety natural language processing",
       "authors": "Talha Asif, Muhammad Ahmad Zia, Atif Ikram, Bassam Mohammad Elzaghmouri, Marwan Abu-Zanona, ...",
@@ -11904,102 +12000,6 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "363be26feac2"
-    },
-    {
-      "title": "Data-Centric Post-Training for Financial Reasoning: Mining, Distillation, and Verifiable Learning",
-      "authors": "Zhirayr Hayrapetyan, Andrei Kalmykov, Denis Kokosinskii, Dmitry Stanishevskii, Dmitry Zmitrovich",
-      "abstract": "Financial text, textbooks, and question-answer pairs are abundant, but only a small fraction is directly usable for reasoning-focused post-training. Existing QA pairs often lack explicit reasoning, sufficient context, or reliably verifiable answers, while textbooks must first be transformed into synthetic training examples. We present a data-centric pipeline that constructs complementary corpora by mining open-source reasoning traces, distilling financial instruction data, and generating knowledge-graph-guided question-answer pairs from financial educational material. After semantic deduplication, three lightweight sequence classifiers select finance-relevant examples, reject under-specified questions, and identify tasks suitable for reinforcement learning with compact rule-based verifiers. For model adaptation, we study supervised fine-tuning and reinforcement learning, while self-distilled fine-tuning and post-training model merging are used to prevent the loss of financial capabilities already present in the starting model. We evaluate the adapted language models using FINESSE-Bench, reporting aggregate performance and changes relative to their starting checkpoints. Across the selected comparisons, ordinary SFT reduces FINESSE-Bench accuracy by 3.2-4.0 percentage points, whereas self-distilled SFT improves over the corresponding starting models by 1.0-2.8 points. Equal-weight merging recovers 3.0 points over its SFT parent and finishes 0.9 points above the original model; GRPO on hard tasks adds 0.4 points after self-distilled SFT or 3.0 points when applied directly to verifiable tasks. These results show that retention-aware adaptation can improve financial reasoning without the regressions observed after ordinary SFT.",
-      "date": "2026-09-09",
-      "url": "https://arxiv.org/abs/2609.10113v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.10113v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "c766c5338bf6"
-    },
-    {
-      "title": "SocialRL: Refining LLMs' Social Intelligence through Multi-turn Reinforcement Learning and Reward Design",
-      "authors": "Jianing Wang, Xintao Wang, Aili Chen, Jie Shi, Hongcheng Guo...",
-      "abstract": "Social intelligence enables agents to read social context, infer intent, and adapt over sustained dialogue. As language models become autonomous collaborators, it is central to building effective and trustworthy human-AI interaction. Existing reinforcement learning methods optimize single-turn utterances and sparse outcome rewards, producing short-sighted policies that struggle to manage goal-relationship tensions across multi-turn interactions. We propose SocialRL, a multi-turn reinforcement learning framework addressing both challenges. First, we apply multi-turn reinforcement learning using PPO that propagates delayed outcome rewards back to each turn, enabling long-horizon planning. Second, we design six process reward dimensions capturing the goal-relationship trade-off, including goal advancement, relational attunement, contextual coherence, etc. A reward model dynamically generates fine-grained scoring criteria for each dimension, while a stage-aware weight schedule prioritizes relationship-building in early turns, goal advancement mid-way, and balanced closure late. Across multiple social-dialogue benchmarks, SocialRL improves Goal Achievement by an average of 9.2 percentage points over the corresponding Base models. These results demonstrate the effectiveness of SocialRL across synthetic and real social scenes, as well as standard and challenging social scenarios.",
-      "date": "2026-09-09",
-      "url": "https://arxiv.org/abs/2609.09764v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.09764v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "ca580312c012"
-    },
-    {
-      "title": "An Adaptive AI-DSS Framework for Real-Time Image Analysis and Decision-Making in Precision Agriculture",
-      "authors": "Yebhushi Prashanth, Dr.Manna SheelaRani Chetty",
-      "abstract": "Environmental variability, pest infestation, and resource inefficiency have become increasingly problematic to agriculture, and on-line decision making using intelligent, adaptive technologies has been called for. This research is suggesting a novel Integrated Artificial Intelligence Decision Support System (AI-DSS) in precision agriculture so as to attain proper context-aware analysis and recommendation across dynamic field conditions. The framework is based on lightweight deep learning frameworks (MobileNetV2, Efficient Net-lite) and a newly designed Adaptive Feature Optimization (AFO) engine, which dynamically reweights convolutional features based on the temporal stability and environment consistency. Mathematically, the AFO mechanism is obtained via a weighted pooling of the instantaneous features of CNN with the temporal averaged prototypes using adaptive attention weights, which filter out transient noises due to illumination variations, occlusion, and sensor noises. The optimized features are fused with data from environmental and soil sensors in a hybrid Decision Support System (DSS) based on rule-based reasoning, Bayesian inference, and temporal tracking to construct explainable and region-specific recommendations to farmers. Experimental evaluations using the experimental data PlantVillage, DeepWeeds, and Fieldstream Sim demonstrate the superiority of the proposed AFO enhanced framework over the baseline CNN classifier in terms of classification accuracy (.95), macro F1 score (.95), and robustness to distortions (.15% improvement). Additionally, when deployed on edge devices like Raspberry Pi 4 and Nvidia Jetson Nano, the system achieves real-time inference latency (<200 ms) and low energy consumption (~520 mJ/frame), which validates the scalability of the system in low-resource settings. In addition, the expert agreement was enhanced with the DSS module integration to 91.4% with 57% less false alarms. The obtained results validate the proposed AI-DSS framework with AFO as a promising solution to cover the distance between accuracy in a controlled lab environment and reliability in the field, providing a strong, explainable, and resource-efficient solution to the digital sustainable agriculture problem. This solution is further being expanded into proactive farm intelligence and climate resilience through multimodal sensing, satellite assisted crops monitoring, and adaptive decision-making-led solutions.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.14445/22315381/ijett-v74i8p136",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "International Journal of Engineering Trends and Technology",
-      "direction": "llm",
-      "id": "09beb8466295"
-    },
-    {
-      "title": "The BS meter: detecting politics and labour through ChatGPT’s language",
-      "authors": "Alessandro Trevisan, Harry Giddens, Sarah Dillon, Alan F. Blackwell",
-      "abstract": "Abstract What can we learn about language from studying how it is used by ChatGPT and other large language model (LLM)-based chatbots? In this paper, we analyse the distinctive character of language generated by ChatGPT, in relation to questions raised by natural language processing pioneer, and student of Wittgenstein, Margaret Masterman. Following frequent complaints that LLM-based chatbots produce “bullshit,” in the sense of Frankfurt’s popular monograph On Bullshit , we conduct an empirical study to contrast the language of 1000 scientific publications with typical text generated by ChatGPT. We then explore whether the same language features can be detected in two well-known contexts of social dysfunction: George Orwell’s critique of political speech, and David Graeber’s characterisation of bullshit jobs. Using simple hypothesis-testing methods, we demonstrate that a statistical model of bullshit can reliably relate the Frankfurtian artificial bullshit of ChatGPT to the political and workplace functions of bullshit as observed in natural human language.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.1007/s00146-026-03238-9",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "AI & Society",
-      "direction": "llm",
-      "id": "554042343067"
-    },
-    {
-      "title": "A Survey on Foundation Models for Personalized Federated Intelligence",
-      "authors": "Yu Qiao, Huy Q. Le, Avi Deb Raha, Pham-Tue-Hung Tran, Apurba Adhikary, ...",
-      "abstract": "The rise of large language models (LLMs), such as ChatGPT, Gemini, and Grok, has reshaped the AI landscape. As prominent instances of foundational models (FMs), they exhibit remarkable capabilities in generating human-like content, pushing the boundaries towards artificial general intelligence (AGI). However, their large-scale nature, privacy sensitivity, and substantial computational demands pose significant challenges for personalized customization for end users. To bridge this gap, we present the vision of artificial personalized intelligence (API), which focuses on adapting FMs to individual users while ensuring privacy. As a central enabler of API, we propose personalized federated intelligence (PFI), a new paradigm that not only integrates the privacy benefits of federated learning (FL) with the generalization capabilities of FMs but also places personalization at its core. To this end, we first survey recent advances in FL and FMs that lay the foundation for PFI. We then explore core stages of the PFI pipeline: efficient personalization at the edge, trustworthy adaptation, and adaptive refinement via retrieval-augmented generation. Finally, we highlight future directions for enabling PFI. Overall, this survey aims to lay a foundation for the development of API as a complementary direction to AGI, with PFI as a key enabling paradigm.",
-      "date": "2026-09-08",
-      "url": "https://doi.org/10.1145/3844947",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "ACM Computing Surveys",
-      "direction": "medical",
-      "id": "83d5d2a8bf2f"
-    },
-    {
-      "title": "Advanced Deep Learning and Hybrid Architectures in Biomedical Data Analysis for Advances in Medicine",
-      "authors": "Lifeng Li, Ashfaque Khowaja, Yucheng Song, Mingwei Zhang, Shabir Hussain",
-      "abstract": "ABSTRACT Traditional diagnostic methods in biomedicine are often constrained by subjectivity, misdiagnosis, and the inability to efficiently process large, complex, and multimodal datasets. Recent advances in deep learning and hybrid architectures have enabled the automated learning of discriminative representations from high‐dimensional biomedical data, supporting robust classification and integrative analysis across imaging, physiological signals, and clinical texts. This review synthesizes the current progress in applying deep learning to neuroimaging, cardiovascular disease diagnosis, functional connectivity analysis, and biomedical text mining, focusing on hybrid and ensemble strategies that combine complementary modeling strengths. These approaches show improved accuracy, scalability, and adaptability while extending situational awareness by incorporating patient‐generated and clinical textual data. Despite promising outcomes, challenges remain in data availability, computational efficiency, interpretability, and clinical integration. Future directions emphasize the development of explainable, multimodal, and generalizable frameworks capable of supporting precision medicine and advancing patient‐centered care.",
-      "date": "2026-09-08",
-      "url": "https://doi.org/10.1002/med4.70079",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Medicine Advances",
-      "direction": "medical",
-      "id": "d44edda4e4ee"
-    },
-    {
-      "title": "APPLICATIONS OF DATA ANALYSIS AND ARTIFICIAL INTELLIGENCE AGENTS IN NOVEL DRUG DISCOVERY: A CRITICAL LITERATURE REVIEW",
-      "authors": "Leonardo Mairene Muniz",
-      "abstract": "The traditional drug discovery and development process is historically characterized by high attrition rates, escalating financial costs, and decade-long timelines. The emergence of artificial intelligence (AI) and machine learning (ML) has transformed this paradigm by enabling efficient navigation through vast chemical spaces and the integration of complex multi-omic datasets. This evidence-based literature review critically examines the evolution and application of computational technologies across the pharmaceutical pipeline, ranging from early expert systems like DENDRAL, computer-aided drug design (CADD), and quantitative structure-activity relationship (QSAR) modeling to AlphaFold 3 biomolecular complex predictions, computer-assisted synthesis planning (CASP), natural product bioprospecting, and autonomous multi-agent systems. Key advancements in antimicrobial screening, precision oncology, phytochemical characterization, and clinical-stage AI-generated molecules are highlighted. Finally, the translational gap is addressed, emphasizing that AI functions as an advanced decision-support framework requiring rigorous in vitro and in vivo experimental validation, wherein qualified human mediation remains indispensable for therapeutic success.",
-      "date": "2026-09-08",
-      "url": "https://doi.org/10.62435/2965-7253.bjhae.2026.69",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Brazilian Journal of Health Aromatherapy and Essential Oil",
-      "direction": "cell",
-      "id": "886f6bc0a24a"
-    },
-    {
-      "title": "My Heart: a personalized interactive cardiovascular care system using artificial intelligence",
-      "authors": "Murad Al-Rajab, Samer Ellahham, Mohammad Omar Qassem, Mohamad Akda, Khalifa Abdulla Rabooy Alremeithi, ...",
-      "abstract": "Cardiovascular diseases (CVDs) remain the leading cause of death globally, driven by misinformation, low health literacy, and fragmented patient engagement. Existing digital health solutions often lack personalized, bilingual responsive education and proactive risk assessment, especially for vulnerable populations. To address these gaps, this study introduces a newly developed, fully integrated cardiovascular care system that combines a Digital Human Agent (DHA), Artificial Intelligence (AI)-based cardiovascular risk assessment (the focus of this study is on Atherosclerotic Cardiovascular Disease (ASCVD)), bilingual voice interaction via Natural Language Processing (NLP), and a real-time cardiologist dashboard; all within a single system. This is a comprehensive system designed, accessible via mobile and web, to deliver personalized, bilingual cardiovascular educational content and management. It employs the validated ASCVD model aligned with American Heart Association (AHA)/American College of Cardiology (ACC) guidelines and features an adaptive AI assistant that simplifies medical terms and offers risk-based recommendations. The system ensures Health Insurance Portability and Accountability Act (HIPAA)-compliant data security. Initial system evaluation and expert feedback reflect that the proposed system has the potential to enhance user engagement, support comprehension of cardiovascular health information, and early risk detection. Compared to existing systems, the proposed system contributes to an advancement in bilingual digital health literacy, patient education guided by interactive AI, real-time care coordination, and scalable deployment, making a promising step forward in patient-centered cardiovascular care.",
-      "date": "2026-09-08",
-      "url": "https://doi.org/10.1038/s41598-026-68939-z",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Scientific Reports",
-      "direction": "medical",
-      "id": "2ea25a71b38b"
     }
   ]
 }
