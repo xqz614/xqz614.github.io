@@ -1,6 +1,114 @@
 {
-  "last_updated": "2026-12-22 01:13",
+  "last_updated": "2026-12-22 23:40",
   "papers": [
+    {
+      "title": "A Research Prototype for Closed-Loop Generative Design of Customized Foot Orthoses via Semantic-Physics Alignment",
+      "authors": "Rui Wang, Byungwon Min, Liu S",
+      "abstract": "Translating unstructured clinical prescriptions into patient-specific foot orthoses (FOs) is hindered by a semantic–physical misalignment: high-level clinical intent is not mapped deterministically onto the 3D geometric parameters of the orthosis, and existing design workflows remain dependent on manual expertise with no instantaneous biomechanical validation. We present TANS-FO, a research prototype—a modular pipeline with closed-loop feedback for computational design automation of customized FOs, not a clinically validated therapeutic device. A text-aligned neural surrogate (TANS) uses cross-attention to project clinical-text embeddings onto a continuous lattice density field, while a graph neural network (GNN) surrogate predicts plantar stress in real time as a substitute for finite element analysis (FEA). The framework is anchored on the open-access PicoFoot-5K anthropometric database (5230 subjects; 30+ anatomical parameters). Under standardized quasi-static loading, the GNN surrogate agrees with an Abaqus reference solver (R2=0.942), and the full pipeline synthesizes lattice insole geometries within minutes that are ready for manufacturing in a computational sense (passing automated printability checks; physical fabrication quality was not experimentally assessed). On a male 18–40 cohort, the proposed system attains a surrogate-predicted peak pressure reduction of 34.7% over parametric CAD, with a fit error of 0.42 mm. A single-pass versus iterative ablation (n=50) attributes a further 8.4 percentage points of pressure reduction and a 40.8% fit-error reduction to the closed-loop refinement itself. Separately, an exploratory feasibility observation (n=12; retrospective post-purchase service record; no control group) using VAS comfort ratings indicates short-term improvement in self-reported comfort, but this data is explicitly classified as preliminary observational evidence only—not evidence of clinical efficacy. The two metrics (surrogate-predicted pressure reduction and exploratory VAS observations) are reported independently and should not be conflated. A paired prescription semantic sensitivity pilot (N=5 pairs per category) reveals a monotone gradient in the predicted design: paraphrases of the same intent preserve the density field (ρ-cosine 0.968) and performance, opposing directives reverse the density change at the targeted region, and shuffled tokens produce near-orthogonal fields (ρ-cosine 0.12), providing preliminary evidence that the cross-attention mapping responds to clinical semantics rather than to surface wording. The system requires human-in-the-loop review before any fabricated device is dispatched. Regulatory clearance (FDA 510(k), EU MDR) has not been pursued. TANS-FO is positioned as a computational design-support tool for orthotists and biomedical engineers.",
+      "date": "2026-12-21",
+      "url": "https://doi.org/10.3390/electronics15246009",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Electronics",
+      "direction": "medical",
+      "id": "2ea1a3895064"
+    },
+    {
+      "title": "ResLit: a large-scale automated literature mining database for antimicrobial resistance",
+      "authors": "Anargyros Skoulakis, Hanyu Xiao, Kimon Antonios Provatas, Αλέξανδρος Γαλάρας, Georgios A. Pavlopoulos, ...",
+      "abstract": "Antimicrobial resistance (AMR) is a global health crisis that produces an enormous and rapidly expanding body of primary research literature. Efficiently navigating and synthesising this literature is critical for researchers, clinicians, and database curators; however, no resource currently provides a comprehensive, up-to-date, evidence-linked repository of AMR-relevant findings at scale. In this study, we present ResLit, an automated pipeline and publicly accessible database that mines the AMR literature to extract structured information on resistance genes, mutations, organisms, and mechanisms. From a corpus of 2 million candidate PubMed records collected using MeSH and keyword queries, a BioMistral-7B language model screened abstracts for AMR relevance, identifying 356,262 candidate papers. Full-text articles were retrieved through a multi-tier downloading pipeline yielding 117,110 full-text papers. Structured extraction was performed with Qwen3-30B in two passes: an extraction pass followed by an atomic auditor verifying every extracted entity field-by-field against the source text, with deterministic post-processing applied throughout. ResLit contains 3,008 resistance gene families and 13,437 mutations, of which 2,545 genes and 10,887 mutations were extracted from the literature by ResLit. Each entry is cross-linked to CARD, ResFinder, and the NCBI Reference Gene Catalog and assigned to four evidence tiers reflecting whether it is supported by expert curation in reference databases, by literature recovery, or by both. Cross-referencing surfaces curated entries whose supporting literature may need re-review, including allele misattributions and coordinate-system ambiguities. In a blind manual audit of 50 papers, pooled precision amongst the audited entries was 73.8% for genes and 64.6% for mutations, ranging for mutations from 94.3% in the Confirmed tier to 26.5% in the Candidate tier. ResLit supports community-driven curation by allowing researchers to review and curate the outputs of the automated pipelines, as well as contribute new findings. It is freely accessible at www.reslit.info, supporting both literature triage for microbiologists and evidence-based curation of reference databases.",
+      "date": "2026-12-21",
+      "url": "https://doi.org/10.3389/fmicb.2026.1998260",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Frontiers in Microbiology",
+      "direction": "medical",
+      "id": "05200902353f"
+    },
+    {
+      "title": "SPORE: Semantic-Aware Global Post-Training for Reusable Single-Cell Representations",
+      "authors": "Zhentao He, Yanzhe Lv, Lihua Zhang, Shanfeng Zhu",
+      "abstract": "Pretrained single-cell foundation models encode broad biological variation, yet their representations are not explicitly organized to make cell identity, biological context, and gene semantics accessible for downstream use. We introduce SPORE, a semantic-aware global post-training framework that adapts a pretrained single-cell foundation model once with heterogeneous biological supervision and yields a reusable checkpoint for deployment across studies and tasks. SPORE couples gene-semantic embedding alignment, ontology-aware cell supervision, and structured biological-context alignment to expose complementary biological semantics across scales. We evaluate the resulting checkpoint without target-specific backbone fine-tuning across complementary tests of downstream transfer, representation structure, and direct semantic inference. Across controlled evaluations, SPORE improves downstream transfer, makes biological information more accessible in frozen representations, and supports direct cell-type inference in new studies. These results support semantic-aware post-training as a means of organizing complementary biological semantics into a reusable single-cell representation.",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34783v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34783v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "cell",
+      "id": "46b927ff8920"
+    },
+    {
+      "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+      "authors": "Yanru Jiang, Jay Patel",
+      "abstract": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitive to role construction. Nevertheless, agents' private scratchpads reveal measurable negative sentiments towards other agents. Our results highlight role framing and model choice as consequential design decisions in LLM-based social simulation and emphasize that only outcome-oriented metrics, such as performance, can mask agents' behavior.",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35473v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35473v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "948a29058e67"
+    },
+    {
+      "title": "ImmunoGraphBench: A Large-Scale Context Graph Benchmark for Biomedical Graph Reasoning",
+      "authors": "Xiaohe Wang, Binli Luo, Yunqian Zou, Yang Liu, Hong Cheng...",
+      "abstract": "Biomedical knowledge is recorded as conditional claims: a relation between two entities is observed under particular conditions, supported by specific evidence, and associated with particular measurements. A graph interface that exposes only context-free triples can make distinct candidate hypotheses observationally equivalent: they satisfy the same topology, while the observation that distinguishes them is absent. This is an identifiability problem at the reasoning interface, not merely a reduction in text. ImmunoGraphBench makes the problem testable by constructing structurally underdetermined questions where relation-level context breaks the symmetry. We build a biomedical KG of 1.62M triples, 75% of which carry textual evidence or structured metadata, and vary structure and context independently on the same QA instances. Across seven LLMs, adding context to explicit candidate paths raises Medium-level accuracy from 61.35% to 89.56% (+28.20 pp), and the gain persists when the graph is retrieved from the question alone (+14.83 pp). Controls show that the gain depends on relation-matched content, survives evidence-count debiasing, and partially compensates for missing structural support. The results identify relation-level context as the interface signal that restores candidate identifiability beyond topology. Data and code are available at https://huggingface.co/datasets/ImmunoGraph-Bench/ImmunoGraphBench2027",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34946v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34946v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "c3d99e230436"
+    },
+    {
+      "title": "MedRoAM: Improving Rollout Robustness and Intervention Sensitivity in Medical Language World Models",
+      "authors": "Qihuang Zhong, Hao Guan, Dacheng Tao",
+      "abstract": "Medical language world models (LWMs) use large language model (LLM) backbones to predict how a patient's state evolves given the clinical history and an intervention. Despite their promise, medical LWMs remain at an early stage of development, and their limitations are not yet well understood. Through a series of preliminary analyses, we identify two key shortcomings: (1) limited rollout robustness, reflected in a substantial performance drop from teacher-forced to autoregressive simulation, and (2) weak intervention sensitivity, where predictions barely change even when the probing intervention is removed. To address these shortcomings, we propose MedRoAM, which jointly optimizes two simple-yet-effective training objectives: Privileged Self-Distillation (PSD) and Intervention Response Alignment (IRA). PSD uses a frozen teacher conditioned on ground-truth histories to guide a student trained on a mixture of clean and noisy rollout histories, encouraging robustness to accumulated errors while anchoring predictions to the initial model. IRA incorporates pharmacological knowledge to align numerical response estimates across the original intervention, its removal, and a similarly acting substitute. Extensive experiments across several LLM backbones show that MedRoAM improves autoregressive rollout accuracy on in-distribution and out-of-distribution data while largely preserving teacher-forced performance. Evaluations on 14 supervised and 7 held-out intervention-response probing pairs further demonstrate improved intervention sensitivity and pharmacological consistency.",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34548v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34548v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "e7c010552099"
+    },
+    {
+      "title": "ImmuneCoT: Learning Reasoning Immunity via Privileged On-Policy Self-Distillation",
+      "authors": "Ziyan Zhang, Fengnian Yu, Jinxv Chen, Ping Kuang",
+      "abstract": "Chain-of-thought (CoT) reasoning helps large language models (LLMs) solve complex problems, yet unsafe intermediate steps can steer subsequent reasoning toward harmful assistance. We introduce ImmuneCoT, an immune-inspired on-policy self-distillation (OPSD) framework that trains recovery through controlled exposure to corrupted reasoning prefixes. A frozen teacher initialized from the same base model provides two complementary supervision signals: Recognition conditions on the infected prefix to elicit drift-aware correction, whereas Response bypasses that prefix and anchors behavior to the original request. A Base-adjusted product of experts fuses these signals into token-level targets for the student's on-policy continuations, enabling recovery without privileged triggers at inference. Auxiliary benign examples provide self-tolerance training to limit indiscriminate refusal. We evaluate Qwen3-1.7B, Qwen3-4B, and DeepSeek-R1-Distill-Llama-8B on standard safety, over-refusal, and general-capability benchmarks, and assess Qwen3-4B under H-CoT mid-reasoning hijacking. Under H-CoT, ImmuneCoT achieves a safe recovery rate of 55.5% among cases that were safe before injection. On the subset where both ImmuneCoT and STAR-1 were initially safe, ImmuneCoT leads by 26.1 percentage points. On Qwen3-4B, ImmuneCoT also reduces HarmBench attack success from 30.9% to 6.2%, keeps over-refusal below 4% on both benign benchmarks, and limits the maximum observed capability decrease to 0.4 percentage points relative to Base. On the 8B model, MATH and HumanEval scores improve, while IFEval falls by 5.9 percentage points. These findings support learning recovery from corrupted reasoning states and highlight model-specific trade-offs in general capability.",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34353v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34353v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "4a274fad3c7f"
+    },
+    {
+      "title": "LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference",
+      "authors": "Elisabeth Fink",
+      "abstract": "Deploying open-weight large language models on book-length documents, large codebases, and extended reasoning traces is central to modern AI workflows, yet standard Transformer attention scales quadratically in compute and linearly in memory, overwhelming commodity GPUs as inputs grow. Existing linear-time alternatives force a steep trade-off: state-space models require pretraining from scratch, while retrofit methods such as attention distillation or token pruning either demand costly backbone fine-tuning or sacrifice exact factual recall. LinTree bridges this gap with a plug-and-play linearization adapter that converts frozen open-weight models into constant-trunk-cost systems without modifying base parameters. Attached after the first layer, LinTree uses a query-guided hierarchical tree to compress long inputs into a fixed $256$-token prefix, keeping downstream backbone compute constant regardless of context length and supporting split-compute deployments. Phase-synchronized positional indexing and a local copy-pointer mechanism preserve token order and verbatim recall without retraining the trunk. Adapting a frozen 27B model takes $\\sim 2.5$ hours ($1{,}000$ steps) on one 80GB GPU using $8$K-token sequences. Across Gemma-3-27B-IT, Mistral-7B, and Qwen3-14B variants, LinTree extrapolates to $128$K tokens: where full-context baselines exhaust memory or lose retrieval ability, it sustains high needle-in-a-haystack accuracy in under two seconds ($3.6\\times$--$15.1\\times$ faster), matches full-context single-document LongBench quality with lower perplexity, and resolves multi-hop and HashHop chains via iterative routing. Demo: https://huggingface.co/spaces/emfink/LinTreeGemma1B",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.34279v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34279v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "998b622fab53"
+    },
+    {
+      "title": "Intellect-4",
+      "authors": " Prime Intellect Team, Konstantin Ntounas, Mika Senghaas, Daniel Auras, Phi Nguyen...",
+      "abstract": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
+      "date": "2026-12-21",
+      "url": "https://arxiv.org/abs/2612.35428v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.35428v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "c54b343a8cd3"
+    },
     {
       "title": "Artificial Intelligence in Pharmaceutical Sciences: Applications, Scientific Evidence, and Challenges in Clinical and Industrial Implementation",
       "authors": "Ravindra Hanwate, R. M. Kawde, N. S. Khairnar, S. S. Chavan, Sudhir Narwade",
@@ -12,6 +120,18 @@
       "venue": "International Research Journal of Innovation in Science and Technology",
       "direction": "medical",
       "id": "5adb7a7b9c79"
+    },
+    {
+      "title": "Anchoring Meaning, Controlling Linguistic Realization: Healthy-Control Mixing for Wernicke-Associated Transcript Generation",
+      "authors": "Yuming Zhuang, Jingyu Zhang, Lingxi Fan",
+      "abstract": "Controlled pairs of healthy and aphasic responses to the same question are useful for testing clinical NLP tools and building teaching examples in speech-language pathology (SLP), without recording new patients for every scenario. However, making a language model merely sound aphasic is not real control. A model can fake disfluency simply by dropping key facts or drifting off topic. To evaluate both meaning and style separately, we formulate paired conditional control: given one interviewer question, the model generates both a healthy-control (H) response and a Wernicke-labeled (W) response. Under strictly matched LoRA training budgets, we find a counterintuitive result: replacing 20% of W training data with H data (W:H=4:1, the strongest of our three tested ratios) outperforms 100% W-only training on W generation itself. On held-out speakers, Mix 4:1 raises W BERTScore F1 by +.044, paired content preservation by +.038, and condition separation by +.107. It also beats a matched-budget W/W control and replicates across LLaMA 3 8B, Qwen3.5-9B, and Ministral-8B. Blinded SLPs likewise rate Mix 4:1 outputs higher in semantic accuracy, closer to authentic W speech patterns, and lower in potential harm. These findings support semantic anchoring as a working hypothesis, where H and W denote text-only corpus streams rather than personal diagnoses.",
+      "date": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30779v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.30779v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "medical",
+      "id": "c891969019d6"
     },
     {
       "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
@@ -264,6 +384,18 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "edd4ce12e6e7"
+    },
+    {
+      "title": "Looped Virtual Cell",
+      "authors": "Chloe Wang, Xingyu Chen, Adam J. Litterman, Neal G. Ravindra, Benjamin Herken...",
+      "abstract": "Virtual cell perturbation models often collapse a dynamic cellular response into a static endpoint expression profile. We introduce Looped Virtual Cell, instantiated as Looped X-Cell, which turns endpoint prediction into a learned recurrent rollout over genes. Rather than predict all genes in one pass, Looped X-Cell repeatedly ranks unresolved genes, commits selected expression values, carries the partial endpoint state forward, and uses lookahead supervision so stages preview genes that will be committed shortly afterward. A scorer-latent outer loop can then revisit the staged rollout through recurrent latent state without directly feeding predicted expression values back into the input. Across four Replogle-Nadig cellular contexts, Looped X-Cell improves endpoint prediction over a fine-tuned X-Cell model, scGPT, scDFM, and a linear baseline under matched held-out perturbation splits. The learned ranks recover Reactome pathways across Th17, Replogle-Nadig, and Marson. Perturbations with similar rollout ranks also tend to target members of the same CORUM protein complex. Component ablations identify staged global ranking and lookahead supervision as the main drivers of HepG2 endpoint gains, while compute sweeps show that inner-loop resolution improves prediction more consistently than outer-loop recurrence. Together, these results show that learned gene rollout is a structured compute axis for virtual-cell endpoint models and an auditable internal trace for perturbation biology.",
+      "date": "2026-12-16",
+      "url": "https://arxiv.org/abs/2612.33491v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.33491v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "cell",
+      "id": "40646cf889c6"
     },
     {
       "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
@@ -11868,138 +12000,6 @@
       "venue": "Journal of Imaging Informatics in Medicine",
       "direction": "medical",
       "id": "550ce940fb86"
-    },
-    {
-      "title": "Artificial intelligence-driven drug discovery: a deep learning paradigm shift in pharmaceutical research and development",
-      "authors": "Xueyuan Bi, Yangyang Wang, Jihan Wang, Cuicui Liu",
-      "abstract": "Efficient drug discovery is essential to mitigate the high attrition rates and capital-intensive nature of traditional pharmaceutical research. Deep learning (DL) has catalyzed a paradigm shift, offering unprecedented computational capabilities to accelerate this process. This review systematically summarizes advancements in DL methodologies for drug discovery. First, the critical data foundations, Molecular Representation Learning, and core architectures underpinning artificial intelligence (AI)-driven therapeutics are elucidated, with a particular emphasis on the evolution of generative AI frameworks (such as Variational Autoencoders (VAEs), Generative Adversarial Networks (GANs), and diffusion models) for chemical space exploration. Subsequently, diverse DL applications across the discovery pipeline are investigated, encompassing target identification, virtual screening, de novo molecular design, retrosynthetic analysis, absorption, distribution, metabolism, excretion, and toxicity (ADMET) profiling, and drug repurposing. Furthermore, persistent challenges, particularly data scarcity, model opacity, experimental validation bottlenecks, and escalating computational resource requirements, are critically evaluated. To bridge the gap between in silico predictions, chemical synthesis, and biological reality, emerging solutions such as federated learning, causality-aware Explainable AI (XAI), closed-loop autonomous laboratories, and efficiency-oriented algorithmic strategies are explored. Ultimately, this article provides strategic insights into leveraging DL, underscoring its transformative potential in driving next-generation medicinal and therapeutic innovation.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.3389/fphar.2026.1927954",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Pharmacology",
-      "direction": "cell",
-      "id": "0c69095823b7"
-    },
-    {
-      "title": "Toward trustworthy construction safety hazard detection with visual-language models",
-      "authors": "Mina Sadat Orooje, Fulvio Re Cecconi, Gaang Lee, Qipei Mei, Muhammad Adil",
-      "abstract": "The construction industry continues to experience high rates of accidents and fatalities, underscoring the need for proactive and reliable safety management. Accurate hazard identification is essential for effective image-based monitoring and decision support on construction sites. Vision–language models (VLMs) have shown strong potential for interpreting complex visual environments; however, their deployment in safety-critical applications is limited by hallucination, where hazards are inferred without sufficient evidence. To address this limitation, this study proposes a retrieval-augmented hazard detection framework that grounds VLM outputs in visual evidence through image-to-image retrieval of visually similar hazard scenarios and structured domain knowledge within a retrieval-augmented generation (RAG) pipeline. The framework integrates image-to-image retrieval of real-world hazard scenarios, supported by a curated knowledge base of 1,040 annotated construction site images, structured hazard taxonomies, and regulation-aware verification to enforce condition-constrained hazard reasoning before compliance assessment. The proposed approach is evaluated on a separate set of 260 construction site images spanning ten construction-safety hazard categories aligned with OSHA safety domains and the construction-safety literature. At the end-to-end report level, the complete pipeline achieves an F1-score of 0.917 (precision 0.939, recall 0.896) and a hallucination rate of 6.1%, substantially lower than the VLM-only baseline. At the hazard-verification gate, adding taxonomy-constrained reasoning to RAG-1 yields a precision of 0.987 and an F1-score of 0.941, while RAG-1 alone achieves an F1-score of 0.923 with 89.8% retrieval coverage. These results indicate that visual grounding provides the largest reliability gain, with structured condition verification adding further precision and gated regulatory retrieval providing traceable compliance support after hazard confirmation.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.36680/j.itcon.2026.045",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Journal of Information Technology in Construction",
-      "direction": "llm",
-      "id": "6d2d86c6a507"
-    },
-    {
-      "title": "Dancing with AI: how human-AI interaction affects employee task performance",
-      "authors": "Y. Wu, Y. Wu, Ping Li, Yujie Liang",
-      "abstract": "The rapid increase in generative artificial intelligence (Gen AI) products has revolutionised the interaction between humans and artificial intelligence. However, the conceptualisation, measurement, and performance implications of human-AI interaction in the workplace remain underexplored. This study utilised a grounded theory approach to explore the multidimensional construct of human-AI interaction. We then developed a measurement scale for human-AI interaction in the workplace using inductive and deductive methods. Finally, based on self-concept theory, we explored the mechanisms through which human-AI interaction is associated with task performance in the workplace. The results show that (1) human-AI interaction consists of three dimensions: anthropomorphic tool, adaptive trust, and unidirectional emotional connection. (2) The developed scale contained 19 items with good reliability and validity. (3) Human-AI interaction is positively associated with employees’ task performance, and role identity and self-efficacy partially mediate the relationship between human-AI interaction and task performance.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.1057/s41599-026-09043-5",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Humanities and Social Sciences Communications",
-      "direction": "llm",
-      "id": "13bc04e2aca6"
-    },
-    {
-      "title": "A YOLO enhanced deep learning model for efficient and scalable deepfake detection for real-time facial forgery recognition in digital media",
-      "authors": "Abdullah Al Noman, Abdullah Al Afiq, Md. Humayun Kabir, Ahmad, Hassan Jaki, ...",
-      "abstract": "Deep fake technology has significantly advanced the creation of synthetic images and videos, sparking widespread concerns about its potential misuse in spreading misinformation, violating privacy, and enabling identity theft. As these manipulations be-come increasingly sophisticated, the development of reliable detection methods has become a pressing necessity. This research tackles this challenge by proposing a robust deep fake detection pipeline, leveraging a custom dataset created using Roboflow. The dataset is divided into two primary classes: real and fake, with the fake class further categorized into three subtypes based on complexity: easy fake, mid fake, and hard fake. Easy fake images involve basic manipulations that are easily identifiable by the human eye, while mid fake images combine AI-generated and human-generated elements, and hard fake images are entirely AI-generated, posing significant challenges for detection. To ensure authenticity and diversity, real images were collected from personal networks and online repositories. We trained and evaluated four YOLO-based models YOLOv8, YOLOv9, YOLOv10, and YOLOv11 for the detection task. YOLOv8 emerged as the top-performing model, achieving an accuracy of 96.2% in distinguishing between real and fake images. Finally, addressing ethical considerations and developing countermeasures to mitigate the societal impact of deep fakes should remain a priority for future research.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.1007/s10791-026-10477-3",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Discover Computing",
-      "direction": "llm",
-      "id": "188e90d21d2a"
-    },
-    {
-      "title": "Fed-XLM-R: a privacy-preserving federated framework with adapter-scoped differential privacy for mental health triage-level intent classification on resource-constrained edge devices",
-      "authors": "Karthiga M, Emerson Raja Joseph, Subhash Patil, K. Saranya",
-      "abstract": "Introduction Mental health triage-level intent classification in linguistically diverse and resource-constrained clinical environments requires models that simultaneously meet strict patient data privacy regulations, cross-lingual generalization to low-resource languages, and real-time inference on edge hardware. No existing federated NLP system has jointly demonstrated this combination. This work proposes Fed-XLM-R, a unified federated learning framework designed to close that gap. Methods Fed-XLM-R integrates XLM-RoBERTa with lightweight bottleneck adapter layers, adapter-scoped differentially private stochastic gradient descent (DP-SGD), proximal regularization for straggler-robust aggregation (FedProx), and INT8 post-training quantization for edge deployment. Gradient perturbation is confined exclusively to the 0.87% trainable adapter subspace rather than the full 270-million-parameter model. The framework was evaluated in a simulated 10-client federation on a public benchmark, with intent classification trained and evaluated on English data. A cross-lingual diagnostic was additionally run on the XNLI benchmark across five languages (English, Spanish, Hindi, Swahili, Arabic) against an mBERT baseline, and canary phrase memorization analysis was conducted across all 50 federated rounds to assess data extraction risk. Results At the clinically meaningful privacy budget of ε = 1.0 ( δ = 10 −5 , Fed-XLM-R achieves 96% accuracy retention, yielding an overall accuracy of 0.923, F1-score of 0.918, and AUC-ROC of 0.956, within 0.5% of a centralized baseline while providing formal differential privacy guarantees. Canary phrase analysis confirms the DP-SGD mechanism prevents training data extraction. The XLM-R backbone retains strong discriminative capacity in low-resource languages relative to mBERT on the XNLI diagnostic. Adapter-only parameter transmission reduces cumulative communication cost by 40.7-fold at the 85% accuracy threshold, at a per-round volume compatible with standard mobile data networks. INT8 quantization reduces inference latency from 1,974 ms to 523 ms on low-end CPU hardware, a 3.8-fold speedup. Discussion These findings characterize the mechanism's behavior under controlled conditions in a simulated federation rather than demonstrating field deployment. The cross-lingual results support the feasibility of future multilingual extension but do not themselves constitute multilingual intent classification. The three-category label scheme (Anxiety/Depression/Normal) supports triage-level intent routing but has not been validated against standardized clinical instruments; the system is not proposed as a clinical diagnostic or screening tool. Overall, Fed-XLM-R demonstrates that privacy-preserving, communication-efficient, and edge-deployable federated NLP is achievable without substantial accuracy loss, offering a practical pathway toward privacy-compliant mental health triage systems pending real-world and multilingual validation.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.3389/fdgth.2026.1856286",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Digital Health",
-      "direction": "medical",
-      "id": "c0f3f74bc090"
-    },
-    {
-      "title": "Network biology to artificial intelligence: building the next generation of predictive drug discovery",
-      "authors": "Kumar Selvarajoo",
-      "abstract": "Drug discovery remains constrained by high attrition rates, prolonged timelines, and limited ability to translate molecular insights into effective therapies. Although reductionist approaches targeting individual molecules have delivered transformative medicines, successful patient-centric treatment remains a major challenge. Furthermore, increasing evidence demonstrates that therapeutic outcomes emerge from complex, dynamic, and context-dependent biological networks. Systems biology has provided a framework to understand these interactions, yet its predictive capability has been limited by biological complexity, incomplete mechanistic knowledge, and the predominance of associative omics data. Recent advances in artificial intelligence (AI), including machine learning, deep learning, and multimodal foundation models, now offer unprecedented opportunities to integrate increasingly large and heterogeneous biomedical datasets and uncover complex biological relationships. The convergence of AI with systems biology may provide a framework for developing mechanistically informed and testable predictive models that extend beyond target identification toward understanding disease mechanisms, therapeutic responses, and treatment failures. However, mechanistic integration should not be assumed to improve prediction universally. Its value must be evaluated against appropriately matched data-driven models under defined biological conditions. Ultimately, AI-driven systems biology approaches could contribute to the development of dynamic, patient-specific computational representations of biological systems, potentially accelerating precision medicine and transforming drug discovery from empirical experimentation toward predictive, mechanism-guided therapeutic design.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.3389/fimmu.2026.1954008",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Immunology",
-      "direction": "cell",
-      "id": "a3ac64ea1d39"
-    },
-    {
-      "title": "ConvMem: Convolutional Memory for Long-Context Reasoning",
-      "authors": "Hongming Zhang, Zhaozhen Gu, Fengshuo Bai, Ming Hao, Qingyang Zhang...",
-      "abstract": "While Large Language Models (LLMs) have demonstrated impressive capabilities, they often struggle with extremely long contexts due to fixed context limits. To address this, sequential approaches like MemAgent extend the effective context by reading text in segments and iteratively updating a fixed-size memory. However, this sequential paradigm suffers from high latency and requires costly reinforcement learning (RL) training, which can lead to overfitting on specific datasets. To overcome these limitations, we propose ConvMem, a training-free, highly parallelizable framework that reformulates long-context reasoning as a hierarchical convolution. Inspired by CNNs, ConvMem treats an LLM prompted with a specific query as a convolutional kernel. This kernel summarizes text segments hierarchically, shortening the reasoning path from a linear chain into a logarithmic tree. Specifically, ConvMem integrates \\textit{Configurable Strides} and \\textit{Skip Connections} to ensure robust evidence capture and propagation, while employing \\textit{Multi-Kernel Convolution} to decompose complex queries into disentangled semantic channels. This design not only mitigates error accumulation but also enables massive parallelization across both text segments and reasoning threads. Experiments on RULER-HotpotQA and RULER-2WikiMultiHopQA demonstrate that ConvMem outperforms training-free baselines and avoids the risk of overfitting to parametric priors often observed in RL-trained models on out-of-distribution tasks.",
-      "date": "2026-09-09",
-      "url": "https://arxiv.org/abs/2609.10441v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.10441v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "55280fe0e73b"
-    },
-    {
-      "title": "From Symbolic Perception to Logical Deduction: A Framework for Guiding Language Models in Geometric Reasoning",
-      "authors": "Weichen Dai, Rafael Medeiros Cabral, Ziyi Shou, Yan Cao, Xin Shen...",
-      "abstract": "Plane geometry remains a significant challenge in AI, requiring the integration of visual perception and mathematical reasoning. While Large Multimodal Models (LMMs) naturally handle visuo-linguistic inputs, they are often computationally intensive and opaque. We demonstrate that a pure Large Language Model (LLM), when equipped with specialized modules, can rival state-of-the-art LMMs on complex geometry problems. Our framework integrates a Geometric Vision Parser, which translates diagrams into symbolic form, with a Symbolic Solver that performs formal deductions, thereby mitigating hallucinations and promoting interpretable reasoning. To enable rigorous evaluation, we curate a benchmark of challenging problems from the 2025 Chinese Zhongkao examinations, ensuring data novelty and testing deeper deductive skills. Experiments demonstrate that our approach achieves performance comparable to Gemini 2.5 Pro while delivering clearer, human-like solutions.",
-      "date": "2026-09-09",
-      "url": "https://arxiv.org/abs/2609.10335v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.10335v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "b6cf3574e450"
-    },
-    {
-      "title": "LiteRAG: Cost-Efficient Graph-Based Retrieval-Augmented Generation",
-      "authors": "Daniel Alejandro Coll Tejeda, Pedro García López, Daniel Barcelona-Pons",
-      "abstract": "Graph-based retrieval can improve multi-hop question answering, but existing approaches often incur high query-time costs and produce diffuse, oversized contexts that reduce generation efficiency. We present LiteRAG, a graph-based retrieval method that replaces expensive retrieval-time LLM control with query-conditioned algorithmic exploration and reasoning-chain context construction. On DistComp, a benchmark for multi-hop retrieval over distributed-systems papers, LiteRAG attains the highest overall quality among the evaluated methods (0.798) while reducing per-query latency by over 100$\\times$ and cost by over 99% relative to GraphRAG Global and DRIFT. On UltraDomain, it matches LinearRAG on overall quality while using about 14$\\times$ fewer tokens. An ablation study indicates that LiteRAG's query-adaptive thresholding and community-aware hub penalization are the main drivers of its token-efficiency gains.",
-      "date": "2026-09-09",
-      "url": "https://arxiv.org/abs/2609.10239v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.10239v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "704bd229a498"
-    },
-    {
-      "title": "$Φ$-Bench: Can Large Language Models Engineer the Infrastructure That Powers Them?",
-      "authors": "Leilei Ding, Shumin Wang, Yuting Huang, Fanqi Wan, Yinmin Zhang...",
-      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities in reasoning and code generation, raising the prospect that they could assist in developing and optimizing the very infrastructure that powers them. However, existing benchmarks mainly focus on isolated kernels, predefined operators, or pre-specified optimization targets, and therefore fail to evaluate the ability of LLMs to perform open-ended, long-horizon LLM infrastructure engineering. To address this gap, we present $Φ$-Bench, a benchmark for systematically evaluating LLMs on engineering the LLM infrastructure stack. Derived from optimization problems studied in frontier research and grounded in real-world code repositories, $Φ$-Bench provides broad coverage of the LLM infrastructure stack and spans tasks of varying complexity, ranging from localized kernel-level function completion to long-horizon implementation and end-to-end system optimization. Extensive experiments on frontier LLMs reveal their current capabilities and limitations in engineering complex LLM infrastructure, offering insights into the challenges that remain on the path toward autonomous optimization of future AI infrastructure.",
-      "date": "2026-09-09",
-      "url": "https://arxiv.org/abs/2609.10226v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.10226v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "767bfeb4dbc1"
-    },
-    {
-      "title": "Active Adaptation, Not Static Defense: Temporal Dynamics of Preventative Steering in Adversarial Fine-Tuning",
-      "authors": "Jing Guan, Yachao Yang, Zhaoliang Liu, Yuyao Zhang, Fanyu Meng...",
-      "abstract": "Large language models remain fragile against malicious fine-tuning, motivating training-time defenses against harmful persona drift. Preventative Steering injects undesirable-trait persona vectors during fine-tuning and removes them at evaluation time, yet the mechanism behind its lasting protection remains unclear. Analyzing its temporal optimization dynamics, we find that the defense emerges from an early compensatory adaptation phase followed by a steady-state phase where the corrective signal decays; in parameter space, attention output projections emerge as the dominant residual-write route for defensive updates. Through Intervention Delta Preservation (IDP) and IDP Continuation experiments, we further show that preserving or reinjecting the weight offset fails to maintain protection, indicating that preventative steering relies on active adaptation rather than a static defense. Motivated by this finding, we propose Progressive Intensity Scheduling (PIS), which starts with a moderate injection strength and increases it after static-strength alignment begins to decay. Across the evaluated Qwen2.5 and Gemma-3 models, PIS improves safety robustness over static-strength steering while reducing harmful trait expression.",
-      "date": "2026-09-09",
-      "url": "https://arxiv.org/abs/2609.10142v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.10142v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "363be26feac2"
     }
   ]
 }
