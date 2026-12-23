@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-22 23:40",
+  "last_updated": "2026-12-23 23:40",
   "papers": [
+    {
+      "title": "An optimized CNN-GWO-CRF framework for accurate Biomedical Named Entity Recognition",
+      "authors": "B. Judy Flavia, Varshavardhini S., Preetha Pandu, C. Vijayalakshmi, Milica Djurić Jovičić, ...",
+      "abstract": "Introduction Biomedical Named Entity Recognition (BNER) is an important step to extract structured information from a large and growing biomedical literature. The traditional machine learning methods are mainly engineered by manually extracting features, and this is time-consuming and difficult to fully capture the hidden context relationships. Deep learning (DL) models are effective but still face challenges with domain-specific semantic relationships and optimal parameters. In order to overcome such drawbacks, this paper presents a proposed hybrid deep learning system to strengthen the feature extraction process and to boost the entity recognition precision of biomedical texts. Methods The proposed model has a Conditional Random Field (CRF) layer, Convolutional Neural Networks (CNN) and Grey Wolf Optimization (GWO). CNN component is utilized to get features of biomedical text automatically, which are discriminative. Meanwhile, GWO optimizes CNN architectural hyperparameters like filter counts, kernel sizes, and dropout rates. This automated tuning prevents local minima, ensuring global optimization and superior model stability. Lastly, a CRF layer is added to model the sequential dependency between the labels of entities, and finally, a correct structured prediction can be obtained. The model is evaluated using benchmark biomedical datasets like Joint Workshop on Natural Language Processing in Biomedicine and its Applications (JNLPBA), National Center for Biotechnology Information (NCBI) and BioCreative II Gene Mention (BC2GM). Results The model was tested using the assistance of the JNLPBA corpus, NCBI and BC2GM datasets. The model obtained an accuracy of 98.45% for JNLPBA, 98.25% for NCBI and 98.03% for BC2GM datasets. Reached a precision of 98.17% for JNLPBA, 98% for NCBI, and 97.53% for BC2GM datasets as well. Discussion The experimental results demonstrate the effectiveness of the proposed CNN-GWO-CRF model in representing the features and labeling the sequences in biomedical entity recognition compared to other models. The optimization technique combined with DL creates better generalization and stability of the model on various datasets. This framework is promising for biomedical text mining applications that can be scaled up and provide a robust and efficient tool for extracting meaningful information from complex biomedical corpora.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.3389/frai.2026.1944535",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Frontiers in Artificial Intelligence",
+      "direction": "medical",
+      "id": "dd63085ae275"
+    },
+    {
+      "title": "Publication patterns and evolving themes in research on artificial intelligence for pharmacovigilance: bibliometric analysis and latent dirichlet allocation topic modeling",
+      "authors": "Haoning Guo, Silin Wu, Lisha Cao, Shuying Yuan, Xueli Tang, ...",
+      "abstract": "Background Adverse drug reactions remain a major public health burden. Artificial intelligence (AI) is increasingly used to expand pharmacovigilance capacity, yet the field’s longitudinal knowledge structure and emerging themes remain incompletely mapped. We aimed to characterize its global development, collaboration patterns, intellectual foundations, and thematic evolution. Methods We searched the Web of Science Core Collection (WoSCC) through 25 March 2026 and selected English-language articles and reviews. PubMed search was completed on the same day for cross-database coverage assessment and augmented sensitivity analysis. Bibliometric analysis and science mapping were performed on the final WoSCC corpus using bibliometrix v4.0.0 and VOSviewer v1.6.20. Latent Dirichlet allocation topic modeling was applied to abstracts; candidate models were compared across 36 hyperparameter combinations, and topic-level temporal tests were adjusted for false discovery rate. Topic trends were reassessed after adding eligible PubMed-only records. Results The final corpus comprised 1,244 publications (1992–2026, with 2026 coverage through 25 March), involving 497 journals, 80 contributing countries, 1,526 institutions, and 5,622 authors. The U.S. and its affiliated institutions led the field in both publication outputs and citations. Output accelerated after 2015. The compound annual growth rate over the complete calendar years 1992–2025 was 18.33%. Science mapping showed a set of highly connected national and institutional hubs, several less-connected author groups, and a multidisciplinary knowledge base within this field. After Benjamini-Hochberg correction across 15 topic-specific tests, Topic 3 (causality-aware risk prediction), 5 (workflow-oriented decision support), and 11 (explainable risk prediction) retained evidence of increasing relative prevalence (q-values of 0.0285, 1.389 × 10 −4, and 0.0013, respectively). PubMed retrieved 1,387 records, including 1,158 matched with 1,283 WoSCC candidates (90.26%) and 72 eligible PubMed-only records. All three topic trends remained significant after augmentation (q = 0.0323, 0.0005, and 0.0249, respectively). Conclusion This bibliometric analysis provides a comprehensive overview of literature trends, development status, and recent research hotspots in AI-driven pharmacovigilance research, hoping to offer valuable insights for future studies.",
+      "date": "2026-12-22",
+      "url": "https://doi.org/10.3389/fphar.2026.2026668",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Frontiers in Pharmacology",
+      "direction": "medical",
+      "id": "57b4ed20ffe0"
+    },
+    {
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "authors": "Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo Li, Xiaona Zhou...",
+      "abstract": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop PurpAgent 27B by applying mutual supervised fine-tuning on synthesized coding and security-review trajectories, equipping a single model to perform both agent roles natively. On SusVibes, PurpAgent Harness improves the joint functional and security pass rate (SecPass) by 2.15-14.52 percentage points over mini-SWE-agent across seven LLM backends, while maintaining or improving the functional pass rate (FuncPass) in general. Within the same harness, PurpAgent 27B achieves 36.56% FuncPass and 17.74% SecPass, improving over its base model by 11.29 and 6.99 percentage points, respectively, and leading open-source models of comparable size on both metrics. Third-party red-teaming further shows that PurpAgent Harness increases the proportion of Secure Apps from 35.0% to 55.0% with PurpAgent 27B, demonstrating improved robustness against adaptive exploitation attempts.",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37651v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37651v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "ba002389dd9e"
+    },
+    {
+      "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
+      "authors": "Ryan Faulkner, Stanisław Szufa, Dan Hoyer, Terry Jingchen Zhang, Roland Bouffanais...",
+      "abstract": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw on a rich persona modeling dataset, a range of relevant sociopolitical topics, and prevalent legislative procedure to generate social policy through deliberation. Voting agents then rank their preferred policy to determine how electoral systems can satisfy group preference. Detailed empirical analysis reveals that pluralistic alignment in multi-agent LLMs on important sociopolitical issues is best achieved through proportional electoral representation, reflecting outcomes among multi-party systems in human society.",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37618v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37618v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "59891065f102"
+    },
+    {
+      "title": "LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model",
+      "authors": "Yurou Liu, Mingyang Li, Kun Fu, Yunzhi Yao, Yong He...",
+      "abstract": "In LOGOS v1, we introduced an autoregressive scientific modeling paradigm based on a unified scientific grammar, achieving cross-domain generation within a shared discrete space and taking a pioneering step toward general-purpose scientific foundation models. Continuing this paradigm, we present LOGOS v1.5, extending purely scientific-language generation into a unified scientific foundation model that deeply integrates scientific and natural languages, while incorporating DNA and RNA modalities upstream to span an interdisciplinary spectrum from genetic information transfer and biomacromolecular interactions to chemical reactions and crystalline materials. Organized around cross-language integration and native single-language modeling, LOGOS v1.5 establishes a unified training strategy through structured coupling and systematic empirical studies, advancing scientific language beyond a static representation carrier into an explicit reasoning medium that connects natural-language intent with precise scientific problem solving. Across three complementary dimensions---scientific language, natural-language scientific, and general language tasks, LOGOS v1.5 achieves comprehensive gains over LOGOS v1 on native scientific benchmarks and substantially outperforms general-purpose large language model (LLM) baselines on natural-language scientific tasks, while reliably preserving its base model's general linguistic and reasoning capabilities. These results demonstrate that deep native scientific modeling, natural-language scientific interaction, and strong general intelligence can coexist within a single autoregressive framework, offering an empirical pathway toward closely integrating scientific foundation models with LLMs and advancing general scientific intelligence.",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37338v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37338v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "e847fc8d50f1"
+    },
+    {
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "authors": "Shiyu Ni, Minghao Tang, Sunhao Dai, Jiafeng Guo, Keping Bi",
+      "abstract": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to increase reasoning computation without generating more intermediate tokens. However, how such computation affects self-assessment remains largely unexplored. We systematically investigate self-assessment in looped LLMs and compare the effects of increasing recurrent depth and explicit reasoning effort. Our experiments across six knowledge-intensive and reasoning-intensive benchmarks reveal four main findings. (1) The looped LLM still remains overconfident, typically more so after answering. (2) More recurrent computation improves accuracy and reduces confidence primarily in incorrect responses. This generally improves confidence calibration and discrimination. (3) In contrast, extending explicit reasoning can raise confidence in both correct and incorrect responses, limiting its benefits for self-assessment. (4) Allocating extra compute to recurrence is generally more cost-effective than extending explicit reasoning.",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36998v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36998v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "d9de3a412ef9"
+    },
+    {
+      "title": "RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech",
+      "authors": "Seungbeom Kim, Junwon Moon, Hoseong Ahn, Yoonji Park, Kyuhong Shim",
+      "abstract": "Speculative decoding (SD) accelerates autoregressive inference by verifying multiple tokens proposed by a lightweight draft model, but strict verification yields low acceptance rates in LLM-based text-to-speech (TTS), limiting the achievable speedup. Existing SD relaxation methods increase draft-token acceptance but may cause the output distribution to deviate substantially from the target distribution, degrading generation quality. We propose RAPID, which formulates relaxed SD as a KL-constrained acceptance-maximization problem and derives the optimal acceptance criterion within a KL divergence budget. We further train the draft model through distillation on target-generated trajectories to align the model under inference-time contexts. Experiments show that RAPID achieves up to 1.96x speedup over target-only inference and a better speed-quality trade-off than prior relaxation methods. We release our code for the research community at https://github.com/slpr-lab/RAPID.",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36890v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36890v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "ff39f768de41"
+    },
+    {
+      "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+      "authors": "Alexander Weers, Daniel Rueckert, Martin J. Menten",
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious context and answer syntax rather than reasoning progress alone. We introduce the correct-incorrect prefix score (CIPS), which uses the likelihood of plausible incorrect answers from the same rollout group as a control for these effects. A prefix counts as progress only if it raises the likelihood of correct answers relative to incorrect ones. We show that CIPS is robust to spurious prefix content, retains the prompt-difficulty information of the group-mean baseline, and additionally distinguishes rollouts within a group and along the reasoning trace. Used as a prefix-dependent baseline in place of the group mean, CIPS requires neither a learned reward model nor additional rollouts. For many model scales, two model families, and multiple reasoning tasks, CIPS consistently outperforms outcome-only training and prior dense-credit methods. Additionally, with essentially unchanged step time, it reaches the final performance of Dr. GRPO with about 25% shorter training time. The code is available at https://github.com/aweers/cips.",
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.36549v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.36549v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "aa7037d1a986"
+    },
     {
       "title": "A Research Prototype for Closed-Loop Generative Design of Customized Foot Orthoses via Semantic-Physics Alignment",
       "authors": "Rui Wang, Byungwon Min, Liu S",
@@ -11904,102 +12000,6 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "4eb870db9dfd"
-    },
-    {
-      "title": "A Training-Free, Alignment-Free Approach to Corporate Intelligence: Application to SEC Filings",
-      "authors": "Jean-François Delpech",
-      "abstract": "High-dimensional dense text embeddings and large language models face real obstacles in financial-disclosure analysis: context-window limits, hallucination risk, high computational cost, and the arbitrary rotation of vector spaces across independently trained models. We present a training-free, alignment-free framework for corporate intelligence built on deterministic sparse seed vectors. Hashing word strings into a fixed high-dimensional basis places all documents and all temporal epochs in a common coordinate system by construction, removing any need for training or alignment. Accumulating these seed vectors across sentence contexts yields corpus-specific semantic signatures that compose linearly, supporting sub-second document comparison, issuer fingerprinting, tracking of how an issuer's vocabulary shifts between filings, and thematic sentence extraction, all on ordinary CPU hardware. Demonstrating the approach on a multi-year corpus of SEC filings (10-K, 10-Q, 8-K), we show how material corporate events, among them Boeing's 737 MAX crisis, Intel's supply-chain disruptions, and Bunge's acquisition of Viterra, emerge as distinct, interpretable semantic profiles, each traceable to the exact source sentences that produced it, with no domain-specific training and no LLM inference.",
-      "date": "2026-09-10",
-      "url": "https://arxiv.org/abs/2609.11620v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.11620v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "511330cd6cb9"
-    },
-    {
-      "title": "SEAR: Segment-Evidence-Aware Routing for Weak-to-Strong Multilingual Speech MCQ",
-      "authors": "Huy Hoang Le, Long-Bao Nguyen, Minh Tri Dao",
-      "abstract": "This paper describes our system for Task~2 of the second Multilingual Conversational Speech Language Model (MLC-SLM) Challenge. We adapt Qwen3-Omni-30B-A3B-Instruct with a segment-evidence-aware data and post-training pipeline. A language model converts timestamped ASR into coherent event spans, which are expanded by a boundary margin and cropped from the original recording. We then synthesize complementary semantic MCQs with Qwen3.6-27B and acoustic MCQs with Gemini~3.1 Flash-Lite, followed by structural, grounding, answer-consistency, and target-model trainability checks, yielding 359,825 verified MCQs across 21 language and accent variants. A text-only probe partitions the data into weak, text-answerable items used for supervised fine-tuning and strong, audio-dependent items used for reinforcement learning with Group Sequence Policy Optimization (GSPO), stabilized by debiased advantages, sequence-level importance correction, and dynamic filtering. Our system obtains 90.92% accuracy on the final official evaluation set.",
-      "date": "2026-09-10",
-      "url": "https://arxiv.org/abs/2609.11355v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.11355v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "32c3c76275bf"
-    },
-    {
-      "title": "A hybrid method for navigating in dynamic warehouse environments using recurrent neural networks and probabilistic roadmaps",
-      "authors": "Marek Hering, Krystian Jandy, Paweł Weichbroth",
-      "abstract": "Efficient navigation in dynamic warehouse environments is critical for maintaining productivity and safety within crowded spaces with numerous moving agents. This study addresses the challenge of managing agent movements and ensuring smooth operations by implementing a novel hybrid navigation system that integrates trajectory prediction with collision-aware path planning in response to dynamic agent movements. The system developed in this study introduces a novel approach to navigation by analyzing agent movements through a three-dimensional, spatial–temporal Probabilistic Roadmap graph. It employs a lightweight, custom artificial neural network model that utilizes Long Short-Term Memory and convolutional layers to predict agent trajectories in real time. A unique transformation of location data into relative angle changes, rather than absolute angles, was introduced, yielding improved prediction accuracy. This approach was validated through its application in Warehouse Management Systems, supporting picking-path planning in both simulated and real-world scenarios. The trajectory prediction model achieved an Average Displacement Error of 0.67 m and a Final Displacement Error of 1.01 m in a live setting, with an inference time of less than 1 millisecond. In addition, the proof-of-concept evaluation shows how predicted agent movements can be incorporated into collision-aware path planning. Considering the low computational cost of the trajectory prediction model and the obtained evaluation results, the study provides a viable framework for integrating trajectory prediction with dynamic path planning in warehouse environments.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.1016/j.jii.2026.101200",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Journal of Industrial Information Integration",
-      "direction": "llm",
-      "id": "6c0001378a88"
-    },
-    {
-      "title": "Smart crop recommendation: fusing nutrient and climate data with Krill Herd Optimization and explainable AI",
-      "authors": "P. Latha, P. Kumaresan",
-      "abstract": "Crop recommendation is a vital part of precision agriculture as it helps farmers choose appropriate crops according to the nutrient profile and environmental conditions. This paper presents a crop recommendation framework in which Multi-Layer Perceptron (MLP), XGBoost, and Tab Transformer are first evaluated as baseline prediction models, followed by the proposed Krill Herd Optimization (KHO)-based explainable framework integrated with Explainable Artificial Intelligence (XAI). These eleven parameters are created based on agronomic and environmental aspects, namely: Nitrogen, Phosphorus, Potassium, Copper, Iron, Magnesium, Sulphur, Temperature, Rainfall, pH and Humidity. For better model transparency and to aid informed decision-making, model explanations with SHAP (SHapley Additive Explanations) and LIME (Local Interpretable Model-Agnostic Explanations) are used to identify feature contributions to crop predictions both locally and globally. The experimental results showed that Tab Transformer significantly outperformed the other models, with an accuracy of 0.99, precision of 0.98, recall of 0.99 and F1-score of 0.98. The proposed framework further incorporates Krill Herd Optimization (KHO) to generate optimized nutrient and climate profiles, while Genetic Algorithm (GA), Particle Swarm Optimization (PSO), and Simulated Annealing (SA) are used for comparative evaluation of optimization performance. By combining explainable AI with optimization methods, the framework improves crop suitability prediction and provides transparent insights into the factors influencing crop recommendations, ensuring reliable decision support for practical farming applications. The proposed framework supports precision agriculture by enabling data-driven crop selection, reducing unnecessary fertilizer usage, optimizing crop productivity, and promoting sustainable farming practices.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.3389/frai.2026.1910196",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Artificial Intelligence",
-      "direction": "llm",
-      "id": "875690df69f2"
-    },
-    {
-      "title": "Can Large Language Models (LLMs) be Trusted for Power Analysis? An Empirical Evaluation",
-      "authors": "Hajung Kim, Jia Qi, Zhe Feng, Xiaoya Zhang, Yuting Han, ...",
-      "abstract": "Power analysis is critical for assuring rigor and validity of quantitative research yet remains underutilized due to technical challenges associated with specialized software. At the same time, large language models (LLMs) are being rapidly integrated into research practice, raising interest in their potential to assist statistical and research design tasks. However, despite their widespread adoption, the reliability of LLMs in supporting statistically rigorous procedures has not been systematically evaluated, posing risks for unexamined or overly optimistic use. To address this gap, we evaluated four widely used LLMs—ChatGPT (GPT-3.5, GPT-4, GPT-4o) and Llama 3.2—across two experiments. Experiment 1 examined whether LLMs could calculate required sample sizes for common statistical tests (two-sample t-test, one-way ANOVA, and χ² goodness-of-fit test) under different prompting strategies, including direct calculation versus R/Python code generation. Experiment 2 assessed models’ ability to identify missing input parameters necessary for power analysis, which is a task that requires methodological understanding. Results revealed that GPT-4 and GPT-4o performed well when generating R code for sample size estimation, but struggled with direct numerical calculation. Furthermore, while LLMs were able to detect missing information, their reliability varied by statistical context. Findings suggest that while LLMs may offer support in structuring and initiating power analysis, they cannot substitute for expert judgment. Overall, the study underscores the importance of critically evaluating LLM performance in statistically demanding tasks. Responsible integration of LLM requires critical oversight, cross-verification, and methodological evaluation.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.35566/jbds/jikim",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Journal of Behavioral Data Science",
-      "direction": "medical",
-      "id": "81ef1ab84c60"
-    },
-    {
-      "title": "LLM-powered socially assistive robot-delivered cognitive behavioral therapy exercises: an exploratory study with university students",
-      "authors": "Mina Kian, Mingyu Zong, Katrin Fischer, Abhyuday Singh, Anna-Maria Velentza, ...",
-      "abstract": "Mental health is a significant healthcare challenge, and cognitive behavioral therapy (CBT) is a widely used therapeutic method for treating anxiety and depression. However, traditional CBT often requires access to trained clinicians and can be cost-prohibitive or logistically difficult for many individuals. To address these barriers, we developed a low-cost socially assistive robot (SAR) that uses a large language model (LLM) to guide the user through interactive at-home CBT exercises. In this exploratory study, 38 university students completed CBT exercises across a 15-day period using one of three modalities: with a robot (using an LLM for dialogue), a chatbot (using the same LLM for dialogue), or traditional CBT worksheets. We measured weekly therapeutic outcomes, changes in pre-/post-session anxiety measures, and adherence to completing CBT exercises. Our findings indicate that self-reported general psychological distress significantly decreased over the study period in the robot and worksheet conditions but not in the chatbot condition. Additionally, the SAR enabled significant single-session improvements on more days than the other two conditions combined. Mixed-effects modeling further An analysis with a mixed-effects model also suggested that the robot and chatbot conditions better reduced post-session anxiety for those with elevated levels of anxiety. Our findings suggest that SAR-guided, LLM-powered CBT may be an effective method for supporting therapeutic progress and decreasing user anxiety immediately after completing the CBT exercise. The findings underscore the potential for combining AI-driven personalization with socially assistive robotics to create accessible, scalable, and engaging mental health interventions.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.3389/frobt.2026.1802622",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Robotics and AI",
-      "direction": "medical",
-      "id": "adacc0b64878"
-    },
-    {
-      "title": "Between the Algorithm’s Recommendation and the Individual’s Will: Two Practical Case Studies on AI in Healthcare and Elder Care",
-      "authors": "Martyna",
-      "abstract": "This article reworks the discussion on artificial intelligence in healthcare and elder care from a predominantly conceptual debate into a case-oriented legal and bioethical analysis. Its central claim is that the most important practical risks do not arise where an AI system formally replaces the human decision-maker, but where it quietly restructures the conditions under which patients, professionals, relatives and care institutions act. The article therefore analyses two model case studies grounded in real and recurring patterns of practice: first, the refusal of life-sustaining treatment in the presence of an algorithmic recommendation for escalation of therapy; second, the gradual intensification of AI-supported home monitoring of an older person in the name of safety. In both cases, the decisive issue is not whether the technology is technically accurate, but whether legal and administrative arrangements preserve meaningful autonomy, contestability, proportionality and responsibility. The argument proceeds by connecting practical case analysis with medical-law principles concerning competent refusal, informed consent, dignity, privacy and the continuing relevance of the dignity of risk. The article concludes that a rights-sensitive use of AI requires procedural safeguards embedded in institutional design: functional transparency, documented dialogue, renewable consent, protected deviation from automated outputs, and accessible routes of contestation.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.61823/dpia.2026.2.562",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Dyskurs Prawniczy i Administracyjny.",
-      "direction": "medical",
-      "id": "8965aba59b98"
-    },
-    {
-      "title": "DINOv2-Pretrained Vision Transformers for Stroke and Heart Failure Detection from Chest X-rays with Limited Labeled Data",
-      "authors": "M.-L. Tsai, Jalu Veda, Jenq‐Shiou Leu, Chia‐Ti Tsai",
-      "abstract": "Cardiovascular and cerebrovascular diseases are leading causes of death worldwide, motivating scalable, noninvasive screening approaches. Chest X-rays (CXRs) are widely available, but current deep learning methods rely on large labeled datasets that are costly to obtain in clinical practice. We propose a three-stage framework that combines DINOv2 self-supervised learning with vision transformers (ViTs) to detect stroke and heart failure from CXRs under limited labeled data. A ViT-Small/14 backbone is first initialized with DINOv2 weights pretrained on LVD-142M dataset and then further adapted by self-supervised pretraining on 5368 unlabeled CXRs from the UCSD dataset, with the bottom 8 transformer blocks frozen to preserve general visual representations during domain adaptation. Model evaluation is performed via frozen-backbone linear probing on 2000 labeled images per task from the NTUH-iMD database. Ablation experiments confirm that each pretraining stage contributes measurable gains under linear probing. Benchmarked against five SSL baselines spanning general domain and medical domain pretraining under an identical evaluation protocol, our stroke model achieves 89.60 ± 1.39% accuracy and 89.55 ± 1.40% F1-score, outperforming all baselines including RAD-DINO, which uses nearly four times the parameters. Our heart failure model achieves 92.52 ± 1.57% accuracy, surpassing GLoRIA, CheXzero, and RAD-DINO. We further show that negative class composition critically affects performance and that normal CXR proportion should be interpreted in light of its effect on task difficulty. Attention visualizations confirm that both models focus on anatomically meaningful cardiac and pulmonary regions, supporting the clinical interpretability of the proposed framework.",
-      "date": "2026-09-09",
-      "url": "https://doi.org/10.1007/s10278-026-02133-5",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Journal of Imaging Informatics in Medicine",
-      "direction": "medical",
-      "id": "550ce940fb86"
     }
   ]
 }
