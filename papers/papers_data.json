@@ -1,6 +1,78 @@
 {
-  "last_updated": "2026-12-24 23:21",
+  "last_updated": "2026-12-25 23:19",
   "papers": [
+    {
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "authors": "Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu, Weihao Yu...",
+      "abstract": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41332v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41332v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "278e02a7a896"
+    },
+    {
+      "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+      "authors": "Yuqi Chen, Sixuan Li, Qinglin He, Xueai Li, Henry Hengyuan Zhao...",
+      "abstract": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking 10,000 information cascades to a network of 22.1 million accounts. Joint fine-tuning outperforms single-scale training at all three scales. Under individual inference, our trained model, SocietyFold-4B, reduces mean absolute error (MAE) in next-generation share counts by 29.4% relative to the best zero-shot result among nine general-purpose LLMs. Across all 11 topics and five language groups, SocietyFold achieves lower prediction error than two efficient simulation baselines using the same model. By switching from individual to adaptive inference, we reduce MAE in final cascade size by 61% and token consumption by 93.4%.",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41259v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41259v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "3b838c1acb0a"
+    },
+    {
+      "title": "FactorLLM1.0 Technical Report",
+      "authors": "Yuehan Jin, Ziyang Xu, Kaiqi Zhong, Xiyuan Zhang, Gaochen Wu...",
+      "abstract": "We introduce FactorLLM1.0, an effort to build a high-performing large language model for the specialized task of quantitative factor mining. We construct diverse reasoning-oriented training data from three complementary sources: financial research reports, public factor libraries with operator documentation, and backtest-screened distillation from strong language models. We use supervised fine-tuning (SFT) to adapt Qwen3.8-27B. To evaluate both factor-mining knowledge and the quality of generated factors, we present FactorLLM-Benchmark, built from our data and our Alpha-Kernel backtesting engine. The benchmark measures basic knowledge, answer completeness and explainability, and factor performance under full, incremental, and standalone evaluation. Small-data experiments show that several 200-example variants improve over the base model on important benchmark dimensions, although the strongest API model remains ahead on the reported aggregate metrics. These results motivate broader controlled experiments on data composition and post-training. We release the fine-tuned model weights and FactorLLM-Benchmark.",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41077v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41077v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "0ff827536f03"
+    },
+    {
+      "title": "Nesterov Policy Optimization",
+      "authors": "Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, Daixuan Cheng...",
+      "abstract": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.41057v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41057v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "10e3f6346bad"
+    },
+    {
+      "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+      "authors": "Guilong Li, Qionghua Liao, Yihong Tang, Junlin He, Binyu Yang...",
+      "abstract": "Even with recent advances in reasoning capabilities, large language models (LLMs) often exhibit greedy behavior when faced with the exploration$\\unicode{x2013}$exploitation (EE) dilemma, prematurely committing to the option with the highest estimated value despite substantial remaining uncertainty. To investigate the underlying mechanisms, we adapt a computational model to quantify LLM choice behavior across three bandit settings with human reference. Across ten LLMs, we find that markedly greater sensitivity to value is what most distinguishes LLMs from humans, who engage in exploration more frequently. Moreover, native reasoning (i.e., Thinking mode) is generally found to give rise to or exacerbate this difference, suggesting that humans and LLMs differ substantially in their cognitive and decision-making processes. We therefore conduct further analysis of reasoning traces, revealing that LLMs frequently translate value comparisons directly into choices. This ``value-to-action'' shortcut suggests insufficient engagement in metacognition$\\unicode{x2014}$evaluating the reliability of one's own judgments and regulating the extent to which they guide choice$\\unicode{x2014}$which has been linked to exploration in humans. Motivated by this finding, we introduce lightweight prompts to scaffold metacognitive monitoring (e.g., assessing confidence) and control within LLMs' own reasoning. Experiments show that these prompts trigger metacognitive processes and systematically reshape LLMs' EE behavior. Specifically, LLMs engage in early uncertainty-directed exploration and adaptively shift to better-informed exploitation as uncertainty declines and the potential gains from further exploration diminish. This adaptive strategy persists in the tested four- and five-arm tasks and, over these longer horizons, yields substantial gains in optimal-arm selection rates and cumulative reward.",
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40806v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40806v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "79a1a8151ea9"
+    },
+    {
+      "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+      "authors": "Yuezhang Peng, Hao-Xiang Xu, Yuxin Liu, Yunchong Xiao, Jiajun He...",
+      "abstract": "Large language models have advanced automatic speech recognition (ASR), improving multilingual and dialectal recognition and contextual understanding. However, despite accurately transcribing most of an utterance, ASR systems still struggle with emerging and long-tail entities owing to static parametric knowledge and limited coverage of prebuilt hotword retrieval resources. This paper introduces Search-Augmented Agentic ASR (Search-ASR), which trains speech agents to autonomously query Web search engines using acoustic cues and utterance context, retrieve candidate names and semantic information, and combine this evidence with the audio to produce transcriptions. We further develop a multi-stage post-training framework and a multi-agent data synthesis system that establish search capabilities through supervised finetuning and reinforcement learning while reducing redundant searches and unnecessary rewriting. Experiments on English and Chinese entity-focused ASR benchmarks show that Search-ASR outperforms all evaluated open-source baselines and remains competitive with evaluated closed-source systems. Compared with its initialization model, Qwen3-Omni, Search-ASR reduces English word error rate and Chinese character error rate by 53.1% and 25.5%, while improving entity recall in both languages.",
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38649v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.38649v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "eab1363bde4b"
+    },
     {
       "title": "Population-Level Profiling of DSM-5 Depressive Symptom Language Among Twitter Users with Self-Reported ADHD or ASD: Exploratory Study Using Natural Language Processing and Statistical Analysis",
       "authors": "Muhammad Rizwan, David Nabergoj, Jure Demšar",
@@ -11928,78 +12000,6 @@
       "venue": "Scientific Reports",
       "direction": "medical",
       "id": "7c72ea3b1d83"
-    },
-    {
-      "title": "A tiered deep learning and symbolic reasoning framework for safe, explainable disease diagnosis",
-      "authors": "Abdulrahman Khaled Ali Odhaib, Rana Zaki Ali Abdulrahman Al-Maflehi, Niayesh Gharaei, Cemal Gemci",
-      "abstract": "This study introduces a modular, AI-powered disease diagnosis system that combines deep learning, neuro-symbolic reasoning, and structured automation to support early, scalable, and explainable clinical decision-making. Built upon the large-scale DDXPlus dataset, the system processes over one million patient records into standardized, multi-hot encoded vectors representing binary symptoms, normalized age, and sex, and addresses overlapping symptom profiles by stratifying diseases into three tiers—high, medium, and low symptom-overlap tiers—using Jaccard similarity. High-overlap tiers contain fewer but more symptomatically similar diseases; low-overlap tiers contain more diseases with distinct profiles. The core diagnostic model is a residual multilayer perceptron (MLP), trained separately for each tier with transfer learning, class weighting, label smoothing, and tier-specific loss masking to improve generalization and mitigate class imbalance, while a post-inference neuro-symbolic safety layer enforces ICD-10-aligned clinical rules, blocking unsafe or incomplete predictions and triggering context-sensitive follow-up questions when needed. The system is deployed via a FastAPI backend and orchestrated with an n8n-based automation pipeline, where a large language model (LLM) acts solely as a routing agent to ensure deterministic and auditable logic flows, enabling flexible deployment across telemedicine platforms, triage tools, and digital health assistants. By integrating symbolic reasoning with data-driven models in a fully automated pipeline, this approach advances AI-assisted diagnosis toward more trustworthy, interpretable, and clinically viable solutions.",
-      "date": "2026-09-10",
-      "url": "https://doi.org/10.1038/s41598-026-68770-6",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Scientific Reports",
-      "direction": "medical",
-      "id": "88112e0a6154"
-    },
-    {
-      "title": "A framework for extraction of clinical information from radiological mammography reports using large language models and retrieval augmented generation",
-      "authors": "Eduardo Godoy, Joaquín de Ferrari, Sofia Lazo, Catalina Pacheco, Diego Mellado, ...",
-      "abstract": "BACKGROUND: Extracting structured information from free-text radiology reports is essential for downstream clinical analysis and decision support. In mammography, this challenge is amplified by heterogeneous writing styles, the absence of standardized terminology across institutions, and limited availability of annotated Spanish datasets. Large language models (LLMs) offer a compelling alternative by enabling few-shot generalization without task-specific fine-tuning. METHODS: We propose a structured Retrieval-Augmented Generation (RAG) framework that leverages annotated mammography reports as in-context demonstrations, enabling joint named entity and relation extraction without task-specific fine-tuning. The framework is evaluated on Spanish BI-RADS-style mammography reports and achieves performance comparable to fine-tuned BETO models in low-resource settings, while significantly reducing training and deployment overhead. RESULTS: In NER, GPT-based few-shot models achieved competitive performance (0.89-0.94 F[Formula: see text]) relative to the fine-tuned BETO baseline (0.97 F[Formula: see text]), despite requiring no task-specific training. In RE, LLMs showed moderate performance (up to 0.78 F[Formula: see text]), remaining below the supervised BETO model (0.99 F[Formula: see text]), reflecting the greater sensitivity of RE to boundary errors and cross-sentence context. Inference costs were low (fractions of a cent per report) and latency remained within seconds, enabling practical deployment scenarios. Local open-weight models preserved privacy and runtime efficiency but exhibited substantially lower accuracy. CONCLUSION: Few-shot RAG combined with modern LLMs provides a viable, data-efficient alternative for structuring Spanish mammography reports, particularly in low-resource or rapid-deployment settings. While fine-tuned encoders remain preferable for high-accuracy RE, the proposed framework offers a practical balance between performance, operational cost, and accessibility. A remaining limitation is the need for an initial annotated subset to populate the RAG store; future work will explore weak supervision, multimodal extensions, and cross-site generalization.",
-      "date": "2026-09-10",
-      "url": "https://doi.org/10.1186/s12911-026-03633-8",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "BMC Medical Informatics and Decision Making",
-      "direction": "medical",
-      "id": "0f1db140f391"
-    },
-    {
-      "title": "AI-Augmented Telemedicine Queue Management System for Time-Critical Consultations",
-      "authors": "K.Sathya, S.Shunmugapriya",
-      "abstract": "Telemedicine has now been one of the central components of the contemporary healthcare provision notably in areas of time-sensitive responses like emergency care delivery, stroke expertise, and emergency triage. However, conservative queue management strategies may not have dynamic prioritization of patients basing on clinical emergencies. Therefore, creating delays and poor outcome. The present paper offers an AI-Augmented Queue Management System (AI-QMS), which assimilates two different machine-learning schemes urgency prediction and reinforcement learning-conducted scheduling, to maximize telemedicine queues. The system was simulated in a discrete-event scenario using both synthetic and real-world data sets in order to address the performance measures such as mean waiting time and service level conformance and patient satisfaction index. Findings show that the waiting time under high-priority cases has a huge reduced balance (up to 35%) compared with both first-come, first-served (FCFS) triage and rule-based triage measures. The proposed system is a scalable application that would improve responsiveness and efficiency of telemedicine services.",
-      "date": "2026-09-10",
-      "url": "https://doi.org/10.67313/slijms.2026.58",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Stanzaleaf International Journal of Multidisciplinary Studies",
-      "direction": "medical",
-      "id": "b7fcc01fbbcb"
-    },
-    {
-      "title": "AI-assisted design of green nanocarriers for targeted drug delivery in chronic wounds",
-      "authors": "Aishwarya Jain, Atish S. Mundada",
-      "abstract": "Chronic wounds represent a persistent clinical challenge owing to their complex pathophysiology, including prolonged inflammation, microbial infection, impaired angiogenesis, and delayed tissue regeneration. Conventional therapeutic approaches often exhibit limited efficacy due to poor drug bioavailability, inadequate retention at the wound site, and off-target effects. Nanocarrier-based drug delivery systems have emerged as promising strategies for improving therapeutic outcomes; however, concerns regarding synthesis-associated toxicity, scalability, reproducibility, and clinical translation continue to limit their widespread application. This review critically examines the emerging convergence of green nanotechnology and artificial intelligence (AI) for chronic wound management. Green nanocarriers, synthesised using biocompatible and renewable materials through environmentally sustainable processes, offer potential advantages over conventionally fabricated nanomaterials, including reduced toxicity and improved biocompatibility. Nevertheless, the rational design and optimisation of such systems remain challenging due to the multifactorial nature of wound healing and nanomaterial-biological interactions. AI- and machine learning (ML)-based approaches provide opportunities to support formulation development by enabling predictive modelling of synthesis parameters, physicochemical properties, drug loading efficiency, release behaviour, and nano-bio interactions. This review discusses the pathological features of chronic wounds, including oxidative stress, biofilm formation, dysregulated matrix metalloproteinase activity, and altered wound microenvironmental conditions, and evaluates how these factors influence nanocarrier design. Furthermore, recent advances in green nanocarrier platforms, AI-assisted formulation strategies, and their potential roles in accelerating research and development are critically assessed. Particular emphasis is placed on current limitations, data availability challenges, regulatory considerations, safety assessment, and translational barriers. By integrating these perspectives, this review provides a comprehensive framework for the future development of sustainable, targeted, and clinically relevant nanocarrier systems for chronic wound therapy.",
-      "date": "2026-09-10",
-      "url": "https://doi.org/10.1016/j.nxnano.2026.100759",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Next Nanotechnology",
-      "direction": "cell",
-      "id": "ff4cc782170c"
-    },
-    {
-      "title": "Bioactive plant compounds with activity against Treponema pallidum",
-      "authors": "Gustavo Hudson Bento dos Santos, Welina Carvalho Silva, Jaqueline Diniz Pinho, Thiago Anchieta de Melo, Wallyson André dos Santos Bezerra",
-      "abstract": "Objective: To analyze the therapeutic potential of bioactive natural products with activity against Treponema pallidum as potential sources for future complementary therapeutic strategies. Methods: An exploratory literature review was performed in the PubMed, ScienceDirect, and Scopus databases using the search terms “Treponema pallidum” AND (“bioactive natural products” OR “natural compounds” OR “plant extracts”), including both in vitro and in silico studies published between January 2005 and January 2025. After duplicates were removed and titles, abstracts, and full texts were screened, four studies met the inclusion criteria. Phthalic acid (1,2-benzenedicarboxylic acid) was the only isolated compound. Its pharmacokinetic and toxicological properties were evaluated using ADMETlab 2.0 and PreADMET, while oral bioavailability was assessed with SwissADME, producing a bioavailability radar and BOILED-Egg model. Results: Phthalic acid, obtained from Hibiscus rosa-sinensis flowers, showed a 24 mm inhibition zone at 10 μg/mL using the agar-well diffusion method. Among plant extracts, the acetone extract of Odina wodier exhibited the highest antimicrobial activity (MIC 0.78 μg/mL; MBC 1.52 μg/mL), followed by extracts from Moringa oleifera and Curculigo orchioides (MIC 3.12 μg/mL). Final considerations: Natural products show promise against T. pallidum; however, the predominance of crude extracts limits clinical application, and further isolation and safety studies are needed.",
-      "date": "2026-09-10",
-      "url": "https://doi.org/10.25248/reac.e24766.2026",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Revista Eletrônica Acervo Científico",
-      "direction": "cell",
-      "id": "d0fe514396e3"
-    },
-    {
-      "title": "A design science framework for alternative proteins: coupling ingredient functionality, processing physics, and predictive modeling",
-      "authors": "Gülsün Akdemir Evrendilek",
-      "abstract": "The transition toward alternative proteins represents more than ingredient substitution; it requires a fundamental shift from empirical formulation toward predictive, mechanism-driven design. Despite rapid advances in plant-based, microbial, fungal, algal, and hybrid protein systems, development efforts remain fragmented across ingredient science, processing engineering, structural characterization, and computational modeling. This separation obscures the causal relationships linking molecular functionality, processing conditions, structural evolution, and product performance, thereby limiting reproducibility, scalability, and technology transfer. Alternative protein systems can be viewed as dynamic, multi-scale materials whose properties emerge through coupled physicochemical and biochemical transformations. Protein denaturation, aggregation, phase separation, hydration dynamics, interfacial assembly, lipid organization, and fermentation-driven modifications collectively govern the formation of hierarchical architectures that determine texture, moisture retention, flavor release, nutritional functionality, and consumer perception. Processing technologies including extrusion, shear-cell processing, fermentation, encapsulation, and hybrid platforms operate as controlled energy- and mass-transfer systems that regulate these transformations across molecular, mesoscopic, and macroscopic length scales. To address the need for integration across these domains, this review introduces the Ingredient–Process–Structure–Performance (IPSP) framework, a design-science architecture that organizes alternative protein development as a closed-loop, model-guided engineering system. Within IPSP, ingredient functionality defines the molecular design space, processing physics governs structural emergence, multi-scale architecture determines performance outcomes, and predictive modeling serves as the integrative layer linking these domains under variability, scale-up, economic, and sustainability constraints. The framework further incorporates structural descriptors, mechanistic modeling, machine learning, and digital twin concepts to support predictive design and adaptive manufacturing. By positioning alternative protein development as a coupled, multi-scale engineering problem, IPSP provides a unified roadmap for rational experimentation, scalable process optimization, and digitally enabled food manufacturing. This systems-level perspective supports the transition from trial-and-error formulation toward predictive, transferable, and performance-oriented alternative protein design.",
-      "date": "2026-09-10",
-      "url": "https://doi.org/10.3389/frfst.2026.1911343",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Food Science and Technology",
-      "direction": "cell",
-      "id": "eacf23a81a1e"
     }
   ]
 }
