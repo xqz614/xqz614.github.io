@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-27 22:47",
+  "last_updated": "2026-12-29 02:10",
   "papers": [
+    {
+      "title": "When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs",
+      "authors": "Iffat Maab",
+      "abstract": "A lower social-bias score does not necessarily indicate more reliable behavior, especially when a correct answer depends on contextual or culturally grounded evidence. We evaluate various Japanese-capable large language models under six inference-time reasoning and debiasing procedures on JBBQ and SOBACO. Our analysis separates ambiguous from disambiguated contexts, bias-focused from culture-focused items, and aggregate scores from the prediction changes that produce them. Across JBBQ, the alternative procedures often improve accuracy under ambiguity and reduce directional bias, yet the same procedures can overturn correct answers when disambiguating evidence is available. On SOBACO, explicit debiasing procedures can improve performance on bias items while reducing accuracy on culturally grounded items and increasing selection of Unknown. These effects vary substantially across models and debiasing procedures. Near-zero bias may therefore reflect successful avoidance of unsupported stereotypes, conservative responding, or offsetting errors. Model rankings also change with the inference procedure and metric. We argue that bias mitigation should be evaluated by whether it rejects unsupported demographic inference while preserving evidence-supported answers. Context-specific accuracy, signed and absolute bias, response distributions, and output validity are necessary complements to aggregate bias scores.",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41951v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41951v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "a1fb16c9384a"
+    },
+    {
+      "title": "Same Math, Different Paths? How Training Data Shapes Reasoning",
+      "authors": "Xinshuai Guo, Jiayi Kuang, Yinghui Li, Haojing Huang, Zheng Xie...",
+      "abstract": "Reinforcement learning (RL) has substantially advanced the mathematical reasoning capabilities of Large Language Models (LLMs). However, how the domain composition of training data shapes target-capability amplification remains unclear. Motivated by the field-atomic perspective, we study how the source of supervised fine-tuning (SFT) data affects reinforcement learning (RL) gains in a target domain. Beyond final performance, we use ThinkARM's eight behavior categories to analyze reasoning traces and examine how behavior distributions and transitions relate to answer correctness. We conduct two-stage SFT and RL experiments on the field-atomic mathematics datasets. Our results show that cross-domain SFT can outperform domain-aligned SFT after GRPO. The reasoning transitions associated with correct answers vary across domain capabilities and training compositions. These findings offer new insight into how reasoning behaviors can guide data selection at different stages of post-training.",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41943v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41943v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "254c6a2a8a60"
+    },
+    {
+      "title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "authors": "Qitao Tan, KL Navaneet, Joymallya Chakraborty, Kushal Kumar, Nicolas Dormont...",
+      "abstract": "Repeated greedy inference with a large language model need not return the same answer. Dynamic batching changes the order of non-associative floating-point reductions, and when the leading token candidates are nearly tied, the resulting perturbation can send a generation down a different path to a different final answer. This answer flipping is well documented but nearly invisible in aggregate accuracy, and the standard remedy, batch-invariant inference, must be applied to every query and slows all of them down. We introduce single-run flip detection, the task of identifying from one inference run the answers that would change if the query were run again. We measure each question's flip probability, the chance that two independent executions disagree. Likely causes of flipping, such as question ambiguity, question difficulty and low model confidence, each explain it only partly. We therefore compare single-run predictors that draw on the prompt, the reasoning trace and the model's hidden states. A simple probe on the final hidden state predicts flip probability best on average across four models and six benchmarks with discrete final answers, suggesting that a single run carries useful signal about which answers will change. Detection makes inference cheaper and more accurate, and evaluation more reliable. Among the 10% of questions the probe scores highest, flips are 3.5 times as frequent as in the full benchmark. On MMLU, re-running only the highest-scored questions with batch-invariant kernels halves the mean flip probability at 17% added latency, and giving them a 20% self-consistency budget recovers 47% of the oracle accuracy gain.",
+      "date": "2026-12-25",
+      "url": "https://arxiv.org/abs/2612.41823v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41823v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "d823e766e81c"
+    },
     {
       "title": "DIGITAL TWINS OF HUMAN ORGANS: PREDICTING PHYSIOLOGICAL CHANGES WITH ARTIFICIAL INTELLIGENCE",
       "authors": "Khansa Noreen, Razia Iqbal, Shahid Mahmood, Anam Arshad, Arbab Tariq, ...",
@@ -11964,42 +12000,6 @@
       "venue": "arXiv",
       "direction": "cell",
       "id": "3e963a2dd214"
-    },
-    {
-      "title": "Genomic language model for predicting enhancers and their allele-specific activity in the human genome",
-      "authors": "Rekha Sathian, Pratik Dutta, Ferhat Ay, Ramana V. Davuluri",
-      "abstract": "MOTIVATION: Predicting and deciphering the regulatory logic of enhancers remains a significant challenge due to their complex sequence features and the absence of consistent genetic or epigenetic signatures that distinguish them from other genomic regions. Existing machine learning methods capture nucleotide composition but often fail to model sequence context effectively. RESULTS: We present DNABERT-Enhancer, a novel enhancer prediction method, by applying DNABERT pre-trained language model on the human genome. Using ENCODE registry of candidate cis-regulatory elements (cCREs), we curated a benchmark dataset, consisting of 21,926 enhancers of 201 bp length and 46,159 enhancers of 350 bp length, as positive instances. The best fine-tuned model achieved 88.05% accuracy and a Matthews correlation coefficient of 76% on an independent dataset. Genome-wide application identified 1,684,595 enhancer regions covering 26.65% of the human genome. By performing integrative analyses with DNABERT-based transcription factor models, we identify 2,681 statistically significant loss-of-function and 1,917 gain-of-function enhancer variants, which respectively alter the function of 1,623 and 1,247 ENCODE-cCRE enhancers. Similarly, we identify 4,057 candidate de novo enhancers, created by 5,464 gain-of-function variants. These genome-wide enhancer annotations and candidate genetic variants predicted by DNABERT-Enhancer provide valuable resources for genome interpretation in functional and clinical genomics studies. AVAILABILITY: DNABERT-Enhancer is freely available at https://github.com/DavuluriLab/DNABERT-Enhancer; Trained model predictions can be explored interactively via the web application at https://dnabert-enhancer-datarepo.streamlit.app/. The fine-tuned models are archived and citable through Zenodo (https://doi.org/10.5281/zenodo.19157566). SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
-      "date": "2026-09-10",
-      "url": "https://doi.org/10.1093/bioinformatics/btag456",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Bioinformatics",
-      "direction": "medical",
-      "id": "2ea9a63197cf"
-    },
-    {
-      "title": "Role of Artificial Intelligence in Addressing Major Healthcare Access Challenges across Africa",
-      "authors": "Ibikunle Frank Ayoleke, Shammah Ndubuisi, Francis Smith Correct",
-      "abstract": "Access to healthcare continues to be a major hurdle in many African countries, primarily due to insufficient medical infrastructure, a lack of healthcare professionals, limited services in rural areas, high disease prevalence, and ineffective health information management systems. This survey explores how artificial intelligence (AI) can address these issues and enhance the quality of healthcare delivery throughout Africa. This study aims to identify key problems related to healthcare access, evaluate current AI-driven healthcare solutions, and measure their effectiveness in improving health outcomes. It utilizes a thorough review and analysis of literature, case studies, industry reports, and documented AI healthcare implementations across various African nations. The findings reveal that AI technologies, including machine learning, deep learning, predictive analytics, telemedicine platforms, clinical decision support systems, and intelligent health chatbots, have made significant strides in areas such as disease diagnosis, remote healthcare delivery, epidemic surveillance, patient monitoring, and healthcare resource management. Additionally, AI has shown great promise in lowering healthcare costs, enhancing diagnostic accuracy, and expanding services to underserved communities. However, challenges such as poor digital infrastructure, data privacy issues, limited funding, regulatory hurdles, and a shortage of AI expertise still pose significant barriers to widespread adoption. The study concludes that strategic investments, supportive policies, and capacity-building initiatives are crucial for unlocking the transformative potential of AI in improving healthcare accessibility and sustainability across Africa.",
-      "date": "2026-09-10",
-      "url": "https://doi.org/10.65757/hjhpd.41",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Hensard Journal of Health Governance and Digital Transformation",
-      "direction": "medical",
-      "id": "a8cde61b81f4"
-    },
-    {
-      "title": "Toward an integrated animal–human nutrition intelligence via agentic retrieval-augmented language models",
-      "authors": "Luis O. Tedeschi, Nicole Greer, Karun Kaniyamattam, Dheeraj Mudireddy, Robert Strong, ...",
-      "abstract": "Animal-source foods are nutritionally “plastic,” with fatty acid profiles, vitamins, and minerals that can be altered by animal diets and management. Although the literature documenting these effects is extensive, it is fragmented across disciplines and experimental contexts, limiting translation into actionable guidance for food quality and human nutrition. We developed the Intelligent System for Integrating Global Human & Animal Health Technology (INSIGHT), a domain-specialized retrieval-augmented generation (RAG) system designed to synthesize evidence across animal production and human nutrition research with explicit provenance. INSIGHT employs a nine-stage RAG pipeline that integrates query expansion, hybrid retrieval, evidence reranking, and self-verification to deliver transparent, citation-linked responses. Throughout, retrieval refers to document selection, integration to the combination of retrieved evidence into a coherent evidence set, and synthesis to the LLM-based generation of grounded narrative responses. The knowledge base comprises ~4,000 peer-reviewed papers in animal science, feed composition, and human dietary research. To evaluate retrieval performance across diverse literature contexts, we developed a multi-group evaluation framework: 282 documents were randomly selected and organized into 26 semantically coherent groups of ~10 papers each. For each group, Perplexity Deep Research generated 25 question–answer pairs and identified ground-truth relevant documents. Each question was posed to INSIGHT, yielding document-level precision, recall, and F1-score metrics across 614 total queries. Generalized linear mixed models with beta regression revealed significant between-group performance variation ( p < 0.0001), indicating that retrieval effectiveness depends on semantic domain characteristics. Across groups, INSIGHT achieved a mean precision of 0.77 (SD = 0.12), recall of 0.62 (SD = 0.15), and F1-score of 0.67 (SD = 0.10), all significantly exceeding a 0.5 baseline ( p < 0.0001). These results demonstrate that INSIGHT provides reliable document-level retrieval across diverse topical domains, though significant between-group performance variation ( p < 0.0001) indicates that retrieval effectiveness is context-dependent. The present evaluation is intentionally scoped as a controlled retrieval performance assessment; end-to-end synthesis quality evaluation using systematic review benchmarking and RAG assessment metrics represents a critical next step. Domain-specialized, evidence-grounded systems such as INSIGHT can accelerate cross-disciplinary knowledge integration, with continued development focused on improving recall in semantically complex domains, enhancing terminology normalization, and expanding corpus coverage across animal production and human nutrition research.",
-      "date": "2026-09-10",
-      "url": "https://doi.org/10.3389/fnut.2026.1815038",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Nutrition",
-      "direction": "medical",
-      "id": "747e27f76360"
     }
   ]
 }
