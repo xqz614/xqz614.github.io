@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-29 02:10",
+  "last_updated": "2026-12-30 00:09",
   "papers": [
+    {
+      "title": "Optimizing Feature Selection via Pelican Optimization and K-means Encoding for Twitter-Based ADR Detection via DCR-SSM",
+      "authors": "R. Deepalakshmi, Manikandan Parasuraman",
+      "abstract": "One of the critical areas in pharmacovigilance is ADR detection through the analysis of patient-generated data available on social media like Twitter. This research topic is gaining importance due to the availability of huge volumes of patient-generated data on social media. Tweet analysis is a challenging task with the problems related to the presence of noisy and informal texts, class imbalances, and semantic variabilities, which make tweet mining a difficult task when the objective is detecting information about ADRs from tweets. In order to address all the above challenges, this study aims to propose a novel method for ADR detection in tweets named Optimizing Feature Selection using Pelican Optimization and K-means Encoding for Twitter-based ADR Detection using Deep Convolutional Recurrent State Space Model (DCR-SSM). The novelty in the proposed approach is the fusion of feature selection techniques (based on meta-heuristic algorithm - Pelican Optimization Algorithm), semantic clustering techniques (K-means), along with a hybrid deep learning architecture (CNN + Bi-LSTM + State Space Modeling). Pre-processing of data in order to get good quality data starts with tokenizing, noise removal, and normalization of data through MedDRA. The k-Means clustering technique is used for the semantic similarity of word representations so as to better capture the representations of expressions associated with ADR. Finally, the DCR-SSM model captures local information through CNN, captures long-distance context relationships via State Space layers, and captures sequences of relationships via Bi-LSTM. It has been observed from the experiments that the proposed model is better than some well-known existing models like SVM, CNN, LSTM, Bi-LSTM, and BERT. In addition, the model exhibits an impressive level of accuracy, precision, recall, and F1 score of 96.85%, 96.40%, 96.10%, and 96.25%, respectively, for the Twitter dataset, which indicates its excellent level of robustness with respect to the Twitter dataset. From the above discussion, it can be concluded that the optimization, clustering, and deep learning approach is highly effective for improving the ADR detection performance.",
+      "date": "2026-12-30",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.203",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "direction": "medical",
+      "id": "a3d024236457"
+    },
+    {
+      "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+      "authors": "Raviraj Joshi",
+      "abstract": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and closed-source systems. Among closed-source models, Gemini 3.8 Flash achieves the highest Indic accuracy (85.0%), followed by GPT-6 Luna (77.7%); among open-weight models, NemoChonk Flash leads (75.9%), followed by Kimi K3 (75.4%). We rank languages by non-reasoning accuracy and identify three relative score tiers. In within-model comparisons, reasoning increases mean Indic accuracy by 15.7 percentage points, versus 6.4 points in English, and reduces the mean English-Indic gap from 18.7 to 9.4 points. Gains are largest in the lowest-scoring language tier. These results suggest that reasoning can improve multilingual factual accuracy disproportionately, while potentially creating an inference-compute tax for achieving comparable accuracy outside English.",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45210v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45210v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "5d6a50d729e6"
+    },
+    {
+      "title": "Extending Instructed LLMs to Iberian Languages: A Systematic Study of Adaptation Methods",
+      "authors": "Oscar Sainz, Julen Etxaniz, Joseba Fernandez de Landa, Lukas Arana, Ekhi Azurmendi...",
+      "abstract": "Large Language Models understand many low-resource languages to some extent but still struggle to generate them. Continual pre-training of instructed models narrows this gap for a single language, but extending one model to several languages still remains a challenge. Previous work has either studied merging alone or restricted itself to parameter-efficient training of small models evaluated only on benchmarks. Instead, we systematically compare merging, sequential, and joint adaptation under full-parameter training, across three Iberian languages with different resource levels (Basque, Galician, and Catalan), four model sizes from 2B to 32B parameters, and three evaluation axes: benchmarks, generation, and alignment. We find that joint adaptation is the most effective, a single model matches language-specific models on benchmarks and matches or outperforms them in translation. Sequential adaptation comes close, with little effect of the order in which languages are introduced, whereas merging can collapse at generation, a failure that benchmarks largely underestimate. All methods, however, reduce alignment in languages the original model already handled well.",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.45034v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45034v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "ef5b5ba7c8fa"
+    },
+    {
+      "title": "Aligning LLMs with Human Response Distributions via Energy Score Post-Training",
+      "authors": "Yu-Shiou Willy Lin, Kaizheng Wang, Yaqi Duan, Garud Iyengar",
+      "abstract": "Large language models (LLMs) are increasingly used as synthetic stand-ins for human populations in market research, survey simulation, and social experiments. However, these LLM-based digital twins cannot reproduce the variation seen in human responses when the same prompt is repeated; instead their responses are concentrated on a few answers. We propose Energy Score POst-Training (ESPOT) to fine-tune LLMs to match the distribution of human responses to open-ended questions. The energy score balances the fidelity to human responses with diversity of responses so that LLM responses don't collapse into a narrow range. Moreover, the energy score uses only human reviews and LLM-generated samples and requires neither density estimation nor a separately trained reward model. By aligning subsets of responses (e.g. rating vs review) separately, ESPOT allows plentiful incomplete records to be used together with scarce complete responses to fine-tune the LLM response. To demonstrate its effectiveness, we test ESPOT on the Goodreads book reviews dataset. Relative to supervised fine-tuning, ESPOT reduces the energy score between the distributions of LLM and human reviews by 11.2\\% when training and evaluation use the same text encoder and by 7.7--8.4\\% when they use different encoders. Additionally, when ratings are abundant but written reviews are scarce, using supervised fine-tuning alone on both the incomplete and complete data sets can push the LLM review distribution further from human review distribution, whereas ESPOT continues to improve alignment. ESPOT also reduces discrepancies in review length and sentiment by 5.1\\% and 6.5\\%, respectively, even though neither of these metrics are directly targeted while training. These results show that ESPOT training improves the faithfulness of a LLM digital twin to human responses.",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44975v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44975v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "1d9b4e99734d"
+    },
+    {
+      "title": "When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling",
+      "authors": "Jiahao Yuan, Ziyang Wang, Chunhang Zheng, Jinyang Wu, Siyu Yan...",
+      "abstract": "Adaptive test-time scaling allocates extra compute only under large language model (LLM) uncertainty, assuming confidence signals correctness and resampling uncovers alternatives. Mode-seeking post-training breaks both premises: Reverse-KL alignment concentrates mass on canonical trajectories with vanishing penalty for erased modes, so wrong dominant strategies match deterministic steps in low entropy and consensus. Formalizing this failure across allocation, proposal generation, and pruning as the \\emph{homogenization trap}, we prove that single-policy output gates cannot separate deterministic steps from confident collapse, whereas floored forward divergence against an uncollapsed reference LLM restores separability. We present \\textbf{CoRe-Search}, a training-free framework over unified reasoning trees that triggers expansion via a parallel reference prefill or black-box probe, forks a brief opening pivot alongside an intact policy anchor, and shields new branches across a protected horizon. Across planning, math, code, and open-ended benchmarks on white-box checkpoints and black-box APIs, CoRe-Search improves accuracy over single-policy gates and uniform expansion while cutting token and API-call budgets over unselective forking and exhaustive long-horizon search. Small priors further unlock collapsed stronger models, whereas frontier prefixes yield bounded gains for weaker solvers.",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44885v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44885v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "42ad1e97723b"
+    },
+    {
+      "title": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+      "authors": "Mikhail Seleznyov, Gleb Knyshev, Elena Tutubalina",
+      "abstract": "Emergent misalignment (EM) is a recently discovered phenomenon in which exposing an aligned large language model (LLM) to a narrow set of harmful examples (via fine-tuning or in-context learning) induces broadly misaligned behaviour far beyond the source domain. The de-facto EM evaluation protocol relies on a proprietary LLM judge (most often GPT-4o). This makes the assessment costly and poorly reproducible. To address this limitation, we screen seven open-weight LLMs as candidate judges and find that Qwen3.5-35B-A3B is significantly closer to the existing protocol than every other candidate on the per-response verdict. On 4,412 held-out responses from 12 frontier models it achieves high agreement with GPT-4o (Cohen's kappa = 0.886; mean absolute error of the per-model EM rate 0.94 percentage points), and at current OpenRouter prices its verdicts cost about 38 less than GPT-4o's. A judge based on Qwen3.5-35B-A3B can also run on a single A100 GPU, which makes it a cost-efficient and reproducible alternative. Additionally, as a first step beyond the binary aligned/misaligned label, we score responses on two axes, spontaneous toxicity and deception: responses labelled emergently misaligned score high on deception far more often (89--93% at score less or equal than 50) than on toxicity (6--18%), whereas matched baseline answers generated without the misaligned context rarely score high on either (less or equal than 4%), suggesting that misaligned responses are more often misleading than overtly toxic. These axes have not yet been validated against human labels and results should be interpreted as provisional evidence. Code and data are publicly available: https://anonymous.4open.science/r/open-judges-for-emergent-misalignment-EF33/.",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44868v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44868v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "1ea932cf3ee9"
+    },
+    {
+      "title": "Beyond Bitwise Consistency: Sparse Activation Replay for Heterogeneous LLM Training",
+      "authors": "Yan Bai, Lingrui Mei, Simiao Zhang",
+      "abstract": "In reinforcement learning for language models, a sampler and a trainer can agree on the probability of every token in a response yet produce different policy gradients. We show how this discrepancy arises when the same output gradient propagates through different intermediate states. We introduce sparse activation replay with straight-through estimation (Sparse A-STE), which lets the trainer reuse selected sampler states as anchors without changing its kernels. On a 30B-parameter model, evenly spacing four interior anchors rather than clustering them reduces mean policy-gradient error relative to dense replay sixfold, from 10.78% to 1.79%, at identical loss and communication cost. Spacing lowers mean query-gradient error in all 28 comparisons across seven decoders. With INT3 rollouts, we add five compressed states per token to truncated importance sampling and router replay. At step 60, mean screened DAPO accuracy across three shuffles rises by 8.47 percentage points with spacing and 12.50 with clustering. Spacing gives more faithful gradients, yet clustering leads at this checkpoint.",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44577v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44577v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "a89e91cea5fd"
+    },
+    {
+      "title": "Video LLMs Can Read a Wall Clock but Cannot Run a Stopwatch: How Duration Priors Override Timestamp Grounding",
+      "authors": "Shaojun Zhou, Pengyu Wang, Chenkun Tan, Qirui Zhou, Yanxin Chen...",
+      "abstract": "Video Large Language Models (Video LLMs) pair visual frames with symbolic timestamps or temporal embeddings to ground reasoning in physical time. Evaluating nine open-weight models (2B-27B across three families, including reinforcement-learned Time-R1-7B), we uncover a sharp dissociation: explicit-timestamp models read a wall clock reliably, scaling total duration ($E_t = 0.91\\text{--}1.02$) and event midpoints ($E_t = 0.79\\text{--}0.97$) linearly with timestamps, but fail to run a stopwatch for interval widths ($E_t = 0.17\\text{--}0.46$ across all six models tested once total-length cues are controlled). This failure persists at 27B scale, on reannotated boundaries, under genuine 2x slow-motion, and with 8K-token thinking, yet disappears on pure-text timelines (interval-width $E_t \\ge 0.94$). Interventional probes (verb-prior regression, timestamp shuffling, and selective timestamp-token substitution) trace the gap to multimodal duration priors and non-localized length cues overriding event-span timestamps. We propose Counterfactual Temporal Supervised Fine-Tuning (SFT), combining global and background-spliced speed counterfactuals with explicit boundary-arithmetic supervision. Across five Video LLMs at matched budgets, it raises fixed-length interval elasticity to $0.28\\text{--}0.52$ (up to 2.15x over 1x matched controls and 1.62x-1.63x over dynamically spliced 1x controls, $p < 0.001$) and improves fixed-length grounding over 1x matched controls across all five models without harming general benchmarks.",
+      "date": "2026-12-28",
+      "url": "https://arxiv.org/abs/2612.44445v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44445v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "24ab49c231be"
+    },
     {
       "title": "When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs",
       "authors": "Iffat Maab",
@@ -1118,6 +1214,18 @@
       "id": "b957ee197947"
     },
     {
+      "title": "Ripple: Post-Training Language Models to Predict Genetic and Chemical Perturbation Responses as Gene Sets",
+      "authors": "Mutian Hong",
+      "abstract": "Virtual cell models aim to simulate how cells change under different contexts and external perturbations. Predicting the effect of a genetic or chemical perturbation is a central task, yet most existing methods fit expression values or classify genes one at a time, making it hard to capture the overall response, gene-set outputs, and readable biological explanations together. We study how perturbation prediction can be posed as a natural-language task for large language models. Given a cell-line context and a CRISPRi target or a drug, the model directly generates the sets of upregulated and downregulated differentially expressed genes (DEGs), and is evaluated on gene-set hits, direction consistency, ranking, and pathway enrichment. Unlike per-gene QA such as PerturbQA, this avoids querying each candidate gene separately and models the whole response as one set-generation task. On this basis we post-train Qwen3.5-9B for DEG-set generation in three stages: SFT on relational biological knowledge from curated databases, SFT on genetic and chemical mechanistic reasoning traces, and reinforcement learning with DAPO using a direction-sensitive set reward that favours perturbation-specific genes. Across 3,045 test perturbations in 13 cell lines, Ripple-9B improves substantially over its supervised starting point and predicts its top-ranked genes as precisely as GPT-6.2-Astra, which wrote its training traces. Under prompt-aligned, budget-matched comparisons against non-LLM baselines, Ripple-9B outperforms an scVI latent-shift model on genetic top-20 precision and surpasses ridge regression on perturbation-specific SpecF1 whenever both target and cell line are new as well as on unseen-cell-line drug screens, whereas supervised ridge retains higher overall overlap when target or cell-line lookup is available.",
+      "date": "2026-12-11",
+      "url": "https://arxiv.org/abs/2612.43743v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43743v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "cell",
+      "id": "ad6c92c1ce5b"
+    },
+    {
       "title": "Locally Deployable AI for Epidemiological Surveillance Reporting: An MCP-Based System and a Comparison of Orchestration Configurations Under Data-Protection Constraints",
       "authors": "Mark Lazutov, Dinara Gindullina, Vasiliy N. Leonenko",
       "abstract": "This study aimed to design a locally deployable artificial intelligence (AI) system for routine surveillance reporting and compare three configurations with different degrees of large language model (LLM) autonomy under common local-model and hardware conditions. The system separates numerical analysis and forecasting from language-based reporting. We evaluated a simplified fixed workflow (SFW), Codex and CoScientist using Qwen3.5-9B and Qwen3.6-27B: six task categories and five runs per configuration–model–task combination (180 runs, including 50 without LLM inference). In four file-producing categories, completion (9B/27B) was 20/20 for both models (SFW), 19/20 and 20/20 (Codex), and 13/20 and 20/20 (CoScientist). Mean bulletin-generation times were 2.05–2.28, 2.11–2.73 and 10.32–22.90 min, respectively; recorded token totals were 2.9–3.2, 71.1–88.3 and 400.8–471.3 thousand. Across 28 generated reports, group-mean aggregate scores were close for SFW and Codex (70.3–73.4%) and lower for CoScientist (55.9–61.6%); maximum group-mean numerical anchor coverage was 47.6%. In a preliminary single-season holdout, gradient boosting achieved an overall mean absolute error (MAE) of 2.16 versus 4.35 for persistence (cases per 10,000 population). The findings characterize operational trade-offs and provide preliminary configuration-selection guidance.",
@@ -1440,6 +1548,18 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "bc354add0618"
+    },
+    {
+      "title": "CellGemma-E4B degrades its baseline input on cross-cell drug responses",
+      "authors": "Michele Ronco",
+      "abstract": "Perturbation foundation models aim to predict how individual cellular states respond to targeted drugs, yet standard evaluation metrics such as Pearson Δ conflate average drug effects across cell lines with cell-specific responses. Here we audit Google DeepMind's 4.5-billion-parameter CellGemma-E4B on external single-cell transcriptional (MIX-Seq) and drug-sensitivity (PRISM) benchmarks against matched baselines. Although CellGemma-E4B ranks drugs globally by average MAPK suppression, on drug-mean-subtracted cross-cell residual correlation its generated outputs degrade the model's own unperturbed baseline input 8.9x across 14 experiments, capture under 10% of the biological replicate ceiling zero-shot, and fall below chance on four of five PRISM sensitivity contrasts. Probing frozen internal representations reveals intact cellular biology that collapses 2.7x at the generation boundary once perturbation conditioning is introduced, driven by active-only fine-tuning curation, Pearson Δ shrinkage and the decoder's zero-expression floor clipping. Bypassing autoregressive generation with a regularized linear readout restores cross-cell recovery 8.5x under matched cross-validation and rescues blind drug repurposing in resistant tumor models, although unperturbed baseline expression and classical models remain the stronger benchmark.",
+      "date": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.44078v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.44078v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "cell",
+      "id": "15ed325a38a0"
     },
     {
       "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
@@ -11880,126 +12000,6 @@
       "venue": "Iraqi Journal for Computers and Informatics",
       "direction": "llm",
       "id": "90bf5fb574dc"
-    },
-    {
-      "title": "Recent advances in deep learning for biological microscopy image analysis beyond segmentation",
-      "authors": "Kewen Cao, Chenbo Gao, Xiaohui Zhang, Xianli Pan, Jianxu Chen, ...",
-      "abstract": "In the past decade, we have witnessed an unprecedented growth of artificial intelligence (AI) techniques for high-resolution microscopy images. More importantly, we are observing a paradigm evolution of these deep learning (DL) methods, from a post-hoc analysis tool to nowadays an essential component in imaging-based biological researches. Building on the foundational success of DL in segmentation, we hope to elucidate in this review how AI is making an era of automated biological discovery embedded throughout the research cycle beyond segmentation. We structure our discussion along different research stages, from assay development, image acquisition, image and data analysis, to biological modeling and interpretation. First, in assay design and image acquisition, we illustrate how integrating DL-based computational strategies at the experimental stage enables efficient and information-rich assay designs, which may not even be possible before in conventional settings. Next, we examine image analysis, highlighting the transition from handcrafted features to the automated discovery of complex phenotypes and dynamic behaviors. Subsequently, we explore interpretation and modeling, discussing how AI facilitates extraction of biological insights from quantitative data. At the end, we discuss the importance of and current efforts in model evaluation and validation, and the rising of closed-loop microscopy concept.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.1080/07366205.2026.2730974",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "BioTechniques",
-      "direction": "llm",
-      "id": "4d8558dce42b"
-    },
-    {
-      "title": "Deep learning predicts gene rearrangements from histopathology in large B-cell lymphoma",
-      "authors": "Xujie Sun, Linghan Cai, Min Li, Jingyun Chen, Xuemin Xue, ...",
-      "abstract": "Abstract Large B-cell lymphomas are molecularly heterogeneous mature B-cell neoplasms in which assessment of MYC , BCL2 , and BCL6 rearrangement status contributes to integrated diagnosis, risk stratification, and treatment planning. Fluorescence in situ hybridization (FISH) remains the standard method for detecting these rearrangements but can be time-consuming, tissue-consuming, and resource-intensive. Here, we present HE2FISH, a weakly supervised deep-learning framework for slide-level prediction of FISH-defined MYC , BCL2 , and BCL6 rearrangement status from routine haematoxylin and eosin (H&E)-stained whole-slide images of cases diagnosed in routine practice as large B-cell lymphoma and showing a diffuse growth pattern. Across a multicenter cohort of 1377 patients from five hospitals with paired H&E and FISH data, HE2FISH demonstrated robust cross-center generalization, achieving a mean external area under the receiver operating characteristic curve exceeding 0.81 for single-gene prediction, and also showed evaluable performance for FISH-defined co-rearrangement patterns. In the CHCAMS cohort with survival follow-up, HE2FISH-predicted rearrangement status stratified overall and disease-free survival comparably to FISH. Attention-based analyses provided visual summaries of high-attention image regions associated with model predictions, and incorporation of 13 structured clinicopathological variables improved performance in selected settings, particularly for co-rearrangement prediction. By generating rearrangement-probability estimates from routine H&E-stained slides without additional tissue use at the prediction stage, HE2FISH provides an H&E-based prescreening approach that may support prioritization for confirmatory molecular testing within integrated diagnostic workflows.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.1038/s41746-026-03238-5",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "npj Digital Medicine",
-      "direction": "llm",
-      "id": "5ab3aab1e998"
-    },
-    {
-      "title": "From Real to Synthetic: An Analytical Machine Learning and Generative AI Approach for Reducing Early Readmissions in U.S. Diabetic Patients",
-      "authors": "Md. Kamruzzaman, Sujoy Saha, Md Nazmul Alam Bhuiyan, Md. Shoeb Siddiki, Rabi Sankar Mondal, ...",
-      "abstract": "US healthcare systems struggle with hospital readmissions, especially within 30 days of release. ML-based prediction of hospital readmission is a significant milestone for healthcare professionals to efficiently manage healthcare quality, premature readmissions, post-discharge follow-ups, incur large costs and identify high-risk patients. Many disadvantages still prohibit these models from being widely adopted and successful. This research proposes a promising solution to the challenge of early hospital readmissions among diabetic patients in the U.S. by combining ML and generative artificial intelligence (AI) techniques. Utilizing the UCI Diabetes 130-US Hospitals Dataset, the study develops predictive models for 30-day readmission risks using conventional Random Forest (RF), K-Nearest Neighbors (KNN), and Gradient Boosting Classifier (GBC)—alongside Conditional Tabular Generative Adversarial Networks (CTGAN) and Variational Autoencoders (VAE) for synthetic data augmentation. These models effectively address the issue of class imbalance, significantly improving model accuracy, fairness, and interpretability. Among all classifiers, RF achieved the highest accuracy (83%), indicating its robustness in handling complex clinical data. The results underscore the value of integrating structured EHRs with advanced AI to enable early interventions, equitable resource distribution, and improved patient outcomes. Future research will incorporate unstructured clinical data and validate models across diverse hospital environments.",
-      "date": "2026-09-11",
-      "url": "https://doi.org/10.32996/fcsai.2026.5.9.22",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Computer Science and Artificial Intelligence",
-      "direction": "medical",
-      "id": "01c75c4c09eb"
-    },
-    {
-      "title": "VG-RAG: verification-gated retrieval-augmented generation",
-      "authors": "G. Kirubavathi, M. Gopi, K. S. Vidhun",
-      "abstract": "Retrieval Augmented Generation (RAG) improves the factual grounding of large language models by conditioning the outputs based on the retrieved passages. The main drawback of the present Retrieval Augmented Generation model is its implicit nature, where the outputs are based on the retrieved passages. If the passages are not relevant, outdated, or contradictory, the generator will propagate hallucinations before the activation of the correction mechanism. We propose Verification-Gated Retrieval-Augmented Generation (VG-RAG) , where the information retrieved by the system is first sanitized by a deterministic pre-generation verification gate. VG-RAG checks the epistemic qualities of the passage on three fronts: semantic relevance, constraint-aware internal consistency, and corroborative agreement. These are combined using a non-compensatory multiplicative gate that requires all reliability thresholds to be met simultaneously. This prevents any single high-quality signal from overcoming the lack of a signal in other dimensions. Any passage that does not meet these criteria is rejected outright; those meeting the middle confidence criteria are conditionally promoted using an external web-based promotion-only audit. If no passage meets these criteria, the system abstains entirely. We perform experiments with the 150-query HaluEval QA and TruthfulQA benchmarks. The Context Leakage Rate of VG-RAG is 83 % lower than the baseline RAG (0.50 \\(\\rightarrow\\) 0.09 on HaluEval; 0.44 \\(\\rightarrow\\) 0.08 on TruthfulQA), and the Verified Purity of VG-RAG is between 0.70 and 0.85 for the queries for which it returns a response. A falsification test, inspired by the Popperian method, verifies the effectiveness of active adversarial web verification by demonstrating its capacity to falsify 89.3 % of counterfactual claims (95 % CI: 0.83–0.96), while leaving factual statements intact. A controlled ablation study verifies the qualitative distinctness of the failure modes targeted by each of the gate components, as well as the non-compensatory scoring, which is a design choice but also a safety imperative for the retrieval-augmented generation task. Repository : https://github.com/Gopikrish-30/VG-RAG",
-      "date": "2026-09-11",
-      "url": "https://doi.org/10.1038/s41598-026-67853-8",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Scientific Reports",
-      "direction": "medical",
-      "id": "a1fb5842f515"
-    },
-    {
-      "title": "An integrated machine learning framework for detecting and stratifying adverse drug reactions from bilingual clinical records",
-      "authors": "Jitimon Angskun, Sasiwimon Korbua, Thara Angskun",
-      "abstract": "Medication-related harm remains a major source of preventable patient injury, and adverse drug reactions (ADRs) require effective pharmacovigilance systems. Although electronic medical records (EMRs) contain rich clinical information, ADR surveillance still relies heavily on manual chart review, which is labor-intensive and challenging in multilingual healthcare settings. This study introduces AIPharm, a two-component machine-learning framework for pharmacovigilance using bilingual Thai–English clinical narratives and structured EMR data. The first component detects ADRs from bilingual adverse event narratives, while the second stratifies ADR severity using structured clinical variables. These components address complementary but methodologically independent stages of an AI-assisted pharmacovigilance workflow. Using retrospective data from two psychiatric hospitals in Thailand between 2019 and 2025, the study analyzed 1278 bilingual narrative ADR reports and 4693 structured EMR records with 657 candidate clinical features. For narrative ADR detection, preprocessing ablation showed that numeric normalization was the most effective strategy, improving the weighted F1-score from 84.44% under the removal-based pipeline to 86.92%. Random Forest with numeric normalization achieved the strongest ADR detection performance while maintaining a low testing runtime of 14 ms. For structured ADR severity stratification, Random Forest achieved the highest test F1-score of 83.20% with 200 selected features. In contrast, Linear SVM achieved comparable performance with the fastest testing runtime, supporting its usefulness for rapid inference. Class-level analysis showed that Severe ADR remained the most difficult category to predict, with most misclassified severe cases assigned to the adjacent Moderate ADR class. AIPharm demonstrates the feasibility of combining bilingual clinical text processing with structured EMR-based modeling to support scalable, AI-assisted medication safety monitoring in multilingual healthcare environments. The framework may help prioritize suspected ADR reports, support severity assessment, and improve the consistency of pharmacovigilance workflows while preserving the role of expert clinical judgment.",
-      "date": "2026-09-11",
-      "url": "https://doi.org/10.1016/j.health.2026.100491",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Healthcare Analytics",
-      "direction": "medical",
-      "id": "dce23b5e3a5f"
-    },
-    {
-      "title": "Early recognition of sepsis-associated acute kidney injury based on BioBERT-BPNN multimodal clinical data analysis",
-      "authors": "Yufeng Chen, Hongyang Bian, Yuye Li",
-      "abstract": "BACKGROUND: Sepsis-associated acute kidney injury (SA-AKI) is a common and serious complication in intensive care units, marked by high incidence, rapid disease progression, and poor clinical outcomes. Due to its complex pathophysiology and nonspecific clinical manifestations, early recognition of SA-AKI remains highly challenging. METHODS: This study aims to achieve early recognition of SA-AKI using clinical records of sepsis patients. A dual-center dataset of sepsis patients is constructed by integrating 1,000 cases from the publicly available MIMIC-IV database and 400 cases from the electronic medical records system of Shandong Public Health Clinical Center. Multimodal data are generated for each sepsis case by extracting 33 risk factors from multi-source clinical information. A BioBERT-BPNN multimodal model is developed, in which the BioBERT module extracts semantic features from textual data, the BPNN module captures nonlinear features from numerical data, and MLP module is applied for multimodal feature fusion and classification. RESULTS: The proposed model demonstrates stable and reliable performance for early recognition of SA-AKI on the MIMIC dataset and exhibits good cross-center generalizability and robustness on the external Hospital dataset. Dual-center data enhances the model's adaptability to local cases and improves its clinical applicability. Moreover, multimodal data have complementary value, the multimodal model outperforms single-modality models. CONCLUSION: The proposed BioBERT-BPNN multimodal model effectively integrates textual and numerical information and improves the performance of early SA-AKI recognition. Leveraging dual-center multi-source heterogeneous clinical data enhances its applicability in real-world clinical settings. This study could provide valuable reference for timely intervention, optimized decision-making, and improved outcomes in sepsis patients at risk of AKI, holding important clinical research value.",
-      "date": "2026-09-11",
-      "url": "https://doi.org/10.1371/journal.pone.0357602",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "PLoS ONE",
-      "direction": "medical",
-      "id": "6b3f1b295938"
-    },
-    {
-      "title": "AI-driven genotype-phenotype modeling: a framework integrating multi-modal single-cell genomics and reverse vaccinology for de novo design of multi-epitope cancer vaccines",
-      "authors": "Mahabub Mallik, Sahid Afrid Mollick",
-      "abstract": "Cancer vaccines have emerged as a promising strategy for personalized cancer immunotherapy; however, their development has traditionally relied on bulk sequencing approaches that average molecular information across millions of cells, thereby obscuring the extensive intratumoral heterogeneity that drives disease progression, therapeutic resistance, and immune escape. Recent advances in multi-modal single-cell genomics have transformed the ability to characterize tumors at unprecedented resolution, enabling the identification of distinct cellular populations, clonal evolutionary trajectories, and complex tumor-immune interactions. In parallel, artificial intelligence (AI) has rapidly expanded the capabilities of reverse vaccinology by facilitating large-scale analysis of genomic and immunological datasets for neoantigen discovery and vaccine design. This review aims to present a unique conceptual framework for future personalized cancer immunotherapies, rather than simply integrating the already established approaches. The framework is built on two levels: (1) filtering of false-positive targets using multi-modal single cell data and removing antigen loss clones; and (2) feeding the resulting rigorously filtered data into advanced structural and generative AI models to inform de novo design of multi-epitope vaccines. Particular emphasis is placed on the application of deep learning, graph neural networks, transformer architectures, and generative AI models for data preprocessing, clonal evolution analysis, immune microenvironment characterization, neoantigen prioritization, and peptide–major histocompatibility complex (MHC) interaction prediction. Furthermore, we discuss the development of integrated computational pipelines capable of translating high-resolution multi-modal single-cell data into personalized multi-epitope cancer vaccines. Finally, we highlight the major translational challenges, including model interpretability, tumor plasticity, manufacturing constraints, and clinical implementation. By integrating multi-modal single-cell genomics with advanced AI methodologies, reverse vaccinology is poised to accelerate the development of highly targeted, adaptive, and durable cancer vaccines, offering a promising roadmap for the future of personalized cancer immunotherapy.",
-      "date": "2026-09-11",
-      "url": "https://doi.org/10.3389/fgene.2026.1909167",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Genetics",
-      "direction": "cell",
-      "id": "effdc2bb1202"
-    },
-    {
-      "title": "Artificial Intelligence application for diagnosis biomarkers, medicine designing and Chemotherapy for Breast Cancer (BC) using PEG linkage",
-      "authors": "Majid Monajjemi, Oktay Bıyıklıoğlu, Fatemeh Mollaamin, Amir H. Shahriari, Serhat Karabıcak, ...",
-      "abstract": "Background: Chemotherapy is a fundamental and rapidly acting modality for cancer treatment that employs specific anticancer agents such as cyclophosphamide, 5-fluorouracil, and methotrexate. It is administered either with curative intent, typically through defined drug combinations, or with palliative intent, aiming to prolong survival and alleviate symptoms. Aim: This work highlights the transformative synergy between artificial intelligence (AI) and quantum biology in advancing the detection and treatment of breast cancer. Recent clinical research in chemotherapy underscores the expanding role of AI-driven deep learning (DL) frameworks and machine learning (ML) applications in OMIC-based precision diagnostics, rational drug design, and personalized therapeutic strategies enabled through biomarker discovery. The integration of intelligent medical engineering with quantum biological principles and deep learning methodologies offers significant advancements in targeted drug delivery, minimizes the adverse effects and toxicity associated with chemotherapeutic agents, and enables robust real-time monitoring of treatment responses. Collectively, these innovations demonstrate substantial potential to enhance therapeutic efficacy and improve clinical outcomes in breast cancer (BC) management. Methodology: We simulated a series of anti-breast-cancer agents including cyclophosphamide, 5-fluorouracil, and methotrexate combined via a polyethylene glycol (PEG) linker using QM/MM methods. This approach aims to improve therapeutic effectiveness while reducing side effects, guided by deep learning and AI-based optimization strategies. Finally, this study provides an overview of current trends in AI-based healthcare nanotechnologies and concludes that the integration of AI into healthcare offers significant benefits, paving the way toward a more advanced and effective future in medicine. Results: PEG conjugation in CP–[PEG(n)]–5-FU conjugates represents a strategy to extend circulation time and reduce immunogenicity by increasing hydrodynamic size and shielding epitopes from immune surveillance .The amino acids from the ligand {CP–[PEG(n)]–5-FU (n = 2–18)} that interact with 1JNX are Cys1697, Arg1699, and Asp1739 in the H–M interaction, Asp1692 and Cys1692 in the V–M interaction, Glu1698 and Val1740 in the V–S interaction, and finally only one residue (Glu1698) in the H–S interaction. These residues are also completely located within the active site of 1JNX, which represents the crystal structure of the BRCT region associated with BC. Conclusions: Up to now, biotechnology in medical Artificial intelligence (AI) has immense potential for various applications in the pharmaceutical industry. AI enables the design of novel drugs for delivery to tissue and cell targets based on the discovery of specific chemical structures. A subfield of AI known as machine learning is commonly used in disease analysis and detection. Obviously, the results of predicting experimental help improve the precision of the testing output, significantly. Based on machine learning analysis, the systems {CP–[PEG(n)]–5-FU (n = 30–35)} were identified as the most favorable candidates for these simulations.",
-      "date": "2026-09-11",
-      "url": "https://doi.org/10.15446/rcciquifa.v55n3.129588",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Revista Colombiana de Ciencias Químico Farmacéuticas",
-      "direction": "cell",
-      "id": "c9318dc9f898"
-    },
-    {
-      "title": "DYNAMIC SYMBOLIC DEEP REINFORCEMENT LEARNING STATE-DIFFERENTIATED REWARDS AND ADAPTIVE WORLD MODELS FOR DATA-EFFICIENT SEQUENTIAL DECISION MAKING",
-      "authors": "Nikhil Malhotra",
-      "abstract": "Deep reinforcement learning (DRL) can achieve strong sequential decision-making performance, yet many methods remain interaction-intensive and can adapt slowly when environment dynamics, objectives, or task semantics change.We propose Dynamic Symbolic Deep Reinforcement Learning (DSDRL), a neuro-symbolic framework that couples a persistent symbolic state representation with an adaptive world model, model-based trajectory imagination, and state-differentiated reward shaping.The central hypothesis is that explicitly representing task-relevant changes between consecutive symbolic states can improve sample efficiency and post-change adaptation relative to policies trained only from externally specified scalar rewards.In contrast to symbolic reinforcement-learning architectures in which symbolic planning primarily schedules learned subtasks, DSDRL uses symbolic state as a shared interface across perception, dynamics learning, planning, reward computation, and control.The world model is updated when observed transitions disagree with predicted transitions, allowing the agent to revise its internal dynamics as interaction reveals new Nikhil Malhotra https://iaeme.com/Home/journal/IJAIML",
-      "date": "2026-09-11",
-      "url": "https://doi.org/10.34218/ijaiml_05_02_005",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "",
-      "direction": "llm",
-      "id": "bb077c4fca0a"
-    },
-    {
-      "title": "MRFlow: Mechanism-Structured Residual Flow Matching for Virtual Cell Perturbation Prediction",
-      "authors": "Haojie Yang, Ran Su",
-      "abstract": "Predicting cellular responses to chemical and genetic perturbations is a central test for AI virtual cells, yet many single-cell models reduce each condition to an average expression shift. This target is misaligned with perturbation biology: rare states, resistant subpopulations, and context-dependent effect sizes may coexist under the same intervention. MRFlow treats virtual-cell prediction as conditional transport between empirical single-cell measures. Control and perturbed cells are embedded in a variational latent state space, greedy low-cost supervision is constructed over detached minibatch states, and a conditional flow-matching vector field transports control populations toward perturbed populations. The field decomposes into a mechanism-structured affine dictionary, which recombines shared latent response operators with a low-rank condition-specific correction, and a spectrally controlled residual field for nonlinear cell-level variation. Genetic perturbations are encoded through a regulatory-graph GCN, chemical perturbations through Morgan fingerprints, and both enter the same conditional dynamics interface. Across eight gene and drug perturbation benchmarks, MRFlow attains the highest composite score while preserving competitive raw performance on differential-expression and distributional metrics. The results support latent distribution transport as a principled and empirically effective formulation for perturbation-aware virtual cell modeling.",
-      "date": "2026-09-10",
-      "url": "https://arxiv.org/abs/2610.13966v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.13966v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "cell",
-      "id": "3e963a2dd214"
     }
   ]
 }
