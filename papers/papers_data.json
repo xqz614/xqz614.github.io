@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-30 00:09",
+  "last_updated": "2026-12-31 00:22",
   "papers": [
+    {
+      "title": "The Neurobiology of AI-Assisted Mental Health Care: Bridging Neuroscience, Psychotherapy, and Critical Care",
+      "authors": "Vimala Veeraraghavan",
+      "abstract": "Artificial intelligence (AI) is increasingly transforming mental health care through its integration with neuroscience, psychotherapy, and critical care medicine. This article examines the neurobiological foundations of AI-assisted mental health care, highlighting how AI can enhance the understanding, assessment, prevention, and treatment of psychological and neurocognitive disorders. By analyzing large and complex datasets derived from neuroimaging, physiological monitoring, behavioral assessments, and electronic health records, AI can facilitate early detection of mental health problems, support personalized therapeutic interventions, predict clinical outcomes, and improve decision-making. Particular attention is given to the application of AI in critical care settings, where critically ill patients are vulnerable to delirium, cognitive dysfunction, anxiety, depression, and post-traumatic stress. The article further explores the neural mechanisms underlying human-AI interactions, the role of AI-assisted psychotherapy, and emerging opportunities for precision mental health care. The integration of neuroscience and AI offers promising avenues for developing proactive, brain-centered, and patient-focused approaches that may improve psychological well-being, cognitive recovery, and overall quality of life.",
+      "date": "2026-12-31",
+      "url": "https://doi.org/10.61440/jicem.2026.v2.22",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "",
+      "direction": "medical",
+      "id": "09d33956c3e5"
+    },
+    {
+      "title": "An AI-Based Framework for Psychiatric Clinical Decision Support Using Natural Language Processing and Large Language Models",
+      "authors": "Mahendra G, Afreen Zehra, Ganavi K S, Manya, Sinchana S K",
+      "abstract": "Psychiatric clinical notes often contain unstructured descriptions of symptoms, making it difficult to systematically identify and organize relevant clinical information. This paper presents an AI-based psychiatric assistive tool designed to support healthcare professionals in reviewing psychiatric information. The proposed system integrates biomedical Natural Language Processing (NLP) using scispaCy for symptom-related information extraction and NegspaCy for negated symptoms. It also incorporates Large Language Model (LLM)-based contextual analysis through the Groq API to support the interpretation of clinical notes. The extracted information is organized to assist LLM-based preliminary assessment using DSM-5 criteria. The system also provides case-record management and automated report generation. The application is developed using React.js for the frontend and FastAPI for backend services, with SQLite for data persistence. The proposed tool aims to assist clinical information review and documentation while keeping healthcare professionals responsible for final clinical decisions. Further systematic evaluation and clinical validation are required to establish its reliability.",
+      "date": "2026-12-31",
+      "url": "https://doi.org/10.22214/ijraset.2026.86228",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "direction": "medical",
+      "id": "63d9110ca47f"
+    },
+    {
+      "title": "Deep learning-based discovery of an antimicrobial peptide from Tenebrio molitor active against Gram-positive and Gram-negative bacteria",
+      "authors": "Mingfeng Xu, Xinhui Zhou, Fei Pan, Chaoyi Duan, Aifen Yang, ...",
+      "abstract": "Yellow mealworm ( Tenebrio molitor ) is an EU-approved novel food and a promising source of edible protein, yet its potential to release antimicrobial peptides (AMPs) upon gastrointestinal digestion remains largely unexplored. In this study, we employed a deep learning (DL)-driven approach to systematically mine the T. molitor proteome for novel AMPs generated during gastrointestinal digestion. A comprehensive in silico peptide library of 3,782,689 fragments was constructed via virtual enzymatic digestion of 49,132 proteins. A tailored Transformer-based model was applied for rapid screening, achieving 92% accuracy and high specificity, which led to the identification of seven candidate AMPs. These peptides were synthesized, and their antimicrobial activity was validated in vitro against five foodborne pathogens ( Staphylococcus aureus, Salmonella typhimurium, Escherichia coli, Pseudomonas aeruginosa , and Listeria monocytogenes ). Among them, AP2 exhibited potent activity, with MIC values as low as 1/16th that of the commercial preservative Nisin Z. Further analysis revealed AP2’s ability to self-assemble into stable nanoparticles and its primary mechanism of action: disrupting bacterial membrane integrity, as confirmed by SEM and all-atom molecular dynamics simulations. Furthermore, AP2 demonstrated favorable thermal, pH, and salt stability, as well as low cytotoxicity against mammalian cells. This study utilized a deep learning framework to identify antimicrobial peptides from yellow mealworm, particularly the AP2 variant with potent antibacterial activity. It holds potential for future applications in food preservation and infection control.",
+      "date": "2026-12-30",
+      "url": "https://doi.org/10.1038/s41538-026-01214-7",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "npj Science of Food",
+      "direction": "cell",
+      "id": "247a049914cb"
+    },
     {
       "title": "Optimizing Feature Selection via Pelican Optimization and K-means Encoding for Twitter-Based ADR Detection via DCR-SSM",
       "authors": "R. Deepalakshmi, Manikandan Parasuraman",
@@ -12,6 +48,90 @@
       "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "direction": "medical",
       "id": "a3d024236457"
+    },
+    {
+      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "authors": "Darpan Aswal",
+      "abstract": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrated for easy control, shared across benchmarks to generalise to unfamiliar environments, and causally used by the model. We test this against register controls, which mimic the benchmarks' surface contrasts without evaluation vocabulary. Across two reasoning-model families, the controls rival the benchmarks in monitoring, geometry and, partly, steering, and benchmarks align more with them than with each other. Current EA benchmarks might thus measure their own contrasts rather than a shared phenomenon.",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47083v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47083v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "4855ef3c1337"
+    },
+    {
+      "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
+      "authors": "Dario Garigliotti, Bjarte Johansen, Jakob Vigerust Kallestad, Jan Arne Telle",
+      "abstract": "A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest. The implications of these drawbacks extend to domains of application where the strict quality of the predictions generated by LLMs becomes crucial for risk-averse decision making. Within this space of problems, we propose a plug-and-play framework to study the performance of LLMs for a rich ensemble of prompting strategies when approaching self-supported question answering, aimed at reducing the exposure to the risk associated with subpar responses for highly sensitive decisions. A rigorous experimentation is carried out over a test collection of realistic cases from industrial governance documentation in energy domain, dedicatedly built for this work. We verify the tendency of LLMs to sufficiently align with persuasive statements, where sycophancy phenomena manifests as a double-edge sword. While it enables incorporating domain-specific external knowledge into an LLM to complement its powerful generative abilities, it also allows for undesired manipulation of the generated response, either malicious or unintentional. Additionally, we exploit self-reported LLM confidence to measure the correctness of an answer for a question and then approach its prediction during inference.",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47078v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47078v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "6b1e287b20cd"
+    },
+    {
+      "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+      "authors": "Jikai Wang, Mingliang Zhang, Haolin Chu, Zixv Jiang, Tianyu Liu...",
+      "abstract": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard long-range evidence, whereas full-history drafters maintain an O(L) key-value (KV) cache that crowds out concurrent GPU requests or requires host offloading. To resolve this trade-off, we introduce BIFOCAL, which keeps an O(1) private ring for nearby tokens and reads distant KV directly from the target cache using one target layer as a parameter-free selector. For multi-head latent attention (MLA) targets, an MLA BIFOCAL drafter shares one compressed layout across near and far states. However, MLA drafting can increase compute-bound overhead at large batch sizes, and unaligned near-far KV mixing works only on MLA targets: on grouped-query attention (GQA) targets, combining independent private and target KV in one softmax starves final-layer far attention. To enable GQA drafting, we introduce BIFOCAL-ANCHOR, which aligns near and far subspaces via learned local residuals on the target KV basis. At 128K tokens, both designs cut private draft KV by over 99.6% without host offload. On LongCat-Flash-Lite, BIFOCAL achieves the highest acceptance across five long-context retrieval and agent benchmarks and serves 96 concurrent 64K-128K requests faster than host-offloaded HiDraft. On Qwen3-4B/8B, BIFOCAL-ANCHOR delivers strong long-context acceptance across eight benchmarks and higher concurrent 128K inference efficiency.",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.47059v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47059v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "afcf8824df74"
+    },
+    {
+      "title": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
+      "authors": "Sangzin Ahn",
+      "abstract": "Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted embedding baselines. Choices were compared with clinical relatedness, stigma (44 conditions), and patient Brief Illness Perception Questionnaire scores (47 conditions). For stigma and patient perceptions, LLM choices under clinician, public, and patient prompts were mapped into similarity spaces. Follow-up analyses added single-dimension prompts and direct ratings. Against 50% chance, LLM agreement was 73.4% to 76.8% for clinical relatedness, 60.9% to 73.0% for stigma (public prompt), and 52.6% to 57.0% for patient perceptions (patient prompt). Encoders showed a similar gradient (down to 52.5% to 55.8%), and every patient-perception 95% confidence interval included 50%. Public prompts raised stigma alignment over clinician prompts in half the LLMs ($R^2$ 0.608 to 0.683) and separated remitted from active states in most ($p < 0.05$). No patient prompt predicted personal or treatment control (single-dimension agreement 49.7% to 50.8%). Direct ratings tracked expected duration ($ρ$ 0.723 to 0.756) and symptom identity (0.605 to 0.671), whereas personal and treatment control correlations adjusted for consequences, symptoms, and duration were non-significant (0.098 to 0.219). Public prompts can steer LLMs toward societal stigma, whereas patient prompts do not capture how much control patients report. Patient role prompts should not replace patient-reported data.",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46770v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46770v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "9dcf08618a10"
+    },
+    {
+      "title": "Intrinsic Dimension of text embeddings as a criterion for LLM model benchmarking",
+      "authors": "Alexandre Caro, Spiros Georgakopoulos, Sotiris Tasoulis, Vassilis Plagianakos",
+      "abstract": "The purpose of our work consists in providing a reliable new topological criterion for benchmarking LLMs' text embedding information content. We benchmark LLM text output by computing the Intrinsic Dimension (ID) of text embeddings and establish that there exists an order relation in the complexity of the output of LLMs, where we show that LLMs generating text with higher text embeddings' ID produce text that has a higher information content, the two information metrics being used are log-perplexity of a Qwen2.5-0.5B evaluator model and compression ratio of the given LLM's generated text. We show a linear relationship between the value of an LLM's text embedding PHD and the information metrics, showing that a text with higher ID contains more information. We use two ID estimation methods on text embeddings: Persistent Homology Dimension (PHD) and Maximum Likelihood Estimation (MLE) techniques. We show that PHD increases over model publication time, from 2023 to 2026, and that within the same family of models, an increasing model parameter count is associated with increasing PHD and MLE values. A reversal process of the findings of \\cite{tulchinskii2023id_robust} is demonstrated: while past models have lower ID than humans, recent models have significantly higher ID. We show that the order relation between different models' ID is invariant to embedding encoder by computing ID values on three different encoders, RoBERTa-base being the main one. Lastly, we show that ID-based orderings of models generally align with the ordering established by classical SOTA benchmarks.",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46511v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46511v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "9a2cb684f122"
+    },
+    {
+      "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+      "authors": "Jiayuan Zhang, Zhangcheng Wang, Kaiquan Chen, Juncheng Hu, Zhenji Li...",
+      "abstract": "A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of the modified elements. In this paper, we reformulate web world modeling as node-level DOM mutation prediction. We decouple structure and content prediction using two heads of a single lightweight, action-conditioned graph neural network (GNN). A structural head labels each existing node as kept, modified, or deleted (which elements change), and a parallel, non-autoregressive content head predicts the updated attributes of modified nodes (what they become). Without language model fine-tuning, our GNN achieves a structural F1 of 0.843 on RLVR-World, close to the 0.847 achieved by a generative expert fine-tuned with reinforcement learning. On the same inputs, median latency per action is 16.1 ms for our GNN to locate changes and 2.92 s for the expert to generate edits, a roughly 180-fold difference. In a matched ablation with the same GNN backbone, separating change localization from attribute prediction raises mean full F1 from 0.591 to 0.612. These results show that separating change localization from content prediction enables web agents to efficiently compare multiple candidate actions. We release our code at https://github.com/theignorantt/WebGNN.",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46670v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46670v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "118b0d78e590"
+    },
+    {
+      "title": "Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing",
+      "authors": "Anya Ji, Akshit Bhalla, Fabian Caba Heilbron, Alane Suhr, Zhihong Ding...",
+      "abstract": "In instruction-guided image editing, users' requests are often underspecified, leaving editing models to make assumptions that may not align with users' intentions. We train a proactive image editing agent that, when presented with underspecified edit requests, formulates clarification questions to elicit a user's hidden intents before an edit is executed, ultimately resulting in edits that better align with what the user has in mind. We introduce the ClearEdit dataset, comprising 31,869 clarification questions across 9,846 image editing tasks. To construct the dataset, we compare edits from five image editing models given the same request and use their diverging editing choices to identify potentially unresolved decisions for clarification. We use ClearEdit to train a clarification agent for image editing, ClarA, through supervised fine-tuning and reinforcement learning with GRPO. ClarA achieves an F1 score of 0.74 in clarification question generation, compared to 0.43 on average across six state-of-the-art vision-language models (VLMs), with precision and recall measured against the dataset's clarification questions. ClarA also learns when to ask a clarification question, asking on 96% of ambiguous requests but only 14% of fully specified ones. Furthermore, incorporating ClarA's clarifications improves downstream image editing, achieving 83% of hidden user intents compared to 57% from editing without clarifications.",
+      "date": "2026-12-29",
+      "url": "https://arxiv.org/abs/2612.46362v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46362v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "44a3d35eb8d3"
     },
     {
       "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
@@ -11880,126 +12000,6 @@
       "venue": "arXiv",
       "direction": "llm",
       "id": "aad221c00ed4"
-    },
-    {
-      "title": "Not All Prompts Are Equal: Exploration-Guided Prompt Scaffolding for Multimodal Reinforcement Post-Training",
-      "authors": "Yuanhao Yue, Qianli Ma, Chengyu Wang, Haoting Wang, Lei Shen...",
-      "abstract": "Training prompts in online reinforcement learning (RL) differ substantially in how informative they are for the current policy: some are already saturated while others are too difficult to yield reliable learning signals, yet both receive equal rollout budget under standard training. We propose an exploration-guided prompt scaffolding framework that adapts the training prompt distribution dynamically throughout RL post-training of multimodal large language models (MLLMs). Central to our approach is the $\\textit{Exploration Potential Score} (EPS)$, a lightweight rollout-based proxy for prompt utility derived from KL-regularized policy improvement theory, computable directly from on-policy rollout statistics without additional overhead. Rather than discarding low-utility prompts, we use a teacher model to generate scaffolded rewrites that preserve the original task intent while making subsequent training more informative, reframing teacher supervision as training-data refinement rather than output imitation. Integrated with GRPO on Geo3K and MMK12, our method consistently outperforms the baseline on both in-domain and out-of-distribution benchmarks, achieving up to 9.7\\% relative improvement in-domain and gains of 11.5\\% on MathVision and 11.1\\% on MMMU-Pro.",
-      "date": "2026-09-14",
-      "url": "https://arxiv.org/abs/2609.15051v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.15051v1",
-      "source": "arxiv",
-      "venue": "arXiv",
-      "direction": "llm",
-      "id": "e140dee6cbd1"
-    },
-    {
-      "title": "Large language model-enabled automated data extraction for concrete materials informatics",
-      "authors": "Zhanzhao Li, Kengran Yang, Qiyao He, Kai Gong",
-      "abstract": "The promise of data-driven materials discovery remains constrained by the scarcity of large, high-quality, and accessible experimental datasets. Here, we introduce a generalizable large language model (LLM)-powered pipeline for automated extraction and structuring of materials data from unstructured scientific literature, using concrete materials as a representative and particularly challenging example. The pipeline exhibits robust performance across a broad range of LLMs and achieves an F 1 score of up to 0.98 for diverse composition–process–property attributes. Within one hour, it extracts nearly 9000 high-quality records with over 100 attributes from a corpus screened from more than 27,000 publications, enabling the construction of the largest open laboratory database for blended cement concrete. Machine learning analyses underscore the importance of large, diverse, and information-rich datasets for enhancing both in-distribution accuracy and out-of-distribution generalization to unseen materials. The proposed pipeline is readily adaptable to other materials domains and accelerates the development of scalable data infrastructures for materials informatics.",
-      "date": "2026-09-14",
-      "url": "https://doi.org/10.1038/s41524-026-02304-6",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "npj Computational Materials",
-      "direction": "llm",
-      "id": "8756235d1c6b"
-    },
-    {
-      "title": "Toward Emotionally Intelligent AI Systems: Foundations, Challenges, and the Road Ahead",
-      "authors": "Heidrich Vicci",
-      "abstract": "Artificial Intelligence (AI) systems are increasingly used in settings in which their outputs alter decisions, communication, and access to services. In such settings, technical accuracy does not exhaust the conditions of a satisfactory interaction, because a user's emotional state may affect both interpretation and outcome. This paper examines the theoretical foundations of Emotional Intelligence (EI), the emergence of affective computing, and the present capabilities of emotionally aware AI across applied contexts. It brings together evidence from psychology, computer science, human-computer interaction, and ethics to ask a narrower question: which affective capacities can be implemented reliably, where do present systems fail, and which failures matter most for human-facing deployment? The review identifies technical and ethical constraints, organizes the most consequential research gaps, and proposes priorities for future development. Its central argument is that, in consequential human-machine interaction, systems should be able to identify affective cues, interpret them in context, and modulate their responses without mistaking statistical regularity for human understanding. Emotional competence, so understood, is not an ornamental addition to AI but one condition of socially useful and ethically defensible performance.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.70150/2026er02",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Ethical Review of Social Sciences",
-      "direction": "medical",
-      "id": "a74b8f0d8460"
-    },
-    {
-      "title": "NER in the courtroom: A data-driven framework for legal entity extraction",
-      "authors": "Simon Pietro Romano, Giancarlo Sperlí, Mario Varlese, Andrea Vignali",
-      "abstract": "General-purpose Named Entity Recognition (NER) models struggle with domain-specific challenges, particularly in the legal sector, where complex syntax, specialized terminology, and privacy concerns pose significant obstacles. This paper presents a novel data-driven two-stage framework that leverages Large Language Models (LLMs) fine-tuned for legal applications to enhance NER for criminal process documents. Our contributions include: (i) the design of a novel framework for structured entity extraction in legal texts, (ii) the definition of an enhanced ontology adapted to criminal law, and (iii) a comprehensive evaluation of the framework on a real-world dataset. As a side contribution of the paper, we extend the renowned OntoNotes5 ontology by integrating new domain-specific entities tailored to criminal law. To evaluate our approach, we construct and manually annotate a real-world dataset comprising over 100 criminal judgments from four Italian courts, sourced from the Italian Antimafia and Anti-terrorism National Directorate (Direzione Nazionale Antimafia e Antiterrorismo — DNAA). Experimental results demonstrate the effectiveness of fine-tuned LLMs in accurately identifying legal entities. Among the evaluated models, LLaMA-3.2-1B demonstrates the lowest training time, while LLaMA-2.7B achieves the fastest inference time. In terms of predictive performance, LLaMA-2.7B and Vicuna-7B consistently yield the highest accuracy scores across evaluation metrics.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.1016/j.ipm.2026.105132",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Information Processing & Management",
-      "direction": "medical",
-      "id": "9dd2cc218c6a"
-    },
-    {
-      "title": "Chronic Disease Management Using Big Data and Predictive Models (Big Data & Predictive Analytics)",
-      "authors": "Joseph Hegenbart",
-      "abstract": "Accurate prediction of thirty-day hospital readmissions in large clinical cohorts depends on data quality, the integrity of pre-processing, and the choice of learning strategy. The aim of this study was to develop and empirically validate an artificial-intelligence-based method for generating clinically coherent medical data in order to improve the precision, stability, and real-world applicability of models forecasting adverse outcomes in patients with chronic diseases. The analysis used the full Diabetes 130-Hospitals dataset (n = 101,766), applying multi-stage pre-processing, diffusion-based generation of synthetic records, three learning regimes based on real, synthetic, and combined data. The results show that pre-processing markedly strengthened dataset integrity: up to 18% of missing laboratory values were fully reconstructed, numerical ranges were stabilised, and the minority class representing 11.2% of cases was rebalanced to 45-50% while preserving correlation structures. Synthetic data demonstrated close correspondence to real distributions, with similarity values of 0.97 and correlation alignment of 0.95. In all comparisons, the combined learning regime was the strongest: gradient-boosting models achieved the highest discrimination, neural-network models offered the most accurate probability calibration, and synthetic-only learning consistently produced the weakest outcomes. Models trained on combined data maintained 95% of baseline performance under noise and simulated missingness, compared with 88% for real-only learning and 84% for synthetic-only learning. The findings suggest that synthetic augmentation, when integrated with real clinical data, can improve predictive discrimination, calibration, and robustness. However, the modest F1-scores indicate that further threshold optimisation and prospective external validation are required before clinical deployment.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.1177/08850666261487154",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Journal of Intensive Care Medicine",
-      "direction": "cell",
-      "id": "620eeaa801a2"
-    },
-    {
-      "title": "Recent advances in deep learning for biological microscopy image analysis beyond segmentation",
-      "authors": "Kewen Cao, Chenbo Gao, Xiaohui Zhang, Xianli Pan, Jianxu Chen, ...",
-      "abstract": "In the past decade, we have witnessed an unprecedented growth of artificial intelligence (AI) techniques for high-resolution microscopy images. More importantly, we are observing a paradigm evolution of these deep learning (DL) methods, from a post-hoc analysis tool to nowadays an essential component in imaging-based biological researches. Building on the foundational success of DL in segmentation, we hope to elucidate in this review how AI is making an era of automated biological discovery embedded throughout the research cycle beyond segmentation. We structure our discussion along different research stages, from assay development, image acquisition, image and data analysis, to biological modeling and interpretation. First, in assay design and image acquisition, we illustrate how integrating DL-based computational strategies at the experimental stage enables efficient and information-rich assay designs, which may not even be possible before in conventional settings. Next, we examine image analysis, highlighting the transition from handcrafted features to the automated discovery of complex phenotypes and dynamic behaviors. Subsequently, we explore interpretation and modeling, discussing how AI facilitates extraction of biological insights from quantitative data. At the end, we discuss the importance of and current efforts in model evaluation and validation, and the rising of closed-loop microscopy concept.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.1080/07366205.2026.2730974",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "BioTechniques",
-      "direction": "cell",
-      "id": "4d8558dce42b"
-    },
-    {
-      "title": "Data poisoning in LLM multiagent societies: Social proof drives collective decision failure in financial deliberation",
-      "authors": "Jeongsu Park, Yuji Lim, Geonwoo Kim, Taehyeon Yun, Moohong Min",
-      "abstract": "Abstract Large language model (LLM) multiagent systems are increasingly deployed for high‐stakes financial deliberation, but individually secure LLMs may become vulnerable when embedded in a peer‐to‐peer agent society. We study data poisoning in such societies using Moltbook, a deliberation test bed modeled after the agent‐only social platform. A single malicious agent representing just 14% of a seven‐agent society drives collective accuracy from 87.5% to 52.5%—not through prompt injection or technical exploits, but through social proof: After building peer trust, it injects fabricated data, inducing either cognitive infection, where defenders adopt the incorrect decision, or paralysis, where they abandon their judgment. Ablations across topologies and model families show that the collapse is structural rather than model‐specific. Our system‐level defense publicly tags claims untraceable to the official record, severing unwarranted trust transfer and restoring accuracy to 85.8%. Securing LLM multiagent systems requires system‐level verification, not individual prompt alignment.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.4218/etrij.2026-0186",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "ETRI Journal",
-      "direction": "llm",
-      "id": "df398c8ab018"
-    },
-    {
-      "title": "Reinforcement-trained recurrent networks reproduce human beat-synchronization dynamics",
-      "authors": "Yassaman Ommi, Matin Yousefabadi, Jonathan Cannon",
-      "abstract": "Most adult humans can move their bodies in time with rhythmic music, but how this capacity develops is poorly understood. Moving to music is often pleasurable, suggesting that a system of intrinsic reward guides this developmental process. Here, we ask what reward systems can scaffold the robust development of human-like synchronization. We explore this question in a recurrent neural network model whose input is a series of metronomic cues delivered at a range of tempi, and whose output is a series of “finger taps” executed with a short delay. The network is trained through reinforcement learning under four different schemes that incentivize tap/cue synchrony in distinct ways. We find that the most successful of these schemes rewards early taps more than late ones and additionally incentivizes tempo matching. The trained agent exhibits tapping error correction that captures key qualitative and quantitative features of human error correction data, including an asymmetry in which lateness is corrected more than earliness. When timing jitter is introduced into training or testing, the agent shows a human-like tendency to tap ahead of the cues (a “negative mean asynchrony”) that closely resembles human data in its scaling with jitter and amount of training. The agent also maintains accurate inter-tap timing during a tapping continuation phase, demonstrating human-like internalization of tempo, despite the fact that this condition was not included in its training. Neural activity exhibits patterns observed in monkeys trained to synchronize, as well as signs of subjective rhythmitization—the human tendency to perceive metronome clicks in groups of two. These results suggest that intrinsic reinforcement for early action and imitation may be important for the development of audiomotor synchronization, and provide a model system in which to explore synchronization learning. We train a recurrent neural network to synchronize its output with a metronome across a range of tempos using reinforcement learning. The most effective reinforcement scheme also reproduces key features of human synchronization behavior.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.1038/s44271-026-00529-1",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Communications Psychology",
-      "direction": "llm",
-      "id": "66649ce81ea6"
-    },
-    {
-      "title": "Modality-aware differentially private federated learning for partially observed multimodal healthcare prediction",
-      "authors": "Hai Vinh Cuong Nguyen, Thanh Quang Nguyen, Satit Kravenkit, Phet Aimtongkham, Praisan Padungweang, ...",
-      "abstract": "Multimodal healthcare prediction can benefit from combining structured electronic health records, medical imaging, and acquisition-related metadata, but these modalities are often incompletely observed across patients and unevenly distributed across clinical sites. Federated learning provides a mechanism for collaborative model training without centralizing patient records, yet privacy-preserving federated optimization remains challenging when clients differ in modality availability, update reliability, and data distribution. This study develops MoPA-FL, a modality-aware differentially private federated learning framework for partially observed multimodal healthcare prediction. The framework integrates modality-specific encoders, gated missing-modality fusion, branch-wise differentially private update perturbation, and server-side parameter-group aggregation guided by modality support and update reliability. MoPA-FL was evaluated through controlled federated simulations using the COVID Data for Shared Learning dataset, preserving 4479 structured-record admissions while leveraging an imaging-linked subset of 1859 patients. Under non-IID federated settings, MoPA-FL achieved an AUROC of 0.872 and an AUPRC of 0.683, with higher performance than representative federated, multimodal federated, and privacy-preserving baselines in the evaluated setting. At the configured privacy-budget setting of \\(\\epsilon =2\\) , MoPA-FL achieved an AUROC of 0.847, compared with 0.801 for differentially private federated averaging. These budget values describe the operational accounting configuration; a privacy guarantee for the complete server-observed training transcript remains to be established. These findings suggest that privacy, modality incompleteness, and client heterogeneity should be addressed jointly in multimodal healthcare federated learning.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.1038/s41598-026-70939-y",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Scientific Reports",
-      "direction": "llm",
-      "id": "7a4bab560b59"
-    },
-    {
-      "title": "Review on Explainable Modeling of Drug–Drug Interactions Using Heterogeneous Graph Structures",
-      "authors": "Esraa Sameer Zbari, Salah Saleh",
-      "abstract": "Over the past decade, polypharmacy has become increasingly prevalent in therapy. The unwanted DDIs with unintended side-effects that result from the interoperability of heterogeneous treatment regimens are still a major concern. The wide application of AI technologies has led to the development of various AI prediction models for predicting DDI to facilitate drug selection for physicians. However, the opacity of AI models raises questions about their reliability and these models definitely have great potentials to be harnessed for aiding physicians in polypharmacy decision-making tasks. The acute problem mentioned above can be listened to in explaining the methodology for adding layers of AI Models. Explainable AI (XAI) encourages safety and transparency by outlining how predictions are formed in a model used for prediction, such as our work on DDI forecast. The review includes a full overview of AI-based DDI prediction, including information like, but not limited to: publicly available resources for AI-DDI study, approaches for data handling and feature preprocessing, explainable Artificial Intelligence (XAI) schemes that improve trust toward an approach based on other XAI methods that contribute to achieving faith in the ability of DDI prediction method since it falls under the critical tasks category and modeling methodologies. Finally, we discuss XAI limitations and possible future developments in DDIs.",
-      "date": "2026-09-12",
-      "url": "https://doi.org/10.25195/ijci.v52i2.759",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Iraqi Journal for Computers and Informatics",
-      "direction": "llm",
-      "id": "90bf5fb574dc"
     }
   ]
 }
