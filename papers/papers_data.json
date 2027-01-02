@@ -1,6 +1,18 @@
 {
-  "last_updated": "2027-01-01 00:02",
+  "last_updated": "2027-01-02 00:29",
   "papers": [
+    {
+      "title": "QUERCETIN-DERIVED HYBRID MOLECULES AS POTENTIAL CANDIDATES FOR NEURODEGENERATIVE DISORDERS: CURRENT PROGRESS AND FUTURE PERSPECTIVES",
+      "authors": "Mahesh Kumar Gupta2 Laxmikant*1",
+      "abstract": "Quercetin-based hybrid molecules are an emerging, still thinly populated class of multi-target-directed ligands (MTDLs) for Alzheimer's disease (AD), Parkinson's disease (PD) and related disorders. Quercetin is a dietary flavonol with antioxidant, anti-inflammatory, metal-chelating and anti-amyloid activity, but its poor solubility, extensive first-pass metabolism and limited brain penetration have blocked clinical use.[1-3] Molecular hybridization, which joins quercetin to a second pharmacophore, aims to keep its pleiotropic activity while adding a validated mechanism such as cholinesterase or monoamine oxidase (MAO) inhibition. This review covers the biology and limits of quercetin, the design logic of hybridization, and the hybrid classes reported so far: quercetin–1,2,3-triazole conjugates, a computationally designed tacrine–quercetin ligand, metal complexes and nanoconjugates. Where quercetin-specific data are scarce, we draw on closely related flavonoid hybrids and on donepezil-, tacrine- and melatonin-based hybrids to show which design lessons should transfer. We also discuss structure–activity relationships, blood–brain barrier (BBB) penetration, and the main barriers to translation. The evidence base is dominated by in vitro and in silico work. The best-characterized experimental hybrids, quercetin–triazoles, show moderate butyrylcholinesterase inhibition (IC50 of about 11 µM for the best compound) plus antioxidant activity,[6] and in vivo data for true quercetin hybrids remain almost absent. We close with priorities for the field: systematic hybrid libraries, BBB-aware design, in vivo validation and AI-guided optimization.",
+      "date": "2027-01-01",
+      "url": "https://doi.org/10.5281/zenodo.25778366",
+      "pdf_url": "",
+      "source": "journal",
+      "venue": "European Journal Pharmaceutical and Medical Research",
+      "direction": "cell",
+      "id": "cd2321da1a4d"
+    },
     {
       "title": "More Steps, Not More Data: Re-Examining Data Augmentation for Few-Shot Biomedical Named Entity Recognition",
       "authors": "Agus Siswanto, Bambang Tutuko",
@@ -86,6 +98,102 @@
       "id": "db55f1a4a158"
     },
     {
+      "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+      "authors": "Zehong Wang, Xiaoguang Guo, Ziming Li, Ziyu Zeng, Weixiang Sun...",
+      "abstract": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene names. This knowledge, however, describes genes in general, such as the cell types they mark, whereas the answer in an analysis often depends on the measured state of the cells. It is therefore unclear whether and how well LLMs can carry out these analyses. Here we present CellExam, a benchmark of 6,803 questions in five tasks from 18 public human and mouse datasets, and we evaluate ten LLMs, two single-cell foundation models, and two linear models. We draw four takeaways. (1) The best LLMs exceed random selection in all five tasks, but a linear model is ahead of every LLM in 9 of the 13 subtasks. (2) The knowledge of an LLM is worth hundreds of labeled examples in cell annotation, cell-cell interaction, and identifying a perturbation from its response, but only about two in predicting which genes a perturbation changes. (3) LLMs answer mainly from the gene names, not from the expression values. (4) LLMs do well when textbook knowledge of the shown genes gives the answer, but poorly when the answer depends on the measured state of the cells. We release the questions, the answers of all models, and the construction pipeline as a common yardstick for future LLMs and agents.",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.49864v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49864v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "cell",
+      "id": "766ac24648c5"
+    },
+    {
+      "title": "Measuring and Improving Linguistic Competence in Minority Languages: A Case Study for Basque",
+      "authors": "Jon F. Apaolaza, Izaskun Aldezabal, Inigo Lopez-Gazpio, Eneko Agirre, Mikel Artetxe",
+      "abstract": "The linguistic competence of LLMs can significantly affect minority-language communities like Basque. Unlike with major languages, frequent non-standard usage can contaminate training data and compromise standard methods for building benchmarks of these capabilities. In this paper, we introduce the Basque Acceptability Test (BAT), a high-quality linguistic competence benchmark derived from official proficiency resources, alongside robust methods to assess the generative linguistic competence of both base and instruction-tuned models. Our experiments reveal that instruction post-training generally degrades this competence, and we thus propose a continued pre-training approach using high-quality data to enhance it. Furthermore, we find that general-purpose benchmark performance is not a reliable proxy for generative linguistic competence, that generative and discriminative competencies capture distinct aspects of model behavior, and that reasoning improves discriminative competence, mainly for proprietary models.",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50701v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50701v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "75ecd5fe3d16"
+    },
+    {
+      "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+      "authors": "Satanu Ghosh, Collin Holgate, Neal R. Brodnik, Doug Downey, Samantha Daly...",
+      "abstract": "Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that iteratively explores the Pareto frontier of a problem can reveal trends, trade-offs, and knowledge gaps in the solution space. However, it is unclear what kind of feedback an LLM agent needs to explore the Pareto frontier effectively. In this paper we explore the effect of different forms of feedback on the performance of a generator-evaluator workflow: a scalarized score, multiobjective score vectors, LLM-written textual feedback, or vectors combined with text. We test these on two structurally different problems under a budget of 1,000 oracle calls: BCC/B2 superalloy design with 8 objectives, and multi-objective molecular design built on the PMO benchmark with 4-6 objectives. In every setting, multiobjective feedback outperforms scalarized feedback; multivariate score vectors are the most consistent choice, but which type is best depends on the LLM backbone and the task. LLM agents also achieve higher hypervolume than the evolutionary baselines NSGA-II, NSGA-III, and KGB-DMOEA in every alloy experiment and in 23 of 24 molecular design experiments.",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50677v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50677v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "eb25720aeb75"
+    },
+    {
+      "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+      "authors": "Hadi Al Khansa, Chaymaa Abbas, Mariette Awad",
+      "abstract": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed. In this review, we first study how LLM benchmarks evolved from standard NLP tasks to more challenging reasoning and real-world problems. We show that newer benchmarks have increased the difficulty of evaluation, but problems such as saturation, data contamination, and sensitivity to evaluation settings are still present. We then examine six major leader-boards and show that they use different benchmark sets, few-shot settings, answer extraction methods, and scoring metrics. Therefore, the standardization provided by leader-boards remains limited. We also discuss important properties that are not captured well by capability scores alone, including reliability, factuality, safety, fairness, multilingual performance, calibration, agentic behavior, and deployment outcomes. Based on these observations, we present a three-layer framework for LLM evaluation infrastructure. The first layer concerns the governance and maintenance of benchmarks, the second concerns evaluation protocols, and the third concerns how evaluation results influence model development, selection, and deployment. Finally, we present recommendations for future evaluation ecosystems, including multidimensional reporting, transparent evaluation settings, and evaluations that better match the intended deployment conditions.",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50644v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50644v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "9fbad14c287b"
+    },
+    {
+      "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+      "authors": "Beichen Huang, Zongxi Li, Haoran Xie",
+      "abstract": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 comparisons, including 13 of 15 at compact 1.7B-4B scales. We introduce EasyMem, which keeps bounded semantic interpretation in the local model while shifting verbatim storage, retrieval control, and formal verification to deterministic modules. EasyMem stores all turns verbatim alongside selective human-turn anchors, fuses both views without LLM planning, and combines a one-token semantic router with deterministic temporal alignment, participant scoping, and conditional symbolic verification. Across all ten settings, EasyMem improves over raw-turn retrieval by 2.2-13.2 percentage points and leads each setting's strongest external temporal baseline by 5.3-24.8 points, reaching up to 84.6% on LoCoMo and 81.8% on LongMemEval-S. Even at compact scale, end-to-end Qwen3-4B reaches 81.3% and 74.6%, beating every evaluated 8B external baseline. Code is available at https://github.com/Beichen-Hg/EasyMem.",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50633v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50633v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "a0f43a02d3f9"
+    },
+    {
+      "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+      "authors": "Zhangcheng Qiang",
+      "abstract": "Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM systems, with different programming languages and customised settings, makes it difficult to conduct fair comparisons. In this paper, we propose Arena-OM, an agentic platform for OM evaluation. Arena-OM adopts harness engineering for large language models (LLMs) and builds an autonomous LLM agent for OM evaluation. The agent uses function calling to access internal datasets and criteria, uses the model context protocol (MCP) to access different types of OM systems, and uses skills to guide the evaluation workflow. Reproducing the results of the Ontology Alignment Evaluation Initiative (OAEI) 2025 campaign demonstrates its effectiveness in automating unified OM evaluation for real-world applications.",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50420v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50420v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "062ff0eac4d7"
+    },
+    {
+      "title": "Teaching LLMs to Know What They Don't Know Before They Try",
+      "authors": "Chuang Zhang, Yihao Wei, Zhiming Ma, Henan Wang, Junyi Liu",
+      "abstract": "Large language models (LLMs) frequently produce confident yet incorrect answers, particularly after reinforcement learning (RL) post-training. Existing confidence calibration methods either require costly repeated sampling or couple confidence estimation with answer generation, limiting their practical applicability. In this paper, we propose Reinforcement Learning with Confidence Calibration (RLCC), a training framework that teaches LLMs to produce well-calibrated confidence scores alongside their reasoning. Our key insight is that LLMs can learn to assess their likelihood of solving a problem before generating any solution---mirroring the human ability to form an intuitive judgment upon first reading a question. We introduce a group-level L1 confidence reward and prove it is a proper scoring rule, guaranteeing that truthful confidence reporting is optimal. Through a systematic study of confidence placement---before versus after the answer---we show that before-answer confidence achieves calibration quality competitive with after-answer confidence while enabling more efficient inference in routing and cascading scenarios. Extensive experiments across two model families (1.5B--32B parameters) and six reasoning benchmarks demonstrate that RLCC simultaneously improves reasoning ability and calibration, reducing Expected Calibration Error by up to 65% relative to base models (51% relative to standard RL baselines).",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50123v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50123v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "e4a49981db70"
+    },
+    {
+      "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+      "authors": "Chengliang Liu, Liang-Bo Ning, Wenqi Fan, Qing Li",
+      "abstract": "Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought. Existing stealthy cost attacks optimize passages by decoding full responses during reward evaluation, coupling training time directly to output length. We investigate whether signals of extended reasoning can instead be read from prefill activations before decoding begins. From length-matched factual-contradiction and deliberative-style contrasts on an open-weight proxy model, we extract two nearly orthogonal Conflict-Induced Hesitation (CIH) directions. Positive steering along these directions expands response length on held-out reasoning queries, and their prefill projections correlate with clean-relative output-length shifts across five unseen frontier target models without length supervision. Our attack method, Hesitation-Aware RAG Poisoning (HARP), uses this prefill signal as a surrogate reward, accelerating reward scoring by 106.6x and full reinforcement learning by 5.69x while matching a decoded-reward baseline in cost amplification and answer accuracy. Our defense, CIH-Shield, applies the same frozen directions with benign-calibrated thresholds to screen retrieved contexts in 95 ms and isolate flagged passages. It reduces excess output cost by 23%-46% under overt cost and answer-poisoning attacks, and by 5.6%-10.4% under covert RL attacks.",
+      "date": "2026-12-31",
+      "url": "https://arxiv.org/abs/2612.50090v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50090v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "569fa65aea95"
+    },
+    {
       "title": "The Neurobiology of AI-Assisted Mental Health Care: Bridging Neuroscience, Psychotherapy, and Critical Care",
       "authors": "Vimala Veeraraghavan",
       "abstract": "Artificial intelligence (AI) is increasingly transforming mental health care through its integration with neuroscience, psychotherapy, and critical care medicine. This article examines the neurobiological foundations of AI-assisted mental health care, highlighting how AI can enhance the understanding, assessment, prevention, and treatment of psychological and neurocognitive disorders. By analyzing large and complex datasets derived from neuroimaging, physiological monitoring, behavioral assessments, and electronic health records, AI can facilitate early detection of mental health problems, support personalized therapeutic interventions, predict clinical outcomes, and improve decision-making. Particular attention is given to the application of AI in critical care settings, where critically ill patients are vulnerable to delirium, cognitive dysfunction, anxiety, depression, and post-traumatic stress. The article further explores the neural mechanisms underlying human-AI interactions, the role of AI-assisted psychotherapy, and emerging opportunities for precision mental health care. The integration of neuroscience and AI offers promising avenues for developing proactive, brain-centered, and patient-focused approaches that may improve psychological well-being, cognitive recovery, and overall quality of life.",
@@ -108,6 +216,18 @@
       "venue": "International Journal for Research in Applied Science and Engineering Technology",
       "direction": "medical",
       "id": "63d9110ca47f"
+    },
+    {
+      "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+      "authors": "Tusher Bhomik, Soumik Bhattacharjee",
+      "abstract": "When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate the two by sampling up to 64 answers per problem. Reliability is the accuracy of a single answer; coverage is the chance that at least one answer is correct. We compare supervised fine-tuning (SFT), three RL algorithms, and SFT followed by RL on two small Qwen base models, always testing with the same plain prompt. This matters because the chat prompt used in training lowers the Qwen2.5-Math-1.5B base model from 61.5% to 34.8% on MATH-500 and makes RL gains look 25-28 points large. Under the plain prompt, RL on this model raises reliability by 0.7-3.1 points, while coverage stays within 0.6 points of the base model's 93.2%. The gains concentrate on problems that the base model already solves some of the time. SFT depends on its training solutions. Long worked solutions from NuminaMath raise coverage by 2.4 points on MATH-500 and 4.8 points on OlympiadBench, whereas short solutions from MATH cut reliability by 14.9 points without a detected coverage gain. The pattern is not universal: on Qwen3-1.7B-Base, GRPO raises coverage by 2.2 points in two separate runs. Changing only the random seeds or the GPU type moves accuracy by 1-2 points, about as much as changing the RL algorithm. We recommend reporting coverage, a shared test prompt, and repeated runs next to single-answer accuracy.",
+      "date": "2026-12-30",
+      "url": "https://arxiv.org/abs/2612.49359v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49359v1",
+      "source": "arxiv",
+      "venue": "arXiv",
+      "direction": "llm",
+      "id": "8cf6bf2b3833"
     },
     {
       "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
@@ -11880,126 +12000,6 @@
       "venue": "International Journal of Modern Computer Science and IT Innovations",
       "direction": "medical",
       "id": "084be3253cfb"
-    },
-    {
-      "title": "SUICIDE AND CRISIS RISK DETECTION IN MENTAL HEALTH CHATBOTS: TECHNICAL APPROACHES, SAFETY EVIDENCE, AND GOVERNANCE CHALLENGES",
-      "authors": "Karol Wrzosek, Karina Udrycka, Kornelia Kuchta, Jan Poleszak, Maria Leśniak, ...",
-      "abstract": "Mental health chatbots built on large language models are now used at population scale, including by adolescents disclosing suicidal thoughts, yet the evidence base supporting them was generated to measure symptom change rather than crisis safety. This narrative review synthesises 43 records published between 2021 and 2026 and identified through PubMed, Scopus and Web of Science, organised around technical approaches to suicide and crisis risk detection, empirical safety evidence, and governance responses. Detection from natural language is technically feasible: classifiers applied to crisis conversation corpora reach areas under the curve between 0.89 and 0.92, and prompt-defined thresholds can reduce false negatives to zero at sub-second latency, although only at the cost of substantially elevated false alarms. Reported performance is not comparable across studies because label provenance varies, and model errors concentrate on the cases about which expert clinicians themselves disagree. Deployed systems perform poorly: among 29 commercial applications tested against escalating suicidal risk scenarios, none met the criteria for an adequate response, and general-purpose models align with clinical judgement at the extremes of the risk continuum but not in the intermediate range where assessment is most consequential. Where crisis handling has demonstrably worked, detection was separated from the conversational model and coupled to a human escalation pathway. Effectiveness reviews rarely measure safety, and where safety was examined, adverse events including new-onset suicidal tendency were recorded. Governance should mandate crisis detection and referral, close classification gaps between medical device and general-purpose AI regulation, and require continuous independent auditing.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.31435/ijitss.3(51).2026.6484",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "International Journal of Innovative Technologies in Social Science",
-      "direction": "medical",
-      "id": "b7136bd81cd5"
-    },
-    {
-      "title": "Targeting MAPK9 in neurodegenerative diseases: mechanistic insights, phytochemical modulators, and emerging computational approaches",
-      "authors": "Sarah Otun, Ikechukwu Achilonu",
-      "abstract": "The protein Mitogen-activated protein kinase 9 (MAPK9) (c-Jun N-terminal kinase 2 [JNK2]) is a critical signalling molecule involved in cellular survival, inflammation, oxidative stress, and the programming of cell death. This is because there has been emerging evidence of the effects of the abnormal activation of MAPK9 in the pathogenesis and progression of neurodegenerative disorders like Alzheimer’s disease, Parkinson’s disease, and Huntington’s disease. However, many medicinal plants possess multiple phytoconstituents with neuroprotective activity that can modulate the MAPK9 signalling cascade and protect neurons against injury. Thus, this review focuses on the biology and signalling pathways of MAPK9, its function in neurodegeneration, and medicinal plants and phytochemicals targeting MAPK9, together with their biological mechanism(s) of action. Recent advancements in drug design and discovery, involving computational techniques such as molecular docking, network pharmacology, and artificial intelligence, were also discussed. Additionally, current problems, limitations, and possibilities in the clinical translation of these natural compounds were highlighted. Therefore, knowledge of how these phytochemicals modulate the MAPK9 signalling pathway may offer safer, more effective preventive and therapeutic approaches for neurodegenerative disorders.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.37349/en.2026.1006149",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Exploration of neuroscience",
-      "direction": "cell",
-      "id": "657b5c39c274"
-    },
-    {
-      "title": "Genolator enables protein function interpretation using a multimodal large language model fusing genomic and structural interpretation with natural language interaction",
-      "authors": "Martin Danner, Tanhim Islam, Matthias Begemann, Florian Kraft, Miriam Elbracht, ...",
-      "abstract": "Abstract Background Decoding the genetic code to unveil its genome functionality is a monumental task which would greatly advance the understanding of disease mechanisms and development of targeted treatments. Although large language models (LLMs) have transformed natural language processing across diverse domains, translating the complex language of DNA into human-readable form remains challenging due to genomic data complexity and unexplored regions of the human genome. Current language models either are capable of processing natural language or the genomic code. Models fusing both aspects are largely lacking. Results Here we present Genolator, a multimodal large language model that integrates embeddings from DNA sequences, amino acid sequences, and protein structures with natural language queries. Fine-tuned on over 365,000 question–answer pairs generated using abstracted Gene-Ontology (GO) terms, Genolator effectively answers queries regarding protein subcellular localization, molecular function, and biological processes. Evaluation demonstrates high accuracy in confirming or denying protein function associations, outperforming baseline models such as openly available allrounder LLMs like GPT 4.1 as well as smaller domain-specific models integrating knowledge from a protein structure transformer. Explorations of Genolator’s hidden states unveil a biologically and linguistically plausible organization of its learned representations. Analysis of the attention heads of the underlying language model and an ablation study provide evidence for a benefit of the multi-modal approach. Conclusion Genolator enhances accessibility to genomic information by enabling natural language interaction with protein data, facilitating biological discovery, and clinical research. It represents a step towards bridging genomic code and human language through the integration of a multimodal LLM.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.1186/s13059-026-04274-w",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Genome biology",
-      "direction": "medical",
-      "id": "aa9a7e92d9d8"
-    },
-    {
-      "title": "Adversarial attacks on medical hyperspectral imaging exploiting spectral-spatial dependencies and multiscale features",
-      "authors": "Yunrui Gu, Zhenzhe Gao, Cong Kong, Jiawei Du, Zhaoxia Yin",
-      "abstract": "Abstract Medical hyperspectral imaging (MHSI) has demonstrated considerable promise in disease diagnosis by capturing spectral-spatial information of tissues. While deep learning has substantially improved MHSI classification accuracy, its robustness remains limited due to the well-known trade-off between accuracy and robustness in deep neural networks (DNNs). This issue is particularly critical in MHSI, where reliable prediction depends on local tissue relationships and multiscale spectral-spatial structures. A practical way to improve robustness is to identify the most unstable adversarial examples and incorporate them into adversarial training. However, existing attack methods do not sufficiently exploit these MHSI-specific properties, leading to suboptimal attack effectiveness and limited value for robustness enhancement. To address this gap, we propose a structured adversarial attack framework for MHSI that progressively models its local spectral-spatial dependencies and multiscale hierarchical representations. The proposed method generates anatomically consistent perturbations by modeling neighborhood dependencies and hierarchical spectral-spatial features. Experiments on the hyperspectral human brain image (the Brain) dataset and the multidimensional choledoch (MDC) dataset show that our method degrades lesion-related classification performance in critical tumor regions more effectively than existing baselines while maintaining low perturbation magnitude. These results reveal a clinically relevant robustness weakness in current MHSI models and provide stronger adversarial samples for developing targeted defense strategies.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.1007/s44267-026-00129-x",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Visual Intelligence",
-      "direction": "cell",
-      "id": "65042ed0675e"
-    },
-    {
-      "title": "A Competency-Aware Machine Learning Framework for Personalized Course Recommendation Using Cognitive Skills and Expert Knowledge",
-      "authors": "Ketankumar Saluke",
-      "abstract": "Personalized course selection has become increasingly important in higher education as students are presented with a growing range of courses and specialization options.Conventional recommendation approaches generally rely on academic performance, previous course choices, or stated preferences, which may not adequately capture the cognitive abilities and subject specific competencies required for successful learning.This paper proposes a competency aware machine learning framework for personalized course recommendation that integrates student subject knowledge, cognitive skills, and expert defined course requirements.The proposed framework first constructs an individual student competency profile by combining subject level knowledge assessment with cognitive skill assessment covering dimensions such as logical reasoning, analytical thinking, problem solving, pattern recognition, and computational thinking.In parallel, domain experts define the relative importance of these skills for different courses through a course skill knowledge model.The resulting student and course representations are used to determine competency-course alignment and generate personalized recommendation scores.Machine learning models are then employed to learn the relationship between student characteristics and suitable course choices, while an explainable recommendation component identifies the skills contributing to each recommendation.The framework is evaluated against progressively enriched baseline models using both predictive and recommendation-oriented measures, including accuracy, precision, recall, and F1 score, Precision@K, Recall@K, NDCG@K, and MRR.An ablation analysis is further used to examine the con attribution of cognitive skills, subject competency, and expert knowledge.The proposed approach aims to provide recommendations that are not only personalized but also competency aligned and interpretable, thereby supporting more informed course selection in computer science education.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.7753/ijcatr1509.1007",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "International Journal of Computer Applications Technology and Research",
-      "direction": "llm",
-      "id": "434416bc7ba9"
-    },
-    {
-      "title": "Development of an Adaptive AI Physics Tutor Based on a Large Language Model to Improve Scientific Literacy and Remediate High School Students’ Misconceptions",
-      "authors": "Ramadani Khotibul Umam",
-      "abstract": "The shift toward Society 5.0 and generative AI (Artificial Intelligence) has opened new opportunities for personalizing physics learning, yet Indonesian students’ scientific literacy in PISA (Programme for International Student Assessment) 2022 remains far below the OECD (Organization for Economic Co-operation and Development) average, and misconceptions involving force, motion, energy, electricity, and waves remain resistant to conventional instruction. LLM (Large Language Model) chatbots such as ChatGPT, Gemini, and Claude are used ad hoc by students, without being designed to diagnose misconceptions, grounded in conceptual change theory, or equipped with PISA-aligned scientific literacy assessment. This article formulates a theoretical framework for an Adaptive AI Physics Tutor, a new-generation Intelligent Tutoring System integrating LLM architecture, Retrieval-Augmented Generation, a Misconception Detector, and a Student Model into one personalized, adaptive learning ecosystem. Using narrative review, critical review, concept analysis, and theory synthesis on 2021-2026 literature, it combines Conceptual Change theory, Interactive Engagement, Modeling Instruction, Vygotsky-Piaget constructivism, and TPACK (Technological Pedagogical Content Knowledge) into a conceptual model mapping student input, the AI engine, and learning output. The resulting model positions the AI Physics Tutor as a mediator of misconception remediation explicitly aligned with three PISA competencies, namely explaining phenomena scientifically, evaluating and designing scientific inquiry, and interpreting data and evidence, and offers a staged 2026-2045 development roadmap with a Design-Based Research agenda for prototype validation, along with theoretical and practical implications for curriculum developers, physics teachers, universities, and policymakers in Indonesia.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.55047/jrpp.v5i2.1226",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Jurnal Riset Pendidikan dan Pengajaran",
-      "direction": "llm",
-      "id": "37a01da88e06"
-    },
-    {
-      "title": "C2f-space: coarse-to-fine space grounding for spatial instructions using vision-language models",
-      "authors": "Nayoung Oh, Dohyun Kim, Junhyeong Bang, Rohan Paul, Daehyung Park",
-      "abstract": "Abstract Space grounding refers to localizing a set of spatial references described in natural language instructions. Traditional methods often fail to account for complex reasoning— such as distance, geometry, and inter-object relationships— while vision-language models (VLMs), despite strong reasoning abilities, struggle to produce fine-grained regions. To overcome these limitations, we propose C2F-Space , a novel coarse-to-fine space-grounding framework that (i) estimates an approximated yet spatially consistent region using a VLM and then (ii) refines the region to align with the local environment through superpixelization. For the coarse estimation, we design a grid-based visual-grounding prompt with a propose-validate strategy, maximizing the VLM’s spatial understanding and yielding physically and semantically valid canonical regions (i.e., ellipses). For the refinement, we locally adapt the region to the surrounding environment without over-relaxing into free space. We construct a new space-grounding benchmark and compare C2F-Space with five state-of-the-art baselines using success rate and intersection-over-union. Our C2F-Space significantly outperforms all baselines. Our ablation study confirms the effectiveness of each module in the two-step process and the synergistic effect of the combined framework. We finally demonstrate the applicability of C2F-Space to simulated robotic pick-and-place tasks.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.1007/s11370-026-00729-y",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Intelligent Service Robotics",
-      "direction": "llm",
-      "id": "fcdb9aac4e40"
-    },
-    {
-      "title": "Artificial intelligence in otolaryngology: current applications, limitations, and future perspectives",
-      "authors": "Eleni Litsou, Ioannis Tzotzis, Theodoros Malisovas, Asimakis Asimakopoulos, Georgios Psychogios",
-      "abstract": "PURPOSE: Artificial intelligence (AI) is increasingly integrated into modern otolaryngology practice and has emerged as one of the most rapidly evolving technologies in contemporary medicine. Recent advances in machine learning, deep learning, computer vision, and multimodal AI systems have accelerated the development of diagnostic and therapeutic applications across multiple otolaryngology subspecialties. METHODS: This narrative review was conducted through a structured literature search of PubMed/MEDLINE, Scopus, and Web of Science databases. Relevant publications evaluating artificial intelligence applications in otolaryngology were identified using combinations of predefined keywords. Priority was given to peer-reviewed studies published in English that investigated clinically relevant diagnostic, prognostic, surgical, educational, or workflow-related applications of artificial intelligence within otolaryngology. Both retrospective and prospective studies, review articles, landmark methodological studies, and representative publications with substantial influence on the field were considered. RESULTS: AI-assisted technologies have demonstrated promising clinical utility in diagnostic imaging, endoscopic assessment, audiology, rhinology, laryngology, vestibular medicine, surgical simulation, head and neck oncology, radiotherapy planning, and predictive analytics. Emerging evidence suggests that deep learning algorithms may enhance detection of sinonasal disease, facilitate automated image segmentation, predict lymph node metastasis, classify thyroid nodules, and support prognostic modeling in head and neck cancer patients. In addition, multimodal AI systems integrating radiologic, pathologic, molecular, and clinical data may further improve diagnostic precision and personalized treatment planning. Generative AI tools, including GPT-based large language models, have also demonstrated emerging applications in medical education, image interpretation, differential diagnosis, and clinical decision support. CONCLUSION: Nevertheless, important methodological and translational challenges continue to limit broader clinical implementation. Current challenges include limited external validation, retrospective study design, dataset heterogeneity, algorithmic bias, lack of transparency, patient privacy concerns, medico-legal uncertainty, and the potential risks associated with automation bias. This narrative review summarizes current clinical applications of artificial intelligence in otolaryngology, discusses the strengths and limitations of currently available technologies, and highlights future perspectives for responsible clinical integration. Current evidence suggests that AI may serve as a valuable adjunctive tool in otolaryngology practice; however, further prospective multicenter studies, standardized validation frameworks, and ethical oversight remain necessary before widespread adoption can be achieved.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.1007/s00405-026-10560-x",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "European Archives of Oto-Rhino-Laryngology",
-      "direction": "llm",
-      "id": "1b3c97b3ada8"
-    },
-    {
-      "title": "Transit-oriented development for cultural heritage districts: the case of Msheireb downtown Doha",
-      "authors": "Raffaello Furlan, Ali Alraouf, Michael Grosvald, Reem Awwaad, Muhammad Madandola",
-      "abstract": "Abstract Decades of heavy reliance on private cars have produced traffic congestion, urban sprawl, and fragmented districts across the Arabian Gulf, prompting Qatari authorities to introduce the Doha Metro and transit-oriented development (TOD) strategies to reconnect urban areas and reduce car dependency. Yet little research examines how TOD can be operationalized within culturally sensitive heritage districts such as Msheireb Downtown Doha. This study addresses that gap through a mixed-methods approach—literature and TOD-index review, a questionnaire survey ( N = 60), interviews, GIS and spatial analysis, site mapping, and design visioning—to evaluate Msheireb’s TOD performance across travel behavior, built-environment diversity and density, and cultural heritage preservation. Findings show strong satisfaction with the Msheireb Metro Station (mean = 4.38; 55% excellent), though 87% of users treat it as a transit interchange rather than a destination. Extreme summer heat was cited by 89% of respondents as the principal barrier to walking and cycling, while parking and cycling infrastructure received the lowest ratings. Spatial analysis revealed an imbalanced land-use structure dominated by special-use (43.4%) and residential (33.4%) zones, with mixed-use development comprising only 5.1%. Heritage assets, including four preserved traditional houses, were rated highly for authenticity (mean = 4.58) and integration (mean = 4.52) but remain spatially clustered rather than distributed across the catchment. These findings inform a context-sensitive regeneration framework addressing multimodal connectivity, thermal comfort, mixed-use intensification, and heritage distribution. The study concludes that heritage-led TOD in car-dependent Gulf cities requires people-centred, climate-responsive design integrating cultural identity with mobility infrastructure, offering transferable guidance for historic districts across the GCC region.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.1007/s10668-026-08108-4",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Environment Development and Sustainability",
-      "direction": "llm",
-      "id": "d81a4e40039a"
-    },
-    {
-      "title": "DXSP: gesture-only temporal localization of decisive moments in dyadic persuasion",
-      "authors": "Pakpoom Chaimook, Kaoru Sumi",
-      "abstract": "Persuasive systems must detect user engagement in real time in order to adapt their strategy. Existing methods rely primarily on facial expressions or voice signals. Both raise privacy concerns and degrade under low video quality, motion blur, and ambient noise. Body gestures offer a privacy-preserving alternative, since skeleton representations do not encode identifiable facial features. What is missing is a method that localizes the specific moments at which gesture matters, rather than averaging behavior across the whole interaction. We introduce Dyadic Cross-Sparse Pooling (DXSP), a gesture-only neural architecture that localizes sparse decisive moments in dyadic persuasion without using face, voice, or verbal content. DXSP models both participants through cross-attention, weights candidate moments by interpersonal synchrony through a concordance gate, and selects exactly k = 3 windows per dyad through a hard top- k mechanism. We evaluate DXSP on 46 Japanese dyadic persuasion dialogues using upper-body pose data from the Sapiens Goliath foundation model. First, decisive moments are distributed across the full interaction rather than concentrated in any single phase. A three-component mixture fits the selected positions, but random selection of the same number of windows reproduces this evidence at every value of k from 1 to 10. Second, the relative concentration of decisive moments across phases differs between successful and failed outcomes. Successful dyads place 49.1% of their peaks in the opening phase. Failed dyads place 42.0% in the middle phase. Three tests converge on this contrast, including a permutation test that accounts for within-dyad clustering. Only the opening-phase comparison survives correction, and the association is not stable across values of k . Third, joint-level differences did not reach significance after correction across the seven joints, and the joint ranking is exploratory. The study contributes a mechanism that returns explicit decisive positions, evidence that mixture-based clustering claims require calibration against a matched null, and a preliminary phase-level link between decisive-moment placement and outcome. Gesture-only sensing therefore relates to persuasion at the level of phase distribution rather than detecting three-phase structure. This offers preliminary guidance for phase-aware intervention timing.",
-      "date": "2026-09-16",
-      "url": "https://doi.org/10.3389/frai.2026.1928901",
-      "pdf_url": "",
-      "source": "journal",
-      "venue": "Frontiers in Artificial Intelligence",
-      "direction": "llm",
-      "id": "39c2c0df824a"
     }
   ]
 }
